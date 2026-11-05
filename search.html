@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="th">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>ค้นหาหอพัก — หอไหนดี</title><link rel="stylesheet" href="style.css"><script src="script.js" defer></script></head>
+<body data-page="search"><header id="header"></header>
+<main class="container section"><p class="breadcrumb"><a href="index.html">หน้าแรก</a> › ค้นหาหอพัก</p><h1 class="page-title">ค้นหาหอพักใกล้มหาวิทยาลัย</h1><p class="muted">กรองตัวเลือกจากทำเล ราคา ประเภท และสิ่งอำนวยความสะดวก</p>
+<div class="search-layout"><form id="filters" class="filter-panel">
+<h2>ตัวกรอง</h2><label>ชื่อหอพัก<input name="q" placeholder="ค้นหาชื่อหอพัก"></label>
+<label>มหาวิทยาลัย<select name="university"><option value="">ทุกมหาวิทยาลัย</option><option value="kmutt">มจธ. (บางมด)</option><option value="ku">ม.เกษตรศาสตร์ (บางเขน)</option></select></label>
+<fieldset><legend>ช่วงราคา / เดือน</legend><div class="two-columns"><input name="min" type="number" min="0" placeholder="ต่ำสุด" aria-label="ราคาต่ำสุด"><input name="max" type="number" min="0" placeholder="สูงสุด" aria-label="ราคาสูงสุด"></div><small class="muted">หอที่มีราคาในช่วงงบ</small></fieldset>
+<label>ประเภทที่พัก<select name="type"><option value="">ทุกประเภท</option><option value="dorm">หอพัก</option><option value="condo">คอนโด</option></select></label>
+<label>ระยะทางจากมหาวิทยาลัย<select name="distance"><option value="">ทุกระยะ</option><option value="1">ไม่เกิน 1 กม.</option><option value="2">ไม่เกิน 2 กม.</option></select><small id="distance-hint" class="muted"></small></label>
+<fieldset><legend>สิ่งอำนวยความสะดวก</legend><label class="choice"><input type="checkbox" name="amenity" value="wifi"> Wi-Fi</label><label class="choice"><input type="checkbox" name="amenity" value="ac"> เครื่องปรับอากาศ</label><label class="choice"><input type="checkbox" name="amenity" value="parking"> ที่จอดรถ</label></fieldset>
+<label>เรียงลำดับ<select name="sort"><option value="recommended">แนะนำ</option><option value="price">ราคาต่ำไปสูง</option><option value="rating">คะแนนสูงสุด</option></select></label>
+<p id="filter-error" class="error" role="alert"></p><button class="button primary full">ใช้ตัวกรอง</button><a class="button full" href="search.html">ล้างตัวกรอง</a>
+</form><section aria-label="ผลการค้นหา"><div class="section-heading"><h2 id="result-count" aria-live="polite"></h2><small class="muted">ข้อมูลตัวอย่าง</small></div><div id="results" class="result-list"></div></section></div></main><footer id="footer"></footer></body></html>

@@ -1,0 +1,54 @@
+{
+  "project": "หอไหนดี",
+  "prepared_date": "2026-11-05",
+  "conversation_id": "6ae74bc9-4a94-83ec-86ce-771df95f7d06",
+  "conversation_title": "สรุปฟังก์ชันเว็บรีวิวหอพัก",
+  "source": "Original conversation attachments; all nine images visually inspected",
+  "files": [
+    {
+      "file": "Landing page(1).png",
+      "bytes": 640006,
+      "sha256": "7A077369BA3238817503AACF446D939FF120681905B1F03C517640B69EFA51B1"
+    },
+    {
+      "file": "Section-7.png",
+      "bytes": 412865,
+      "sha256": "3D723030F32C44C5FF0D4AA218E9AD08DF9C32B0793AD77BFB70327912698056"
+    },
+    {
+      "file": "Section-6.png",
+      "bytes": 614204,
+      "sha256": "469BAB45085BD0B5C2E5017039050E95D81C8265ACB0C6542659886C816587F8"
+    },
+    {
+      "file": "Section-5.png",
+      "bytes": 314791,
+      "sha256": "4CF77544926156CFCE0F0E5C027929E86CD2AD94D723B532D5064F98CA29CAC9"
+    },
+    {
+      "file": "Section-4.png",
+      "bytes": 228388,
+      "sha256": "8578420F9B2ADE8F99D72D4F2ECF25F0086699A8AC54298A83EFB7A6B4A7E8AF"
+    },
+    {
+      "file": "Section-3.png",
+      "bytes": 400520,
+      "sha256": "16F6808F4E3338F3577A361653994FA452C4586991C04051BCBAABAA8395F4E5"
+    },
+    {
+      "file": "Section-2.png",
+      "bytes": 203737,
+      "sha256": "E7EF62DB41E8956C7057F88C857BD642A498A56F8074E442969266F2D3F47BCF"
+    },
+    {
+      "file": "Section-1.png",
+      "bytes": 282334,
+      "sha256": "B0FD22AA15133A8986C0186633818CD4979A3226ECFEDC89657971A8B1E3BCFC"
+    },
+    {
+      "file": "Section(1).png",
+      "bytes": 295134,
+      "sha256": "449F69442BA0181077196274A9E7B745E25BBA6AC70EA38EAE7F5EB21BB4C986"
+    }
+  ]
+}
