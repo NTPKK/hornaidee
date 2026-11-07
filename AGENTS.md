@@ -7,4 +7,5 @@
 - ตรวจไฟล์เดิมและ Git status ก่อนแก้ รักษางานของผู้ใช้ ไม่สมมติว่ามี remote, Supabase project หรือ credentials แล้ว
 - ตรวจสิทธิ์ด้วย RLS/constraints/Storage policies ด้วย ไม่พึ่งเฉพาะ frontend และห้ามใส่ service-role/secret key ใน frontend
 - ตัวเลขคะแนน/จำนวน/สถิติต้องมาจากข้อมูลจริง ระบุ mock/seed ชัดเจน ไม่อ้างผลทดสอบหรือการเชื่อมบริการที่ไม่ได้ทำ
-- งานปัจจุบันคือโครง 3 หน้าเบื้องต้นและสร้าง GitHub repo ไม่ขยายเป็น MVP ทั้ง 9 หน้า
+- งานปัจจุบันคือ UI ของตั๋มเป้าหมาย 7 ธ.ค. (Home/Search/Dorm Details) พร้อมข้อมูลตัวอย่าง ไม่ขยายเป็น MVP ทั้ง 9 หน้า Repo สร้างไว้แล้ว
+- การแบ่งงาน: ป่านทำ Reviews/Write Review/Profile; ฟลุ๊คทำ Login/Register/Edit Profile อย่าเริ่มทำส่วนของเพื่อนโดยไม่ได้รับคำสั่ง
