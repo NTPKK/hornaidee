@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>รีวิวหอพัก | หอไหนดี</title>
+  <link rel="stylesheet" href="dormReview.css">
+  <script src="dormReview.js" defer></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-left">
+      <a href="/" class="brand">
+        <span class="brand-mark" aria-hidden="true">น</span>
+        <span class="brand-name">หอไหนดี</span>
+      </a>
+
+      <nav class="main-nav" aria-label="เมนูหลัก">
+        <ul>
+          <li><a href="/">หน้าแรก</a></li>
+          <li><a href="/search">ค้นหาหอพัก</a></li>
+          <li><a href="/reviews" aria-current="page">รีวิว</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="header-right">
+      <p class="location-badge" title="มหาวิทยาลัยเทคโนโลยีพระจอมเกล้าธนบุรี (บางมด)">
+        <span aria-hidden="true">✧</span>
+        มหาวิทยาลัยเทคโนโลยีพระจอมเกล้าธนบุรี (บางมด)
+      </p>
+      <a href="/login" class="login-link">เข้าสู่ระบบ</a>
+      <a href="profile.html" class="user-avatar" aria-label="โปรไฟล์ของฉัน">อพ</a>
+    </div>
+  </header>
+
+  <main class="page">
+    <nav class="breadcrumb" aria-label="breadcrumb">
+      <ol>
+        <li><a href="/">หน้าแรก</a></li>
+        <li><a id="crumb-dorm" href="#"></a></li>
+        <li aria-current="page">รีวิวทั้งหมด</li>
+      </ol>
+    </nav>
+
+    <section aria-labelledby="page-title">
+      <h1 id="page-title" class="page-title"></h1>
+      <p class="page-subtitle">
+        ความคิดเห็นจากผู้ที่เคยพัก เพื่อช่วยให้ตัดสินใจได้ง่ายขึ้น
+      </p>
+
+      <section class="summary" aria-labelledby="summary-title">
+        <h2 id="summary-title" class="summary-title">สรุปคะแนน</h2>
+        <p class="score" id="score"></p>
+        <dl class="rating-list" id="rating-list"></dl>
+      </section>
+
+      <section aria-labelledby="list-title">
+        <header class="list-header">
+          <h2 id="list-title" class="list-title"></h2>
+          <div>
+            <label for="sort" class="sort-label">เรียงตาม</label>
+            <select id="sort" class="sort-select">
+              <option value="newest">ใหม่ล่าสุด</option>
+              <option value="highest">คะแนนสูงสุด</option>
+              <option value="lowest">คะแนนต่ำสุด</option>
+            </select>
+          </div>
+        </header>
+
+        <ol class="review-list" id="review-list"></ol>
+      </section>
+    </section>
+
+    <aside class="dorm-card" aria-labelledby="dorm-card-title" id="dorm-card"></aside>
+  </main>
+
+  <footer class="site-footer">
+    <p><small>© 2026 หอไหนดี · ค้นหาและเปรียบเทียบหอพัก</small></p>
+    <nav aria-label="ลิงก์ท้ายเว็บ">
+      <ul>
+        <li><a href="/about">เกี่ยวกับเรา</a></li>
+        <li><a href="/contact">ติดต่อเรา</a></li>
+        <li><a href="/privacy">นโยบายความเป็นส่วนตัว</a></li>
+      </ul>
+    </nav>
+  </footer>
+
+</body>
+</html>

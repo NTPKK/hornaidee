@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>เขียนรีวิวหอพัก | หอไหนดี</title>
+  <link rel="stylesheet" href="writereview.css">
+</head>
+<body>
+
+  <a href="#main" class="skip-link">ข้ามไปยังเนื้อหาหลัก</a>
+
+  <header class="site-header">
+    <div class="header-left">
+      <a href="/" class="brand">
+        <span class="brand-mark" aria-hidden="true">ห</span>
+        <span class="brand-name">หอไหนดี</span>
+      </a>
+
+      <nav class="main-nav" aria-label="เมนูหลัก">
+        <ul>
+          <li><a href="/">หน้าแรก</a></li>
+          <li><a href="/search">ค้นหาหอพัก</a></li>
+          <li><a href="dormReview.html" aria-current="page">รีวิว</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="header-right">
+      <p class="location-badge" title="มหาวิทยาลัยเทคโนโลยีพระจอมเกล้าธนบุรี (บางมด)">
+        <span aria-hidden="true">✧</span>
+        มหาวิทยาลัยเทคโนโลยีพระจอมเกล้าธนบุรี (บางมด)
+      </p>
+      <a href="/login" class="login-link">เข้าสู่ระบบ</a>
+      <a href="profile.html" class="user-avatar" aria-label="โปรไฟล์ของฉัน">อพ</a>
+    </div>
+  </header>
+
+  <main id="main" class="page">
+
+    <article class="review-card" aria-labelledby="page-title">
+
+      <nav class="breadcrumb" aria-label="เส้นทางนำทาง">
+        <ol>
+          <li><a href="/dorms/abc123">บ้านสวนเรสซิเดนซ์</a></li>
+          <li aria-current="page">เขียนรีวิว</li>
+        </ol>
+      </nav>
+
+      <header class="card-header">
+        <h1 id="page-title">เขียนรีวิวหอพัก</h1>
+        <p>แบ่งปันประสบการณ์การพักเพื่อช่วยคนที่กำลังหาหอ</p>
+      </header>
+
+      <section class="dorm-summary" aria-label="หอพักที่รีวิว">
+        <figure class="dorm-thumb">
+          <figcaption>ภาพหอพัก</figcaption>
+        </figure>
+        <div>
+          <h2>บ้านสวนเรสซิเดนซ์</h2>
+          <p>หอพัก · <data value="0.5">0.5 กม.</data> จาก มจธ.</p>
+        </div>
+      </section>
+
+      <form class="review-form" action="/dorms/abc123/reviews" method="post">
+
+        <fieldset class="field">
+          <legend>คะแนนโดยรวม <span class="required">(จำเป็น)</span></legend>
+
+          <!-- ดาวเรียงจาก 5 → 1 ใน DOM แล้วใช้ CSS กลับทิศ เพื่อให้ไฮไลต์ได้ด้วย CSS ล้วน -->
+          <div class="star-rating">
+            <input type="radio" id="star-5" name="rating" value="5" required>
+            <label for="star-5"><span aria-hidden="true">★</span><span class="visually-hidden">5 ดาว</span></label>
+
+            <input type="radio" id="star-4" name="rating" value="4">
+            <label for="star-4"><span aria-hidden="true">★</span><span class="visually-hidden">4 ดาว</span></label>
+
+            <input type="radio" id="star-3" name="rating" value="3">
+            <label for="star-3"><span aria-hidden="true">★</span><span class="visually-hidden">3 ดาว</span></label>
+
+            <input type="radio" id="star-2" name="rating" value="2">
+            <label for="star-2"><span aria-hidden="true">★</span><span class="visually-hidden">2 ดาว</span></label>
+
+            <input type="radio" id="star-1" name="rating" value="1">
+            <label for="star-1"><span aria-hidden="true">★</span><span class="visually-hidden">1 ดาว</span></label>
+          </div>
+        </fieldset>
+
+        <div class="field">
+          <label for="review-title">หัวข้อรีวิว</label>
+          <input type="text" id="review-title" name="title" maxlength="100"
+                 placeholder="สรุปประสบการณ์ของคุณ">
+        </div>
+
+        <div class="field">
+          <label for="review-body">รายละเอียดรีวิว <span class="required">(จำเป็น)</span></label>
+          <textarea id="review-body" name="body" rows="6" required
+                    placeholder="เล่าเรื่องทำเล ความสะอาด ราคา หรือสิ่งอำนวยความสะดวกที่ได้ใช้จริง"></textarea>
+        </div>
+
+        <div class="consent">
+          <input type="checkbox" id="consent" name="consent" required>
+          <label for="consent">ฉันยืนยันว่ารีวิวนี้มาจากประสบการณ์จริงและยอมรับแนวทางการรีวิว</label>
+        </div>
+
+        <footer class="form-actions">
+          <a href="/dorms/abc123" class="back-link">← กลับไปรายละเอียดหอพัก</a>
+          <button type="submit" class="btn-primary">เผยแพร่รีวิว</button>
+        </footer>
+
+      </form>
+    </article>
+
+    <aside class="sidebar" aria-label="คำแนะนำ">
+      <section class="tip-box" aria-labelledby="tip-title">
+        <h2 id="tip-title">แนวทางการเขียนรีวิว</h2>
+        <p>บอกข้อมูลที่ช่วยตัดสินใจ เช่น ระยะเดินทาง ความสะอาด ความปลอดภัย และค่าใช้จ่ายตามจริง</p>
+      </section>
+
+      <section class="example-card" aria-labelledby="example-title">
+        <h2 id="example-title">รีวิวที่เป็นประโยชน์</h2>
+        <figure>
+          <blockquote>
+            <p>“หออยู่ใกล้มหาวิทยาลัย เดินทางง่าย ห้องสะอาด เจ้าของตอบไว...”</p>
+          </blockquote>
+          <figcaption>ตัวอย่างจากผู้เข้าพัก</figcaption>
+        </figure>
+      </section>
+    </aside>
+
+  </main>
+
+  <footer class="site-footer">
+    <p><small>© 2026 หอไหนดี · ค้นหาและแบ่งปันประสบการณ์หอพัก</small></p>
+    <nav aria-label="ลิงก์ท้ายเว็บ">
+      <ul>
+        <li><a href="/about">เกี่ยวกับเรา</a></li>
+        <li><a href="/contact">ติดต่อเรา</a></li>
+        <li><a href="/privacy">นโยบายความเป็นส่วนตัว</a></li>
+      </ul>
+    </nav>
+  </footer>
+
+</body>
+</html>
