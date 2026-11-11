@@ -7,7 +7,9 @@ const vm = require('node:vm')
 
 const sandbox = { URLSearchParams }
 vm.createContext(sandbox)
-vm.runInContext(fs.readFileSync(path.join(__dirname, '../script.js'), 'utf8'), sandbox)
+for (const file of ['catalog-data.js', 'catalog.js']) {
+  vm.runInContext(fs.readFileSync(path.join(__dirname, '..', file), 'utf8'), sandbox)
+}
 const app = sandbox.Hornaidee
 const filters = (query = '') => app.readFilters(new URLSearchParams(query))
 const ids = (items) => Array.from(items, (dorm) => dorm.id)

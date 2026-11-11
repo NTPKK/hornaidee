@@ -1,6 +1,6 @@
 # หอไหนดี
 
-งานของ **ตั๋ม — เป้าหมาย 7 ธันวาคม**: หน้าแรก ค้นหาหอพัก และรายละเอียดหอพัก
+รวมงาน **11 พฤศจิกายน 2026**: หน้าแรก ค้นหาหอพัก และรายละเอียดของตั๋ม พร้อม Login/Register/Edit Profile จาก branch ฟลุ๊ค รวม 6 หน้า
 
 ใช้ **HTML + CSS + JavaScript ธรรมดา** ไม่มี framework, dependencies หรือขั้นตอน build เปิด index.html ด้วยเบราว์เซอร์ได้เลย
 
@@ -22,9 +22,17 @@
 | index.html | หน้าแรก |
 | search.html | ค้นหาและตัวกรอง |
 | dorm.html | รายละเอียดหอพัก |
-| style.css | รูปแบบร่วมและ responsive |
-| script.js | ข้อมูลตัวอย่าง ฟังก์ชันค้นหา และการแสดงผลทั้ง 3 หน้า |
+| login.html, register.html, edit-profile.html | หน้าสมาชิกและแก้ไขโปรไฟล์ของฟลุ๊ค (ตัวอย่าง ยังไม่มี Auth) |
+| style.css, script.js | CSS ส่วนกลาง และ navbar/footer/dialog/helpers คุยกันก่อนแก้ |
+| catalog-data.js | ข้อมูลตัวอย่างหอพัก มหาวิทยาลัย สิ่งอำนวยความสะดวก ตั๋มดูแล |
+| catalog.css, catalog.js | CSS และฟังก์ชันเฉพาะ Home/Search/Dorm Details ตั๋มดูแล |
+| auth.css, auth.js | CSS และการตรวจฟอร์ม Login/Register/Edit Profile ฟลุ๊คดูแล |
 | tests/catalog.test.cjs | ตรวจพฤติกรรมการค้นหา/กรอง/เรียง/คะแนน โดยไม่ติดตั้งแพ็กเกจ |
+| tests/integration.test.cjs | ตรวจโมดูลร่วม ฟอร์ม และไฟล์ที่แต่ละหน้าเรียกใช้ |
+
+โหลด CSS ตามลำดับ `style.css` → CSS ของหน้าตัวเอง และโหลด JS แบบ `defer` ตามลำดับ `catalog-data.js` → `script.js` → JS ของหน้าตัวเอง อย่าโหลด `catalog.js` ในหน้าสมาชิก
+
+โค้ดใช้ namespace `globalThis.Hornaidee`: ข้อมูลอยู่ `dorms`, `universities`, `amenityNames`; helper อยู่ `ui`; ตัวตรวจฟอร์มอยู่ `auth.validateAuthValues` เมื่อเพิ่ม API จริงให้ตกลงชื่อฟังก์ชันและผลลัพธ์ก่อนเปลี่ยนจุดเรียกข้ามส่วน
 
 ข้อมูลสาธิตมี 5 หอพัก 2 มหาวิทยาลัย และ 9 รีวิว ตัวเลขบนหน้าจอคำนวณจากรายการนี้ รูปหอและตำแหน่งเป็นภาพประกอบ ข้อมูลทั้งหมดใช้ทดลองเท่านั้น ยังไม่เชื่อมฐานข้อมูล
 
@@ -39,7 +47,11 @@
 ถ้ามี Node.js สามารถตรวจฟังก์ชันด้วยคำสั่ง:
 
     node --check script.js
-    node --test tests/catalog.test.cjs
+    node --check catalog-data.js
+    node --check catalog.js
+    node --check auth.js
+    node --test tests/*.test.cjs
+    git diff --check
 
 Node.js ใช้สำหรับตรวจโค้ดเท่านั้น ไม่จำเป็นต่อการเปิดเว็บ
 
@@ -51,6 +63,14 @@ Node.js ใช้สำหรับตรวจโค้ดเท่านั้
 | ป่าน | Reviews / Write Review / Profile และส่วนบันทึกหอพักตามแผน |
 | ฟลุ๊ค | Login / Register / Edit Profile และตรวจสถานะล็อกอิน |
 
-ปุ่มเข้าสู่ระบบ บันทึก เขียนรีวิว และดูรีวิวทั้งหมด แจ้งว่า “ยังไม่เปิดใช้งาน” ในรอบนี้ ส่วนที่เพื่อนรับช่วงมีชื่อ data-action เป็น login, favorite, write-review, reviews และ data-dorm-id บนปุ่มของหอพัก แต่ยังไม่มีการเข้าสู่ระบบหรือบันทึกข้อมูลจริง
+ปุ่มเข้าสู่ระบบเปิด `login.html` ได้แล้ว แต่ฟอร์มสมาชิกเพียงตรวจรูปแบบข้อมูล ไม่เข้าสู่ระบบ สมัครสมาชิก หรือบันทึกโปรไฟล์จริง และไม่เก็บบัญชีหรือรหัสผ่านจำลอง `auth.css` / `auth.js` ถูกเติมในรอบรวมนี้ เพราะ HTML ของฟลุ๊คอ้างถึงแต่ยังไม่มีไฟล์ใน branch
+
+ปุ่มบันทึก เขียนรีวิว ดูรีวิวทั้งหมด และโปรไฟล์ ยังแจ้งว่า “ยังไม่เปิดใช้งาน” ส่วนที่เพื่อนรับช่วงมี `data-action` เป็น favorite, write-review, reviews, profile และ `data-dorm-id` บนปุ่มของหอพัก
+
+branch `revie-page` ยังตรงกับ main เดิม ไม่มี commit ใหม่ของป่านให้รวม เมื่อส่งงานให้แยก `reviews.css` / `reviews.js` ตามส่วนของตนเอง ตอนนี้ยังไม่มีไฟล์เหล่านี้ ไม่ถือว่าโปรเจกต์ครบ 9 หน้า
+
+**ทุกคนต้อง merge main ล่าสุดเข้า branch ตัวเองก่อนแก้ต่อ** อ่านขั้นตอนและขอบเขตไฟล์ใน [docs/team-workflow.md](docs/team-workflow.md) ก่อนส่ง Pull Request ให้ตั๋มรวมทีละงาน
+
+ก่อนส่งงานให้ตรวจจอคอมและมือถือด้วยเบราว์เซอร์จริงด้วย การทดสอบ Node ไม่ได้ยืนยันหน้าตาหรือ layout
 
 อ่าน CONTEXT.md และ docs/requirements.md สำหรับแผนเต็ม ภาพอ้างอิงอยู่ใน docs/references/ ข้อกำหนด React เดิมถูกแทนด้วยคำสั่งล่าสุดที่ให้ใช้ HTML/CSS/JS สำหรับงานรอบนี้

@@ -7,9 +7,11 @@
   <title>สมัครสมาชิก — หอไหนดี</title>
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="auth.css">
+  <script src="catalog-data.js" defer></script>
+  <script src="script.js" defer></script>
   <script src="auth.js" defer></script>
 </head>
-<body>
+<body data-page="register">
 <div class="auth">
   <aside class="auth-side">
     <a class="brand" href="index.html"><span class="brand-mark">ห</span>หอไหนดี</a>
@@ -19,18 +21,19 @@
       <p class="muted">อ่านรีวิว เปรียบเทียบตัวเลือก และแบ่งปันประสบการณ์เพื่อช่วยเพื่อนนักศึกษา</p>
       <div class="auth-preview" aria-hidden="true">
         <div class="auth-photo">ภาพหอพัก</div>
-        <div class="auth-rating"><strong>★ 4.7</strong><span>จากผู้เข้าพักจริง</span></div>
+        <div class="auth-rating"><strong>★ 4.7</strong><span>คะแนนตัวอย่าง</span></div>
       </div>
     </div>
     <p class="muted">หอพัก · รีวิว · ชุมชนนักศึกษา</p>
   </aside>
   <main class="auth-main">
     <p class="auth-switch">มีบัญชีอยู่แล้ว? <a href="login.html">เข้าสู่ระบบ</a></p>
-    <form class="auth-form" data-auth="register" novalidate>
+    <form class="auth-form" data-auth="register" method="post" novalidate>
+      <p class="auth-notice">หน้าตัวอย่าง · ยังไม่เชื่อมระบบสมาชิกและไม่บันทึกรหัสผ่าน</p>
       <h2>สมัครสมาชิก</h2>
       <p class="muted">สร้างบัญชีเพื่อเขียนรีวิวและบันทึกหอพักที่สนใจ</p>
       <label for="username">ชื่อผู้ใช้
-        <input id="username" name="username" placeholder="ชื่อที่จะแสดงในรีวิว" autocomplete="username" required>
+        <input id="username" name="username" pattern="[a-z0-9_]{3,30}" minlength="3" maxlength="30" placeholder="ชื่อที่จะแสดงในรีวิว" autocomplete="username" required>
       </label>
       <label for="email">อีเมล
         <input id="email" name="email" type="email" placeholder="example@email.com" autocomplete="email" required>
@@ -55,11 +58,12 @@
           <label><input type="radio" name="status" value="general"> ผู้ใช้งานทั่วไป</label>
         </div>
       </fieldset>
-      <button class="button primary full" type="submit">สมัครสมาชิก</button>
+      <button class="button primary full" type="submit" disabled>สมัครสมาชิก</button>
       <p class="form-status" role="status" hidden></p>
       <p class="terms">การสมัครหมายถึงคุณยอมรับเงื่อนไขการใช้งานและนโยบายความเป็นส่วนตัว</p>
     </form>
   </main>
 </div>
+<noscript><p class="noscript">เปิด JavaScript เพื่อทดลองฟอร์ม หน้านี้ยังไม่เชื่อมระบบสมาชิกจริง</p></noscript>
 </body>
 </html>
