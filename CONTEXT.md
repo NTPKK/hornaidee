@@ -1,6 +1,16 @@
 # Project Context: หอไหนดี
 
-เอกสารบริบทสำหรับ Codex และผู้พัฒนา อัปเดต 7 พฤศจิกายน 2026
+เอกสารบริบทสำหรับ Codex และผู้พัฒนา อัปเดต 11 พฤศจิกายน 2026
+
+## คำสั่งล่าสุด — รวมงานทีมและแยกไฟล์ CSS/JS
+
+ผู้ใช้สั่งรวมไฟล์จากแต่ละ branch และจัด CSS/JS เพื่อทำงานต่อร่วมกัน รอบนี้รวม Home/Search/Dorm Details ของตั๋ม กับ Login/Register/Edit Profile จาก `Add-SignIn-SignUp-Edit` ของฟลุ๊ค รวม 6 หน้า `revie-page` ยังเท่ากับ main เดิม จึงยังไม่มีหน้าของป่านให้รวม
+
+แยก `style.css` / `script.js` เป็นส่วนกลาง, `catalog-data.js` เป็นข้อมูลตัวอย่าง, `catalog.css` / `catalog.js` เป็นส่วนตั๋ม และ `auth.css` / `auth.js` เป็นส่วนฟลุ๊ค ไฟล์ auth ทั้งสองเดิมถูก HTML อ้างถึงแต่ยังไม่มีใน branch จึงเติมรูปแบบและตัวตรวจฟอร์มให้ทดลองได้ โดยไม่เพิ่ม backend/Auth จริง
+
+ยังใช้ HTML/CSS/JavaScript ธรรมดา ไม่มี framework/dependencies/Supabase ไม่เก็บบัญชีหรือรหัสผ่านจำลอง หน้าแก้โปรไฟล์เป็นข้อมูลตัวอย่างและยังไม่มี Auth guard ปุ่มรีวิว/บันทึก/โปรไฟล์แจ้งว่ายังไม่เปิดใช้ อ่าน [วิธีแบ่งไฟล์และรวมงาน](docs/team-workflow.md) ก่อนทำงานต่อ ทุกคนต้อง merge main ล่าสุดเข้า branch ตัวเองก่อนแก้
+
+เนื้อหาสถานะ 7 พฤศจิกายนด้านล่างเป็นประวัติ ส่วนแผน React/Supabase และ 9 หน้าเป็นแผนระยะถัดไป ไม่ใช่สิ่งที่ทำเสร็จใน repo ตอนนี้ ห้ามเริ่มพัฒนางานของเพื่อนเพิ่มโดยไม่ได้รับคำสั่ง
 
 ## งานของตั๋ม — เป้าหมาย 7 ธันวาคม
 
@@ -8,7 +18,7 @@
 
 การแบ่งงาน: ตั๋มทำ Home/Search/Dorm Details; ป่านทำ Reviews/Write Review/Profile; ฟลุ๊คทำ Login/Register/Edit Profile ปุ่มที่ไปส่วนของเพื่อนแจ้งว่ายังไม่เปิดใช้งานไว้ก่อน ไม่ถือว่ารีวิวหรือสมาชิกเสร็จแล้ว
 
-## คำสั่งล่าสุด — ใช้ส่วนนี้ก่อนแผนเดิมด้านล่าง
+## ขอบเขตก่อนรวมงานทีม — 7 พฤศจิกายน
 
 ผู้ใช้เลือกทำเฉพาะ 3 หน้าในภาพ: Home, Search และ Dorm Details ส่วนที่เหลือให้เพื่อนทำ และกำหนดใหม่ให้ใช้ **HTML + CSS + JavaScript ธรรมดา** ทำเพียงโครงเล็ก ๆ ให้ใส่ repo ได้ก่อน ไม่เพิ่ม framework หรือระบบเต็ม
 
@@ -24,7 +34,7 @@
 
 - Workspace: `C:\Users\User\Documents\ChatGPT\WebPro`
 - ตรวจพบ Git repository ใน workspace นี้ ก่อนเพิ่มบริบทยังไม่มีไฟล์โค้ดแอปหรือ package.json
-- มีเว็บ HTML/CSS/JS สำหรับหน้าของตั๋มและข้อมูลตัวอย่างแล้ว ไม่ต้องติดตั้ง dependencies ยังไม่เชื่อม Supabase หรือ deploy
+- มีเว็บ HTML/CSS/JS 6 หน้า: ตั๋ม 3 หน้า และหน้าสมาชิกต้นแบบของฟลุ๊ค 3 หน้า ไม่ต้องติดตั้ง dependencies ยังไม่เชื่อม Supabase หรือ deploy
 - Git remote: https://github.com/xztumzx/hornaidee.git (repo ส่วนตัว)
 - ยังไม่มี Supabase URL/key หรือไฟล์ Figma ที่อ่าน components/tokens ได้ ภาพที่มีเป็น raster exports
 

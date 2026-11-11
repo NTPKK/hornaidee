@@ -7,6 +7,7 @@
   <title>แก้ไขโปรไฟล์ — หอไหนดี</title>
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="auth.css">
+  <script src="catalog-data.js" defer></script>
   <script src="script.js" defer></script>
   <script src="auth.js" defer></script>
 </head>
@@ -16,11 +17,11 @@
   <main id="main-content" class="container section profile-layout">
     <nav class="side-menu" aria-label="เมนูโปรไฟล์">
       <a href="edit-profile.html" aria-current="page">ข้อมูลส่วนตัว</a>
-      <a href="#">โปรไฟล์สาธารณะ</a>
-      <a href="#">หอพักที่บันทึก</a>
+      <a href="#" data-action="profile">โปรไฟล์สาธารณะ</a>
+      <a href="#" data-action="profile">หอพักที่บันทึก</a>
     </nav>
     <section class="profile-card">
-      <p class="breadcrumb"><a href="#">โปรไฟล์</a> › แก้ไขโปรไฟล์</p>
+      <p class="breadcrumb"><a href="#" data-action="profile">โปรไฟล์</a> › แก้ไขโปรไฟล์</p>
       <h1>แก้ไขโปรไฟล์</h1>
       <p class="muted">จัดการรูปโปรไฟล์ ข้อมูลส่วนตัว และมหาวิทยาลัยของคุณ</p>
       <div class="avatar-row">
@@ -31,13 +32,14 @@
           <button class="button" type="button" disabled title="ยังไม่เปิดใช้งาน">อัปโหลดรูป</button>
         </div>
       </div>
-      <form class="profile-form" data-auth="profile" novalidate>
+      <p class="auth-notice">โปรไฟล์ตัวอย่าง · ยังไม่มีบัญชีจริงและยังไม่บันทึกข้อมูล</p>
+      <form class="profile-form" data-auth="profile" method="post" novalidate>
         <div class="two-columns">
           <label for="display">ชื่อที่แสดง
-            <input id="display" name="display" value="อิงฟ้า พรชัย" maxlength="80">
+            <input id="display" name="display" value="อิงฟ้า พรชัย" maxlength="80" required>
           </label>
           <label for="username">ชื่อผู้ใช้
-            <input id="username" name="username" value="ingfa" pattern="[a-z0-9_]{3,30}">
+            <input id="username" name="username" value="ingfa" pattern="[a-z0-9_]{3,30}" required>
           </label>
         </div>
         <label for="email">อีเมล
@@ -58,11 +60,12 @@
             </select>
           </label>
         </div>
-        <button class="button primary" type="submit">บันทึกการเปลี่ยนแปลง</button>
+        <button class="button primary" type="submit" disabled>บันทึกการเปลี่ยนแปลง</button>
         <p class="form-status" role="status" hidden></p>
       </form>
     </section>
   </main>
   <footer id="footer"></footer>
+<noscript><p class="noscript">เปิด JavaScript เพื่อทดลองฟอร์ม หน้านี้ยังไม่เชื่อมระบบสมาชิกจริง</p></noscript>
 </body>
 </html>

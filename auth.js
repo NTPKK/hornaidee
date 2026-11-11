@@ -1,0 +1,64 @@
+// ฟลุ๊ค: ฟอร์ม Login / Register / Edit Profile
+// ตรวจฟอร์มต้นแบบเท่านั้น ยังไม่มี Auth API และไม่เก็บรหัสผ่านหรือบัญชีจำลอง
+(function (root) {
+  'use strict'
+  const app = root.Hornaidee ||= {}
+
+  function validateAuthValues(mode, values) {
+    const errors = {}
+    const username = String(values.username || '').trim()
+    const email = String(values.email || '').trim()
+    const password = String(values.password || '')
+    if (mode === 'register' || mode === 'profile') {
+      if (!/^[a-z0-9_]{3,30}$/.test(username)) errors.username = 'ชื่อผู้ใช้ต้องเป็น a-z, 0-9 หรือ _ จำนวน 3–30 ตัว'
+      if (!['student', 'general'].includes(values.status)) errors.status = 'กรุณาเลือกสถานะที่ถูกต้อง'
+      if (values.university && !(app.universities || []).some((item) => item.id === values.university)) {
+        errors.university = 'กรุณาเลือกมหาวิทยาลัยจากรายการ หรือเลือกไม่ระบุ'
+      }
+    }
+    if (mode === 'login' || mode === 'register') {
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) errors.email = 'กรุณากรอกอีเมลให้ถูกต้อง'
+      if (!password) errors.password = 'กรุณากรอกรหัสผ่าน'
+    }
+    if (mode === 'register') {
+      if (password.length < 8) errors.password = 'รหัสผ่านต้องยาวอย่างน้อย 8 ตัวอักษร'
+      if (password !== String(values.confirm || '')) errors.confirm = 'รหัสผ่านและยืนยันรหัสผ่านไม่ตรงกัน'
+    }
+    if (mode === 'profile') {
+      const display = String(values.display || '').trim()
+      if (!display || display.length > 80) errors.display = 'ชื่อที่แสดงต้องมี 1–80 ตัวอักษร'
+    }
+    return errors
+  }
+
+  app.auth = Object.freeze({ validateAuthValues })
+  if (typeof document === 'undefined') return
+
+  for (const form of document.querySelectorAll('form[data-auth]')) {
+    const feedback = form.querySelector('.form-status')
+    const submit = form.querySelector('[type="submit"]')
+
+    function clearErrors() {
+      for (const field of form.querySelectorAll('[aria-invalid="true"]')) field.removeAttribute('aria-invalid')
+      feedback.hidden = true
+    }
+    form.addEventListener('input', clearErrors)
+    form.addEventListener('change', clearErrors)
+    form.addEventListener('submit', (event) => {
+      event.preventDefault()
+      clearErrors()
+      const errors = validateAuthValues(form.dataset.auth, Object.fromEntries(new FormData(form)))
+      for (const name of Object.keys(errors)) {
+        for (const field of form.querySelectorAll('[name="' + name + '"]')) field.setAttribute('aria-invalid', 'true')
+      }
+      const first = Object.keys(errors)[0]
+      feedback.hidden = false
+      feedback.dataset.state = first ? 'error' : 'notice'
+      feedback.textContent = first ? errors[first]
+        : 'ตรวจรูปแบบข้อมูลผ่านแล้ว แต่หน้านี้ยังไม่เชื่อมระบบสมาชิก จึงยังไม่ได้เข้าสู่ระบบ สมัครสมาชิก หรือบันทึกข้อมูล'
+      if (first) form.querySelector('[name="' + first + '"]')?.focus()
+    })
+    // Enable only after the submit handler is attached; no accidental native credential submission.
+    submit.disabled = false
+  }
+})(globalThis)
