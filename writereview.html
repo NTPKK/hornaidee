@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>เขียนรีวิวหอพัก | หอไหนดี</title>
   <link rel="stylesheet" href="writereview.css">
+  <script src="writeReview.js"></script>
 </head>
 <body>
 
@@ -13,11 +14,11 @@
   <header class="site-header">
     <div class="header-left">
       <a href="/" class="brand">
-        <span class="brand-mark" aria-hidden="true">ห</span>
+        <span class="brand-logo">ห</span>
         <span class="brand-name">หอไหนดี</span>
       </a>
 
-      <nav class="main-nav" aria-label="เมนูหลัก">
+      <nav>
         <ul>
           <li><a href="/">หน้าแรก</a></li>
           <li><a href="/search">ค้นหาหอพัก</a></li>
@@ -27,8 +28,7 @@
     </div>
 
     <div class="header-right">
-      <p class="location-badge" title="มหาวิทยาลัยเทคโนโลยีพระจอมเกล้าธนบุรี (บางมด)">
-        <span aria-hidden="true">✧</span>
+      <p class="university">
         มหาวิทยาลัยเทคโนโลยีพระจอมเกล้าธนบุรี (บางมด)
       </p>
       <a href="/login" class="login-link">เข้าสู่ระบบ</a>
@@ -40,7 +40,7 @@
 
     <article class="review-card" aria-labelledby="page-title">
 
-      <nav class="breadcrumb" aria-label="เส้นทางนำทาง">
+      <nav class="dormDetail">
         <ol>
           <li><a href="/dorms/abc123">บ้านสวนเรสซิเดนซ์</a></li>
           <li aria-current="page">เขียนรีวิว</li>
@@ -66,6 +66,9 @@
 
         <fieldset class="field">
           <legend>คะแนนโดยรวม <span class="required">(จำเป็น)</span></legend>
+          
+
+          <!-- ใช้ event bubbling เดี๋ยวมาแก้ -->
 
           <!-- ดาวเรียงจาก 5 → 1 ใน DOM แล้วใช้ CSS กลับทิศ เพื่อให้ไฮไลต์ได้ด้วย CSS ล้วน -->
           <div class="star-rating">

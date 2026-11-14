@@ -1,4 +1,3 @@
-/* ===================== ข้อมูลจำลอง ===================== */
 const mockDorm = {
   id: "abc123",
   name: "บ้านสวนเรสซิเดนซ์",
@@ -7,36 +6,10 @@ const mockDorm = {
   image_url: "",
 };
 
-const mockReviews = [
-  {
-    id: "1",
-    author_name: "พิมพ์ชนก",
-    rating: 5,
-    title: "เดินไปเรียนสะดวกและห้องสะอาด",
-    body: "หออยู่ใกล้มหาวิทยาลัย เดินทางง่าย ห้องสะอาด เจ้าของตอบไว มีเครื่องซักผ้าและที่จอดรถเพียงพอ",
-    created_at: "2026-09-12T10:00:00Z",
-  },
-  {
-    id: "2",
-    author_name: "ธนกร",
-    rating: 4,
-    title: "ทำเลดี คุ้มกับราคา",
-    body: "ใกล้ร้านอาหารและป้ายรถเมล์ ช่วงเย็นอาจมีเสียงจากถนนบ้าง แต่โดยรวมพักสบาย",
-    created_at: "2026-09-04T10:00:00Z",
-  },
-  {
-    id: "3",
-    author_name: "นภัส",
-    rating: 5,
-    title: "สิ่งอำนวยความสะดวกครบ",
-    body: "อินเทอร์เน็ตใช้งานได้ดี พื้นที่ส่วนกลางสะอาด ระบบคีย์การ์ดทำให้รู้สึกปลอดภัย",
-    created_at: "2026-08-21T10:00:00Z",
-  },
-];
+const API = "http://localhost:3000";
 
 /* ===================== Helpers ===================== */
 const $ = (id) => document.getElementById(id);
-
 const esc = (s) =>
   String(s).replace(/[&<>"']/g, (c) =>
     ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -54,9 +27,9 @@ const formatDate = (iso) =>
   });
 
 /* ===================== Render ===================== */
-function renderDorm(dorm) {
-  $("crumb-dorm").textContent = dorm.name;
-  $("crumb-dorm").href = `/dorms/${dorm.id}`;
+function getDormInfo(dorm) {
+  $("dormname").textContent = dorm.name;
+  $("dormname").href = `/dorms/${dorm.id}`;
   $("page-title").textContent = `รีวิว${dorm.name}`;
 
   $("dorm-card").innerHTML = `
@@ -74,7 +47,7 @@ function renderDorm(dorm) {
     <a href="/dorms/${dorm.id}" class="btn btn-outline">ดูข้อมูลหอพัก</a>`;
 }
 
-function renderSummary(reviews) {
+function getSummary(reviews) {
   const total = reviews.length;
   const avg = total ? reviews.reduce((s, r) => s + r.rating, 0) / total : 0;
   const percent = (star) =>
@@ -97,7 +70,7 @@ function renderSummary(reviews) {
   $("list-title").textContent = `รีวิวทั้งหมด ${total}`;
 }
 
-function renderReviews(reviews, sort) {
+function getReviews(reviews, sort) {
   const sorted = [...reviews].sort((a, b) => {
     if (sort === "highest") return b.rating - a.rating;
     if (sort === "lowest") return a.rating - b.rating;
@@ -123,10 +96,29 @@ function renderReviews(reviews, sort) {
       </article>
     </li>`).join("");
 }
-
 /* ===================== Init ===================== */
-renderDorm(mockDorm);
-renderSummary(mockReviews);
-renderReviews(mockReviews, "newest");
+async function init() {
+  try {
+    const res = await fetch(`${API}/dormreview`);
+    if (!res.ok) throw new Error(`โหลดรีวิวไม่สำเร็จ (${res.status})`);
+    const rows = await res.json();
 
-$("sort").addEventListener("change", (e) => renderReviews(mockReviews, e.target.value));
+    // database ใช้ชื่อ comment_text และอาจไม่มี author_name จึงแปลงให้ตรงกับที่ฟังก์ชันแสดงผลใช้
+    const reviews = rows.map((r) => ({
+      ...r,
+      body: r.comment_text,
+      author_name: r.author_name || "ผู้ใช้",
+    }));
+
+    getDormInfo(mockDorm);
+    getSummary(reviews);
+    getReviews(reviews, "newest");
+
+    $("sort").addEventListener("change", (e) => getReviews(reviews, e.target.value));
+  } catch (err) {
+    console.error(err);
+    $("page-title").textContent = "โหลดข้อมูลไม่สำเร็จ";
+  }
+}
+
+init();

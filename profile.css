@@ -1,180 +1,159 @@
-:root {
-  /* Colors */
-  --color-white: #FFFFFF;
-  --color-text: #1E293B;
-  --color-text-muted: #64748B;
-  --color-text-soft: #475569;
-  --color-text-faint: #94A3B8;
-  --color-accent: #5C677D;
-  --color-star: #334155;
- 
-  --color-border: #E2E8F0;
-  --color-border-strong: #CBD5E1;
- 
-  --color-surface: #F1F5F9;
-  --color-surface-hover: #F8FAFC;
-  --color-cover: #ECEFF1;
-  --color-avatar-large: #DDE2E5;
- 
-  /* Layout */
-  --page-padding-x: 40px;
-  --container-wide: 1120px;
-  --container-narrow: 1040px;
-  --radius-sm: 6px;
-  --radius-md: 12px;
-  --radius-pill: 20px;
-}
- 
+/* ==========================================================================
+   Profile Page
+   ========================================================================== */
+
+/* --- Design Tokens ------------------------------------------------------- */
+
 /* --- Base ---------------------------------------------------------------- */
 body {
-  background-color: var(--color-white);
-  color: var(--color-text);
+  background-color: #FFFFFF;
+  color: #16345A;
 }
- 
+
 .profile-page-container {
   display: flex;
   flex-direction: column;
   min-height: 100vh;
 }
- 
+
 /* --- Skeleton Loading ---------------------------------------------------- */
 .skeleton-text {
   display: inline-block;
   width: 100%;
   height: 1em;
-  background-color: var(--color-border);
+  background-color: #D7E3F2;
   border-radius: 4px;
 }
- 
+
 .skeleton-text.short  { width: 40%; }
 .skeleton-text.medium { width: 60%; }
 .skeleton-text.long   { width: 80%; }
- 
+
 /* --- Navbar -------------------------------------------------------------- */
 .navbar {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 16px var(--page-padding-x);
-  background-color: var(--color-white);
-  border-bottom: 1px solid var(--color-border);
+  padding: 16px 40px;
+  background-color: #FFFFFF;
+  border-bottom: 1px solid #D7E3F2;
 }
- 
+
 .navbar-left {
   display: flex;
   align-items: center;
   gap: 40px;
 }
- 
+
 .navbar-right {
   display: flex;
   align-items: center;
   gap: 16px;
 }
- 
+
 .logo {
   display: flex;
   align-items: center;
   gap: 12px;
 }
- 
+
 .logo-icon {
   display: flex;
   align-items: center;
   justify-content: center;
   width: 32px;
   height: 32px;
-  background-color: var(--color-accent);
-  color: var(--color-white);
+  background-color: #2367D1;
+  color: #FFFFFF;
   border-radius: 8px;
   font-size: 16px;
   font-weight: bold;
 }
- 
+
 .logo-text {
-  color: var(--color-text);
+  color: #16345A;
   font-size: 18px;
   font-weight: 700;
 }
- 
+
 .nav-links {
   display: flex;
   gap: 24px;
 }
- 
+
 .nav-links a {
-  color: var(--color-text-muted);
+  color: #5E7188;
   font-size: 15px;
   font-weight: 500;
   text-decoration: none;
 }
- 
+
 .nav-links a:hover,
 .nav-links a.active {
-  color: var(--color-text);
+  color: #16345A;
 }
- 
+
 .location-badge {
   display: flex;
   align-items: center;
   gap: 6px;
   padding: 8px 16px;
-  background-color: var(--color-surface);
-  border-radius: var(--radius-pill);
-  color: var(--color-text-muted);
+  background-color: #EAF4FF;
+  border-radius: 20px;
+  color: #5E7188;
   font-size: 13px;
 }
- 
+
 .pin-icon {
   width: 14px;
   height: 14px;
 }
- 
+
 .login-link {
-  color: var(--color-text);
+  color: #16345A;
   font-size: 15px;
   font-weight: 600;
   text-decoration: none;
 }
- 
+
 .user-avatar {
   display: flex;
   align-items: center;
   justify-content: center;
   width: 36px;
   height: 36px;
-  background-color: var(--color-border);
-  color: var(--color-text-soft);
+  background-color: #D7E3F2;
+  color: #3D5876;
   border-radius: 50%;
   font-size: 14px;
   font-weight: 600;
 }
- 
+
 /* --- Cover --------------------------------------------------------------- */
 .cover-area {
   position: relative;
   height: 150px;
-  background-color: var(--color-cover);
+  background-color: #EAF4FF;
 }
- 
+
 .cover-label {
   position: absolute;
-  right: var(--page-padding-x);
+  right: 40px;
   bottom: 16px;
-  color: var(--color-text-faint);
+  color: #6A7C92;
   font-size: 12px;
 }
- 
+
 /* --- User Info ----------------------------------------------------------- */
 .user-info-section {
   position: relative;
   z-index: 10;
   width: 100%;
-  max-width: var(--container-wide);
+  max-width: 1120px;
   margin: 0 auto;
-  padding: 0 var(--page-padding-x);
+  padding: 0 40px;
 }
- 
+
 .user-info-container {
   display: flex;
   align-items: flex-end;
@@ -182,22 +161,22 @@ body {
   margin-top: -60px;
   margin-bottom: 32px;
 }
- 
+
 .user-avatar-large {
   display: flex;
   align-items: center;
   justify-content: center;
   width: 120px;
   height: 120px;
-  background-color: var(--color-avatar-large);
-  border: 4px solid var(--color-white);
+  background-color: #FFF0AC;
+  border: 4px solid #FFFFFF;
   border-radius: 50%;
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
-  color: var(--color-text-soft);
+  color: #3D5876;
   font-size: 32px;
   font-weight: 700;
 }
- 
+
 .user-details-row {
   display: flex;
   flex: 1;
@@ -205,102 +184,102 @@ body {
   align-items: flex-end;
   padding-bottom: 8px;
 }
- 
+
 .user-text {
   width: 100%;
   max-width: 500px;
 }
- 
+
 .user-text h1 {
   min-height: 28px;
   margin-bottom: 6px;
-  color: var(--color-text);
+  color: #16345A;
   font-size: 22px;
 }
- 
+
 .user-meta {
   min-height: 20px;
-  color: var(--color-text-muted);
+  color: #5E7188;
   font-size: 14px;
 }
- 
+
 .edit-profile-btn {
   padding: 8px 16px;
-  background-color: var(--color-white);
-  border: 1px solid var(--color-border-strong);
-  border-radius: var(--radius-pill);
-  color: var(--color-text-soft);
+  background-color: #FFFFFF;
+  border: 1px solid #CDDEF4;
+  border-radius: 20px;
+  color: #3D5876;
   font-size: 13px;
   font-weight: 600;
   white-space: nowrap;
   cursor: pointer;
 }
- 
+
 .edit-profile-btn:hover {
-  background-color: var(--color-surface-hover);
+  background-color: #F4F8FD;
 }
- 
+
 /* --- Stats & Tabs -------------------------------------------------------- */
 .stats-and-tabs-section {
-  padding: 0 var(--page-padding-x);
-  border-bottom: 1px solid var(--color-border);
+  padding: 0 40px;
+  border-bottom: 1px solid #D7E3F2;
 }
- 
+
 .content-container {
   width: 100%;
-  max-width: var(--container-narrow);
+  max-width: 1040px;
   margin: 0 auto;
 }
- 
+
 .stats-row {
   display: flex;
   align-items: center;
   gap: 32px;
   margin-bottom: 32px;
 }
- 
+
 .stat-item {
   display: flex;
   flex-direction: column;
 }
- 
+
 .stat-number {
-  color: var(--color-text);
+  color: #16345A;
   font-size: 22px;
   font-weight: 700;
 }
- 
+
 .stat-label {
   margin-top: 4px;
-  color: var(--color-text-muted);
+  color: #5E7188;
   font-size: 12px;
 }
- 
+
 .stat-divider {
   width: 1px;
   height: 28px;
-  background-color: var(--color-border);
+  background-color: #D7E3F2;
 }
- 
+
 .profile-tabs {
   display: flex;
   gap: 32px;
 }
- 
+
 .tab-item {
   padding-bottom: 12px;
   border-bottom: 3px solid transparent;
-  color: var(--color-text-muted);
+  color: #5E7188;
   font-size: 15px;
   font-weight: 600;
   text-decoration: none;
 }
- 
+
 .tab-item.active {
-  border-bottom-color: var(--color-accent);
-  color: var(--color-text);
+  border-bottom-color: #2367D1;
+  color: #16345A;
 }
- 
+
 /* --- Main Layout --------------------------------------------------------- */
 .main-content {
   display: flex;
@@ -308,81 +287,81 @@ body {
   justify-content: center;
   gap: 32px;
   width: 100%;
-  max-width: var(--container-wide);
+  max-width: 1120px;
   margin: 0 auto;
-  padding: 32px var(--page-padding-x);
+  padding: 32px 40px;
 }
- 
+
 .section-header {
   display: flex;
   justify-content: space-between;
   align-items: center;
   margin-bottom: 20px;
 }
- 
+
 .section-header h2 {
-  color: var(--color-text);
+  color: #16345A;
   font-size: 18px;
 }
- 
+
 .view-all-link {
-  color: var(--color-text-soft);
+  color: #3D5876;
   font-size: 14px;
   text-decoration: none;
 }
- 
+
 /* --- Reviews (left column) ----------------------------------------------- */
 .reviews-list-section {
   flex: 2;
 }
- 
+
 .review-cards-container {
   display: flex;
   flex-direction: column;
   gap: 16px;
 }
- 
+
 .review-card {
   padding: 24px;
-  background-color: var(--color-white);
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius-md);
+  background-color: #FFFFFF;
+  border: 1px solid #D7E3F2;
+  border-radius: 12px;
 }
- 
+
 .review-card h3 {
   min-height: 20px;
   margin-bottom: 12px;
-  color: var(--color-text);
+  color: #16345A;
   font-size: 16px;
 }
- 
+
 .rating-stars {
   display: flex;
   gap: 4px;
   margin-bottom: 12px;
 }
- 
+
 .star-icon {
   width: 14px;
   height: 14px;
 }
- 
+
 .star-icon.active {
-  fill: var(--color-star);
+  fill: #2367D1;
 }
- 
+
 .review-text {
   margin-bottom: 12px;
-  color: var(--color-text-muted);
+  color: #5E7188;
   font-size: 14px;
   line-height: 1.6;
 }
- 
+
 .review-date {
-  color: var(--color-text-faint);
+  color: #6A7C92;
   font-size: 12px;
 }
- 
+
 /* --- Sidebar (right column) ---------------------------------------------- */
 .sidebar-section {
   display: flex;
@@ -391,33 +370,33 @@ body {
   gap: 20px;
   max-width: 320px;
 }
- 
+
 .sidebar-card {
   padding: 24px;
-  background-color: var(--color-white);
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius-md);
+  background-color: #FFFFFF;
+  border: 1px solid #D7E3F2;
+  border-radius: 12px;
 }
- 
+
 .sidebar-card h3 {
   margin-bottom: 16px;
-  color: var(--color-text);
+  color: #16345A;
   font-size: 15px;
 }
- 
+
 .saved-dorms-list {
   display: flex;
   flex-direction: column;
   gap: 12px;
   margin-bottom: 16px;
 }
- 
+
 .saved-dorm-item {
   display: flex;
   align-items: center;
   gap: 12px;
 }
- 
+
 .dorm-thumb {
   display: flex;
   flex-shrink: 0;
@@ -425,62 +404,161 @@ body {
   justify-content: center;
   width: 48px;
   height: 48px;
-  background-color: var(--color-surface);
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius-sm);
-  color: var(--color-text-faint);
+  background-color: #EAF4FF;
+  border: 1px solid #D7E3F2;
+  border-radius: 6px;
+  color: #6A7C92;
   font-size: 10px;
 }
- 
+
 .dorm-meta h4 {
   min-height: 16px;
   margin-bottom: 4px;
-  color: var(--color-text);
+  color: #16345A;
   font-size: 13px;
 }
- 
+
 .dorm-meta p {
   min-height: 14px;
-  color: var(--color-text-muted);
+  color: #5E7188;
   font-size: 12px;
 }
- 
+
 .sidebar-link {
   display: inline-block;
-  color: var(--color-text-soft);
+  color: #3D5876;
   font-size: 13px;
   text-decoration: underline;
 }
- 
+
 .university-name {
   margin-bottom: 12px;
-  color: var(--color-text-soft);
+  color: #3D5876;
   font-size: 14px;
   line-height: 1.8;
 }
- 
+
 .change-link {
-  color: var(--color-text-muted);
+  color: #5E7188;
 }
- 
+
 /* --- Footer -------------------------------------------------------------- */
 .footer {
   display: flex;
   justify-content: space-between;
   align-items: center;
   margin-top: 40px;
-  padding: 24px var(--page-padding-x);
-  background-color: var(--color-white);
-  border-top: 1px solid var(--color-border);
-  color: var(--color-text-faint);
+  padding: 24px 40px;
+  background-color: #FFFFFF;
+  border-top: 1px solid #D7E3F2;
+  color: #6A7C92;
   font-size: 13px;
 }
- 
+
 .footer a {
-  color: var(--color-text-faint);
+  color: #6A7C92;
   text-decoration: none;
 }
- 
+
 .footer a:hover {
   text-decoration: underline;
+}
+
+/* ==========================================================================
+   ปรับให้เข้ากับโทนฟ้าของหน้าอื่น (ไม่ใช้ตัวแปร)
+   ========================================================================== */
+body {
+  margin: 0;
+  background-color: #FFFFFF;
+  color: #16345A;
+  font-family: "Sarabun", "Noto Sans Thai", system-ui, sans-serif;
+}
+
+a { color: inherit; }
+
+/* Navbar */
+.navbar {
+  min-height: 64px;
+  padding: 0 40px;
+  border-bottom: 1px solid #D7E3F2;
+}
+.navbar-left { align-self: stretch; gap: 48px; }
+.navbar-right { gap: 12px; min-width: 0; }
+
+.logo-icon { background-color: #2367D1; }
+.logo-text { color: #16345A; }
+
+.nav-links { align-self: stretch; }
+.nav-links a {
+  display: flex;
+  align-items: center;
+  margin-bottom: -1px;
+  border-bottom: 2px solid transparent;
+  color: #16345A;
+}
+.nav-links a:hover { color: #2367D1; }
+.nav-links a.active {
+  border-bottom-color: #2367D1;
+  color: #2367D1;
+}
+
+.location-badge {
+  flex: 0 1 240px;
+  min-width: 0;
+  overflow: hidden;
+  background-color: #FFFFFF;
+  border: 1px solid #CDDEF4;
+  color: #3D5876;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.login-link { flex-shrink: 0; color: #2367D1; white-space: nowrap; }
+
+.user-avatar {
+  flex-shrink: 0;
+  background-color: #FFF0AC;
+  box-shadow: 0 0 0 2px #FFFFFF, 0 0 0 3px #CDDEF4;
+  color: #2367D1;
+}
+.user-avatar a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  color: inherit;
+  text-decoration: none;
+}
+
+/* ภาพโปรไฟล์ใหญ่ */
+.user-avatar-large { color: #2367D1; }
+
+/* ปุ่มแก้ไขโปรไฟล์ (ใช้ได้ทั้ง <button> และ <a>) */
+.edit-profile-btn {
+  display: inline-block;
+  color: #16345A;
+  text-decoration: none;
+}
+.edit-profile-btn:hover { border-color: #2367D1; color: #2367D1; }
+
+/* Tabs / ดาว / ลิงก์ */
+.tab-item.active { color: #16345A; }
+.star-icon:not(.active) { stroke: #2367D1; }
+.view-all-link,
+.sidebar-link { color: #2367D1; }
+.change-link { color: #5E7188; }
+
+/* แก้ skeleton ของหอพักที่บันทึกไม่แสดง + ระยะหัวข้อ */
+.dorm-meta { flex: 1; min-width: 0; }
+.sidebar-card h3,
+.review-card h3,
+.section-header h2 { margin-top: 0; }
+.section-header h2 { margin-bottom: 0; }
+
+@media (max-width: 900px) {
+  .nav-links { display: none; }
+}
+@media (max-width: 560px) {
+  .location-badge { display: none; }
 }
