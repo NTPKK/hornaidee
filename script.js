@@ -50,8 +50,12 @@
 
   document.addEventListener('click', (event) => {
     const button = event.target.closest('[data-action], [data-gallery], [aria-disabled="true"]')
-    if (!button || button.disabled) return
+    if (!button || button.disabled || event.defaultPrevented) return
     event.preventDefault()
+    if (app.catalogActions?.handles(button.dataset.action)) {
+      void app.catalogActions.run(button)
+      return
+    }
     if (button.dataset.action === 'login') {
       location.href = 'login.html'
       return
