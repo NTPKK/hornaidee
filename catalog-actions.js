@@ -3,6 +3,15 @@
   'use strict'
   const app = root.Hornaidee ||= {}
   app.integrations ||= {}
+  // Navigation bridge only. Keep teammates' existing rendering function names.
+  app.integrations.openReviews ||= async ({ dormId }) => {
+    const query = dormId ? '?' + new URLSearchParams({ id: dormId }) : ''
+    root.location.href = 'dormReview.html' + query
+  }
+  app.integrations.writeReview ||= async ({ dormId }) => {
+    if (!dormId) throw new Error('ไม่พบรหัสหอพัก')
+    root.location.href = 'writereview.html?' + new URLSearchParams({ id: dormId })
+  }
   const hooks = { reviews: 'openReviews', 'write-review': 'writeReview', favorite: 'setFavorite' }
   async function run(button) {
     if (button.disabled) return
