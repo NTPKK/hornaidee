@@ -31,7 +31,7 @@
       '<a class="brand" href="index.html"><span class="brand-mark">ห</span>หอไหนดี</a>' +
       '<nav class="main-nav" aria-label="เมนูหลัก"><a ' + (page === 'home' ? 'aria-current="page" class="active"' : '') + ' href="index.html">หน้าแรก</a>' +
       '<a ' + (page === 'search' ? 'aria-current="page" class="active"' : '') + ' href="search.html">ค้นหาหอพัก</a>' +
-      '<button type="button" data-action="reviews">รีวิว</button></nav>' +
+      '<a href="dormReview.html">รีวิว</a></nav>' +
       '<div class="header-actions"><span class="campus-pill" id="header-university">' + escape(currentUniversity?.shortName || 'ค้นหาหอใกล้มหาวิทยาลัย') + '</span>' +
       '<a class="login" href="login.html">เข้าสู่ระบบ</a></div></div></div>' +
       '<div class="demo-banner">โหมดตัวอย่าง · ยังไม่เชื่อมระบบสมาชิกหรือฐานข้อมูล ข้อมูลหอพักและรีวิวใช้สาธิต</div>'
