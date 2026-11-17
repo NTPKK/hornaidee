@@ -46,6 +46,8 @@
     form.addEventListener('change', clearErrors)
     form.addEventListener('submit', (event) => {
       event.preventDefault()
+      // The connected module owns submission once it has loaded successfully.
+      if (root.HornaideeAuth) return
       clearErrors()
       const errors = validateAuthValues(form.dataset.auth, Object.fromEntries(new FormData(form)))
       for (const name of Object.keys(errors)) {
