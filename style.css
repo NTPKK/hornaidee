@@ -261,6 +261,7 @@ input:not([readonly]):focus, select:focus, textarea:focus {
 .brand-intro-logo svg { display: block; width: 100%; height: 100%; }
 .brand-intro-logo :is(path, rect) { transform-box: fill-box; transform-origin: center; }
 html[data-brand-intro] .brand .brand-mark { visibility: hidden; }
+.header-avatar img { width: 100%; height: 100%; object-fit: cover; border-radius: inherit; }
 /* Keep the final page from flashing through the intro before its entrance starts. */
 html[data-brand-intro] [data-reveal]:not([data-reveal-state="running"]):not([data-reveal-state="done"]),
 html[data-motion="full"] [data-reveal-state="pending"] { opacity: 0; }
