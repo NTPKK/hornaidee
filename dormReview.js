@@ -72,7 +72,7 @@ function getReviews(reviews, sort) {
 
   $("review-list").innerHTML = sorted.map((r) => `
     <li>
-      <article class="review">
+      <article class="review" data-reveal="up">
         <header class="review-head">
           <div class="author-wrap">
             <span class="avatar" aria-hidden="true">${esc(r.author_name.slice(0, 2))}</span>
@@ -98,7 +98,10 @@ async function init() {
     const id = new URLSearchParams(location.search).get('id');
     if (!id) {
       $('page-title').textContent = 'เลือกหอพักเพื่อดูรีวิว';
-      $('review-list').innerHTML = '<li><a href="search.html">ค้นหาหอพัก</a></li>';
+      $('review-description').textContent = 'ค้นหาหอที่สนใจ แล้วเปิดอ่านคะแนนและประสบการณ์ของหอนั้น';
+      $('summary-section').hidden = true;
+      $('sort').disabled = true;
+      $('review-list').innerHTML = '<li class="review-empty"><p>เริ่มจากหอที่คุณสนใจ</p><a class="btn btn-primary" href="search.html">ค้นหาหอพัก</a></li>';
       return;
     }
     const dorm = data.dorms.find(d => d.id === id);
@@ -115,12 +118,15 @@ async function init() {
     getDormInfo(mockDorm);
     getSummary(reviews);
     getReviews(reviews, "newest");
-    $('page-title').textContent += ' · รีวิวตัวอย่าง ไม่ใช่ข้อมูลผู้พักจริง';
+    $('page-title').textContent += ' · ตัวอย่าง';
+    $('review-description').textContent = 'รีวิวสาธิตจากข้อมูลตัวอย่าง ไม่ใช่ข้อมูลผู้พักจริง';
 
     $("sort").addEventListener("change", (e) => getReviews(reviews, e.target.value));
   } catch (err) {
     console.error(err);
     $("page-title").textContent = "โหลดข้อมูลไม่สำเร็จ หรือไม่พบหอพัก";
+    $('summary-section').hidden = true;
+    $('sort').disabled = true;
     $("review-list").innerHTML = '<li><a href="search.html">กลับไปค้นหาหอพัก</a></li>';
   }
 }

@@ -1,0 +1,107 @@
+const test = require('node:test')
+const assert = require('node:assert/strict')
+const fs = require('node:fs')
+const path = require('node:path')
+const vm = require('node:vm')
+
+function page({ reduced = true, query = '', saved, storageBlocked = false, unsupported = false } = {}) {
+  const listeners = []
+  const records = []
+  const targets = []
+  const watched = new Set()
+  const attrs = {}
+  const header = { innerHTML: '' }
+  let intersect, changed, mutated
+  const toggle = { setAttribute(k, v) { attrs[k] = v } }
+  const html = { dataset: {} }
+  function target() {
+    const node = {
+      dataset: { reveal: 'up' },
+      parentElement: { children: targets },
+      hasAttribute(name) { return name === 'data-reveal' },
+      animate(frames, timing) {
+        const animation = { cancel() { this.cancelled = true; this.oncancel?.() } }
+        records.push({ node, frames, timing, animation })
+        return animation
+      },
+    }
+    targets.push(node)
+    return node
+  }
+  const first = target()
+  const document = {
+    documentElement: html,
+    body: { dataset: { page: 'home' } },
+    getElementById(id) { return id === 'info-dialog' ? {} : id === 'header' ? header : null },
+    querySelector(selector) { return selector === '.motion-toggle' ? toggle : null },
+    querySelectorAll() { return targets },
+    addEventListener(type, fn) { if (type === 'click') listeners.push(fn) },
+  }
+  const sandbox = {
+    document, URLSearchParams, location: { search: query },
+    matchMedia: () => ({ matches: reduced, addEventListener(_, fn) { changed = fn } }),
+    sessionStorage: {
+      getItem() { if (storageBlocked) throw Error('blocked'); return saved },
+      setItem(_, value) { if (storageBlocked) throw Error('blocked'); saved = value },
+    },
+    IntersectionObserver: class {
+      constructor(fn) { intersect = fn }
+      observe(node) { watched.add(node) }
+      unobserve(node) { watched.delete(node) }
+      disconnect() { watched.clear() }
+    },
+    MutationObserver: class {
+      constructor(fn) { mutated = fn }
+      observe() {}
+    },
+  }
+  if (unsupported) sandbox.IntersectionObserver = undefined
+  vm.runInNewContext(fs.readFileSync(path.join(__dirname, '..', 'script.js'), 'utf8'), sandbox)
+  return {
+    html, header, attrs, watched, records, first, targets, target,
+    reveal(node = first) { intersect([{ target: node, isIntersecting: true }]) },
+    click() { for (const fn of listeners) fn({ target: { closest: selector => selector === '.motion-toggle' ? toggle : null } }) },
+    mutate() { mutated() },
+    preferenceChanged() { changed() },
+  }
+}
+
+test('motion stays on despite a previous disabled preference and reduced query', () => {
+  const p = page({ reduced: true, saved: 'reduced', query: '?motion=reduced' })
+  assert.equal(p.html.dataset.motion, 'full')
+  assert.ok(p.watched.has(p.first))
+  assert.equal(p.first.dataset.revealState, 'pending')
+  p.reveal()
+  assert.equal(p.first.dataset.revealState, 'running')
+  p.records[0].animation.onfinish()
+  assert.equal(p.first.dataset.revealState, 'done')
+})
+
+test('the shared header contains profile navigation without a motion switch', () => {
+  const p = page()
+  assert.match(p.header.innerHTML, /header-avatar/)
+  assert.doesNotMatch(p.header.innerHTML, /motion-toggle|aria-pressed/)
+})
+
+test('new async cards are observed once, staggered, and finished transforms are released', () => {
+  const p = page({ saved: 'full' })
+  p.reveal()
+  const next = p.target()
+  p.mutate()
+  assert.ok(p.watched.has(next))
+  assert.equal(next.dataset.revealState, 'pending')
+  assert.equal(p.watched.has(p.first), false)
+  p.reveal(next)
+  assert.equal(p.records[1].timing.delay, 90)
+  assert.equal(p.records[1].timing.fill, 'backwards')
+  p.mutate()
+  assert.equal(p.watched.size, 0)
+})
+
+test('unsupported animation observation leaves content visible without a switch', () => {
+  const p = page({ unsupported: true, storageBlocked: true })
+  assert.equal(p.html.dataset.motion, 'full')
+  assert.equal(p.first.dataset.revealState, undefined)
+  assert.equal(p.records.length, 0)
+  assert.doesNotMatch(p.header.innerHTML, /motion-toggle/)
+})

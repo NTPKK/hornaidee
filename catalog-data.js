@@ -3,8 +3,20 @@
 (function (root) {
   'use strict'
   const universities = [
-    { id: 'kmutt', name: 'มหาวิทยาลัยเทคโนโลยีพระจอมเกล้าธนบุรี', shortName: 'มจธ. (บางมด)' },
-    { id: 'ku', name: 'มหาวิทยาลัยเกษตรศาสตร์', shortName: 'ม.เกษตรศาสตร์ (บางเขน)' },
+    {
+      id: 'kmutt', name: 'มหาวิทยาลัยเทคโนโลยีพระจอมเกล้าธนบุรี', shortName: 'มจธ. (บางมด)',
+      // Published embed query from KMUTT's official contact page; no invented coordinates.
+      mapQuery: "King Mongkut's University of Technology Thonburi Bangmod",
+      mapSearchQuery: 'หอพักใกล้ มหาวิทยาลัยเทคโนโลยีพระจอมเกล้าธนบุรี บางมด',
+      mapSource: 'https://www.kmutt.ac.th/about-kmutt/contact-us/',
+    },
+    {
+      id: 'ku', name: 'มหาวิทยาลัยเกษตรศาสตร์', shortName: 'ม.เกษตรศาสตร์ (บางเขน)',
+      latitude: 13.847050, longitude: 100.571942,
+      mapQuery: 'Kasetsart University Bangkhen Bangkok',
+      mapSearchQuery: 'หอพักใกล้ มหาวิทยาลัยเกษตรศาสตร์ บางเขน กรุงเทพมหานคร',
+      mapSource: 'https://www.ku.ac.th/en/campus-information/faculty-bangkhen',
+    },
   ]
   const amenityNames = {
     bathroom: 'ห้องน้ำในตัว', fan: 'พัดลม', ac: 'เครื่องปรับอากาศ',

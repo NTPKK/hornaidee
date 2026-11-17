@@ -4,16 +4,18 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="ค้นหาหอพักใกล้มหาวิทยาลัย เปรียบเทียบราคา ระยะทาง และสิ่งอำนวยความสะดวก">
-  <meta name="theme-color" content="#586884">
+  <meta name="theme-color" content="#2367D1">
   <title>หน้าแรก — หอไหนดี</title>
-  <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="catalog.css">
+  <link rel="stylesheet" href="style.css?v=20261116-intro-handoff">
+  <link rel="stylesheet" href="catalog.css?v=20261116-room-v2">
   <script src="catalog-data.js" defer></script>
-  <script src="script.js" defer></script>
+  <script src="script.js?v=20261116-intro-handoff" defer></script>
   <script src="catalog-config.js" defer></script>
   <script src="catalog-api.js" defer></script>
   <script src="catalog-actions.js" defer></script>
-  <script src="catalog.js" defer></script>
+  <script src="catalog-map.js" defer></script>
+  <script src="catalog-map-markers.js" defer></script>
+  <script src="catalog.js?v=20261116-motion4" defer></script>
 </head>
 <body data-page="home">
   <a class="skip-link" href="#main-content">ข้ามไปยังเนื้อหา</a>
@@ -22,10 +24,10 @@
     <section class="hero">
       <div class="container hero-grid">
         <div class="hero-copy">
-          <p class="eyebrow">DORM REVIEW PLATFORM</p>
-          <h1>หอที่ใช่ ใกล้มหาลัย<br>เลือกได้จากรีวิวจริง</h1>
-          <p class="muted hero-description">ค้นหาหอพักและคอนโดรอบมหาวิทยาลัย เปรียบเทียบราคา ระยะทาง<br class="desktop-break"> สิ่งอำนวยความสะดวก และประสบการณ์จากผู้พักอาศัย</p>
-          <form action="search.html" method="get" class="search-box" id="home-search">
+          <p class="eyebrow" data-reveal="up">หอพักใกล้มหาวิทยาลัย</p>
+          <h1><span class="hero-heading-line" data-reveal="up" data-reveal-delay="80">หอที่ใช่</span><span class="headline-highlight hero-heading-line" data-reveal="up" data-reveal-delay="180">ใกล้มหาลัย</span><span class="hero-headline-end" data-reveal="up" data-reveal-delay="280">เลือกจากเรื่องของคนพัก</span></h1>
+          <p class="muted hero-description" data-reveal="up" data-reveal-delay="320">ค้นหาหอพักและคอนโดรอบมหาวิทยาลัย เปรียบเทียบราคา ระยะทาง<br class="desktop-break"> สิ่งอำนวยความสะดวก และประสบการณ์จากผู้พักอาศัย</p>
+          <form action="search.html" method="get" class="search-box" data-reveal="up" data-reveal-delay="360" id="home-search">
             <div class="two-columns">
               <label for="home-university">มหาวิทยาลัย <span class="optional">(ไม่บังคับ)</span>
                 <select id="home-university" name="university">
@@ -46,17 +48,23 @@
             <div><strong id="stat-universities">–</strong><span>มหาวิทยาลัย</span></div>
           </div>
         </div>
-        <div class="campus-map" aria-label="ภาพประกอบหอพักรอบมหาวิทยาลัย ไม่ใช่แผนที่จริง">
-          <div class="map-orbit"></div>
-          <div class="map-center"><span class="campus-symbol" aria-hidden="true">⌂</span><span id="map-university">มหาวิทยาลัย</span></div>
-          <div id="map-dorms"></div>
-          <span class="map-caption">ภาพประกอบ · ข้อมูลตัวอย่าง</span>
-        </div>
+        <section class="campus-map" data-reveal="right" data-reveal-delay="180" aria-label="แผนที่ค้นหาหอพักรอบมหาวิทยาลัย">
+          <p id="map-university" class="sr-only" aria-live="polite">เลือกมหาวิทยาลัยเพื่อดูแผนที่</p>
+          <div class="campus-map-view">
+            <div id="dorm-map" role="region" aria-label="แผนที่หอพักพร้อมราคาและคะแนน" hidden></div>
+            <iframe id="university-map" title="แผนที่มหาวิทยาลัย" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen hidden></iframe>
+            <div id="map-empty" class="map-empty">
+              <span aria-hidden="true">⌖</span>
+              <p>เลือกมหาวิทยาลัยในช่องค้นหา<br>เพื่อสำรวจหอพักบริเวณโดยรอบ</p>
+            </div>
+          </div>
+          <p id="map-marker-status" class="sr-only" role="status"></p>
+        </section>
       </div>
     </section>
 
     <section class="container section recommended-section" aria-labelledby="recommended-title">
-      <div class="section-heading">
+      <div class="section-heading" data-reveal="up">
         <div><h2 id="recommended-title">หอพักที่น่าสนใจ</h2><p class="muted" id="recommended-description">ตัวเลือกใกล้มหาวิทยาลัยของคุณ</p></div>
         <a class="text-link" id="view-all" href="search.html?university=kmutt">ดูทั้งหมด <span aria-hidden="true">→</span></a>
       </div>
@@ -67,9 +75,9 @@
       <div class="container">
         <h2 id="steps-title">เลือกหอให้มั่นใจใน 3 ขั้นตอน</h2>
         <div class="cards">
-          <div class="step"><span>1</span><div><h3>เลือกมหาวิทยาลัย</h3><p class="muted">เริ่มจากทำเลที่เรียน แล้วดูหอพักโดยรอบ</p></div></div>
-          <div class="step"><span>2</span><div><h3>เปรียบเทียบข้อมูล</h3><p class="muted">ราคา ระยะทาง สิ่งอำนวยความสะดวก และคะแนน</p></div></div>
-          <div class="step"><span>3</span><div><h3>อ่านและแบ่งปันรีวิว</h3><p class="muted">ใช้ประสบการณ์จริงช่วยตัดสินใจ</p></div></div>
+          <div class="step" data-reveal="up"><span>1</span><div><h3>เลือกมหาวิทยาลัย</h3><p class="muted">เริ่มจากทำเลที่เรียน แล้วดูหอพักโดยรอบ</p></div></div>
+          <div class="step" data-reveal="up"><span>2</span><div><h3>เปรียบเทียบข้อมูล</h3><p class="muted">ราคา ระยะทาง สิ่งอำนวยความสะดวก และคะแนน</p></div></div>
+          <div class="step" data-reveal="up"><span>3</span><div><h3>อ่านและแบ่งปันรีวิว</h3><p class="muted">ใช้ประสบการณ์จริงช่วยตัดสินใจ</p></div></div>
         </div>
       </div>
     </section>

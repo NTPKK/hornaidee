@@ -4,40 +4,20 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>รีวิวหอพัก | หอไหนดี</title>
-  <link rel="stylesheet" href="dormReview.css">
+  <link rel="stylesheet" href="style.css?v=20261116-intro-handoff">
+  <link rel="stylesheet" href="dormReview.css?v=20261116-always-motion">
   <script src="catalog-data.js" defer></script>
+  <script src="script.js?v=20261116-intro-handoff" defer></script>
   <script src="catalog-config.js" defer></script>
   <script src="catalog-api.js" defer></script>
-  <script src="dormReview.js" defer></script>
+  <script src="dormReview.js?v=20261116-motion4" defer></script>
 </head>
-<body>
+<body data-page="reviews">
 
-  <header class="site-header">
-    <div class="header-left">
-      <a href="index.html" class="brand">
-        <span class="brand-mark" aria-hidden="true">น</span>
-        <span class="brand-name">หอไหนดี</span>
-      </a>
+  <header id="header"></header>
 
-      <nav class="main-nav" aria-label="เมนูหลัก">
-        <ul>
-          <li><a href="index.html">หน้าแรก</a></li>
-          <li><a href="search.html">ค้นหาหอพัก</a></li>
-          <li><a href="dormReview.html" aria-current="page">รีวิว</a></li>
-        </ul>
-      </nav>
-    </div>
-
-    <div class="header-right">
-      <p class="university" >
-        มหาวิทยาลัยเทคโนโลยีพระจอมเกล้าธนบุรี (บางมด)
-      </p>
-      <a href="login.html" class="login-link">เข้าสู่ระบบ</a>
-      <a href="profile.html" class="user-avatar">อพ</a>
-    </div>
-  </header>
-
-  <main class="page">
+  <a class="skip-link" href="#main-content">ข้ามไปยังเนื้อหา</a>
+  <main id="main-content" class="page">
     <nav>
       <ol>
         <li><a href="index.html">หน้าแรก</a></li>
@@ -47,12 +27,12 @@
     </nav>
 
     <section aria-labelledby="page-title">
-      <h1 id="page-title" class="page-title"></h1>
-      <p class="page-subtitle">
+      <h1 id="page-title" class="page-title">กำลังโหลดรีวิว</h1>
+      <p id="review-description" class="page-subtitle">
         ความคิดเห็นจากผู้ที่เคยพัก เพื่อช่วยให้ตัดสินใจได้ง่ายขึ้น
       </p>
 
-      <section class="summary" aria-labelledby="summary-title">
+      <section id="summary-section" class="summary" data-reveal="up" aria-labelledby="summary-title">
         <h2 id="summary-title" class="summary-title">สรุปคะแนน</h2>
         <p class="score" id="score"></p>
         <dl class="rating-list" id="rating-list"></dl>
@@ -76,19 +56,10 @@
       </section>
     </section>
 
-    <aside class="dorm-card" aria-labelledby="dorm-card-title" id="dorm-card"></aside>
+    <aside class="dorm-card" data-reveal="right" data-reveal-delay="120" aria-labelledby="dorm-card-title" id="dorm-card"></aside>
   </main>
 
-  <footer class="site-footer">
-    <p><small>© 2026 หอไหนดี · ค้นหาและเปรียบเทียบหอพัก</small></p>
-    <nav aria-label="ลิงก์ท้ายเว็บ">
-      <ul>
-        <li><a href="/about">เกี่ยวกับเรา</a></li>
-        <li><a href="/contact">ติดต่อเรา</a></li>
-        <li><a href="/privacy">นโยบายความเป็นส่วนตัว</a></li>
-      </ul>
-    </nav>
-  </footer>
+  <footer id="footer"></footer>
 
 </body>
 </html>

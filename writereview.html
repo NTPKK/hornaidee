@@ -4,44 +4,23 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>เขียนรีวิวหอพัก | หอไหนดี</title>
-  <link rel="stylesheet" href="writereview.css">
+  <link rel="stylesheet" href="style.css?v=20261116-intro-handoff">
+  <link rel="stylesheet" href="writereview.css?v=20261116-always-motion">
   <script src="catalog-data.js" defer></script>
+  <script src="script.js?v=20261116-intro-handoff" defer></script>
   <script src="catalog-config.js" defer></script>
   <script src="catalog-api.js" defer></script>
   <script src="writeReview.js" defer></script>
 </head>
-<body>
+<body data-page="write-review">
 
   <a href="#main" class="skip-link">ข้ามไปยังเนื้อหาหลัก</a>
 
-  <header class="site-header">
-    <div class="header-left">
-      <a href="index.html" class="brand">
-        <span class="brand-logo">ห</span>
-        <span class="brand-name">หอไหนดี</span>
-      </a>
-
-      <nav>
-        <ul>
-          <li><a href="index.html">หน้าแรก</a></li>
-          <li><a href="search.html">ค้นหาหอพัก</a></li>
-          <li><a href="dormReview.html" aria-current="page">รีวิว</a></li>
-        </ul>
-      </nav>
-    </div>
-
-    <div class="header-right">
-      <p class="university">
-        มหาวิทยาลัยเทคโนโลยีพระจอมเกล้าธนบุรี (บางมด)
-      </p>
-      <a href="login.html" class="login-link">เข้าสู่ระบบ</a>
-      <a href="profile.html" class="user-avatar" aria-label="โปรไฟล์ของฉัน">อพ</a>
-    </div>
-  </header>
+  <header id="header"></header>
 
   <main id="main" class="page">
 
-    <article class="review-card" aria-labelledby="page-title">
+    <article class="review-card" data-reveal="up" aria-labelledby="page-title">
 
       <nav class="dormDetail">
         <ol>
@@ -118,34 +97,25 @@
     </article>
 
     <aside class="sidebar" aria-label="คำแนะนำ">
-      <section class="tip-box" aria-labelledby="tip-title">
+      <section class="tip-box" data-reveal="right" aria-labelledby="tip-title">
         <h2 id="tip-title">แนวทางการเขียนรีวิว</h2>
         <p>บอกข้อมูลที่ช่วยตัดสินใจ เช่น ระยะเดินทาง ความสะอาด ความปลอดภัย และค่าใช้จ่ายตามจริง</p>
       </section>
 
-      <section class="example-card" aria-labelledby="example-title">
+      <section class="example-card" data-reveal="right" data-reveal-delay="120" aria-labelledby="example-title">
         <h2 id="example-title">รีวิวที่เป็นประโยชน์</h2>
         <figure>
           <blockquote>
             <p>“หออยู่ใกล้มหาวิทยาลัย เดินทางง่าย ห้องสะอาด เจ้าของตอบไว...”</p>
           </blockquote>
-          <figcaption>ตัวอย่างจากผู้เข้าพัก</figcaption>
+          <figcaption>ตัวอย่างรูปแบบการเขียน ไม่ใช่รีวิวผู้พักจริง</figcaption>
         </figure>
       </section>
     </aside>
 
   </main>
 
-  <footer class="site-footer">
-    <p><small>© 2026 หอไหนดี · ค้นหาและแบ่งปันประสบการณ์หอพัก</small></p>
-    <nav aria-label="ลิงก์ท้ายเว็บ">
-      <ul>
-        <li><a href="/about">เกี่ยวกับเรา</a></li>
-        <li><a href="/contact">ติดต่อเรา</a></li>
-        <li><a href="/privacy">นโยบายความเป็นส่วนตัว</a></li>
-      </ul>
-    </nav>
-  </footer>
+  <footer id="footer"></footer>
 
 </body>
 </html>

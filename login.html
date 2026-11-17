@@ -3,32 +3,33 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#586884">
+  <meta name="theme-color" content="#234f65">
   <title>เข้าสู่ระบบ — หอไหนดี</title>
-  <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="auth.css">
+  <link rel="stylesheet" href="style.css?v=20261116-intro-handoff">
+  <link rel="stylesheet" href="auth.css?v=20261116-always-motion">
   <script src="catalog-data.js" defer></script>
-  <script src="script.js" defer></script>
+  <script src="script.js?v=20261116-intro-handoff" defer></script>
   <script src="auth.js" defer></script>
 </head>
 <body data-page="login">
+<a class="skip-link" href="#main-content">ข้ามไปยังเนื้อหา</a>
 <div class="auth">
   <aside class="auth-side">
-    <a class="brand" href="index.html"><span class="brand-mark">ห</span>หอไหนดี</a>
+    <a class="brand" href="index.html"><img class="brand-mark" src="assets/hornaidee-logo.svg" width="40" height="40" alt="">หอไหนดี</a>
     <div>
-      <p class="eyebrow">FIND YOUR PLACE</p>
+      <p class="eyebrow">ใกล้ที่เรียน ใกล้ชีวิตที่ชอบ</p>
       <h1>ค้นหาหอที่ใช่<br>จากเรื่องจริงของคนพัก</h1>
       <p class="muted">อ่านรีวิว เปรียบเทียบตัวเลือก และแบ่งปันประสบการณ์เพื่อช่วยเพื่อนนักศึกษา</p>
-      <div class="auth-preview" aria-hidden="true">
-        <div class="auth-photo">ภาพหอพัก</div>
-        <div class="auth-rating"><strong>★ 4.7</strong><span>คะแนนตัวอย่าง</span></div>
+      <div class="auth-preview" data-reveal="left" data-reveal-delay="180" aria-hidden="true">
+        <img class="auth-room-art" src="assets/room-illustration.svg?v=2" alt="">
+        <p class="auth-art-caption">ภาพประกอบชีวิตในหอพัก</p>
       </div>
     </div>
     <p class="muted">หอพัก · รีวิว · ชุมชนนักศึกษา</p>
   </aside>
-  <main class="auth-main">
+  <main id="main-content" class="auth-main">
     <p class="auth-switch">ยังไม่มีบัญชี? <a href="register.html">สมัครสมาชิก</a></p>
-    <form class="auth-form" data-auth="login" method="post" novalidate>
+    <form class="auth-form" data-reveal="up" data-reveal-delay="100" data-auth="login" method="post" novalidate>
       <p class="auth-notice">หน้าตัวอย่าง · ยังไม่เชื่อมระบบสมาชิกและไม่บันทึกรหัสผ่าน</p>
       <h2>เข้าสู่ระบบ</h2>
       <p class="muted">ยินดีต้อนรับกลับมา ค้นหาหอที่เหมาะกับคุณต่อได้เลย</p>
