@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#586884">
+  <meta name="theme-color" content="#234f65">
   <title>แก้ไขโปรไฟล์ — หอไหนดี</title>
-  <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="auth.css">
+  <link rel="stylesheet" href="style.css?v=20261116-intro-handoff">
+  <link rel="stylesheet" href="auth.css?v=20261116-always-motion">
   <script src="catalog-data.js" defer></script>
-  <script src="script.js" defer></script>
+  <script src="script.js?v=20261116-intro-handoff" defer></script>
   <script src="auth.js" defer></script>
 </head>
 <body data-page="edit-profile">
@@ -17,11 +17,11 @@
   <main id="main-content" class="container section profile-layout">
     <nav class="side-menu" aria-label="เมนูโปรไฟล์">
       <a href="edit-profile.html" aria-current="page">ข้อมูลส่วนตัว</a>
-      <a href="#" data-action="profile">โปรไฟล์สาธารณะ</a>
-      <a href="#" data-action="profile">หอพักที่บันทึก</a>
+      <a href="profile.html">โปรไฟล์สาธารณะ</a>
+      <a href="profile.html#saved-dorms">หอพักที่บันทึก</a>
     </nav>
-    <section class="profile-card">
-      <p class="breadcrumb"><a href="#" data-action="profile">โปรไฟล์</a> › แก้ไขโปรไฟล์</p>
+    <section class="profile-card" data-reveal="up">
+      <p class="breadcrumb"><a href="profile.html">โปรไฟล์</a> › แก้ไขโปรไฟล์</p>
       <h1>แก้ไขโปรไฟล์</h1>
       <p class="muted">จัดการรูปโปรไฟล์ ข้อมูลส่วนตัว และมหาวิทยาลัยของคุณ</p>
       <div class="avatar-row">

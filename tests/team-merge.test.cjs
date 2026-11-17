@@ -35,6 +35,7 @@ test('review page uses selected dorm and its sample reviews, retaining original 
   assert.match(nodes['review-list'].innerHTML, /ผู้ใช้ตัวอย่าง 9/)
   assert.doesNotMatch(nodes['review-list'].innerHTML, /ผู้ใช้ตัวอย่าง 1</)
   assert.match(nodes['page-title'].textContent, /ตัวอย่าง/)
+  assert.match(nodes['review-description'].textContent, /ไม่ใช่ข้อมูลผู้พักจริง/)
 })
 test('review navigation without dorm asks user to select a dorm', async () => {
   const nodes = await reviewPage(null)

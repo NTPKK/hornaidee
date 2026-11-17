@@ -44,10 +44,10 @@ test('แก้โปรไฟล์ตรวจชื่อและสถา�
 test('ทั้ง 6 หน้าอ้างไฟล์ที่มีอยู่และโหลดส่วนกลางก่อนโค้ดของหน้าตัวเอง', () => {
   for (const page of ['index', 'search', 'dorm', 'login', 'register', 'edit-profile']) {
     const html = fs.readFileSync(path.join(root, page + '.html'), 'utf8')
-    const scripts = Array.from(html.matchAll(/<script\b[^>]*src="([^"]+)"[^>]*>/g), match => match[1])
-    const styles = Array.from(html.matchAll(/<link\b[^>]*href="([^"]+\.css)"/g), match => match[1])
+    const scripts = Array.from(html.matchAll(/<script\b[^>]*src="([^"]+)"[^>]*>/g), match => match[1].split("?")[0])
+    const styles = Array.from(html.matchAll(/<link\b[^>]*href="([^"]+\.css(?:\?[^"]*)?)"/g), match => match[1].split("?")[0])
     const catalogPage = ['index', 'search', 'dorm'].includes(page)
-    assert.deepEqual(scripts, catalogPage ? ['catalog-data.js', 'script.js', 'catalog-config.js', 'catalog-api.js', 'catalog-actions.js', 'catalog.js'] : ['catalog-data.js', 'script.js', 'auth.js'], page)
+    assert.deepEqual(scripts, catalogPage ? ['catalog-data.js', 'script.js', 'catalog-config.js', 'catalog-api.js', 'catalog-actions.js', ...(page === 'index' ? ['catalog-map.js', 'catalog-map-markers.js'] : []), 'catalog.js'] : ['catalog-data.js', 'script.js', 'auth.js'], page)
     assert.deepEqual(styles, ['style.css', catalogPage ? 'catalog.css' : 'auth.css'], page)
     for (const file of [...scripts, ...styles]) assert.ok(fs.existsSync(path.join(root, file)), file)
     for (const match of html.matchAll(/href="([^"?#]+\.html)(?:[?#][^"]*)?"/g)) {

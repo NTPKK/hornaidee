@@ -168,7 +168,7 @@
 
     function card(dorm, values, row = false) {
       const path = escape(detailPath(dorm, values))
-      return '<article class="card' + (row ? ' row' : '') + '">' +
+      return '<article data-reveal="up" class="card' + (row ? ' row' : '') + '">' +
         '<a class="card-image-link" aria-label="ดูรายละเอียด ' + escape(dorm.name) + '" href="' + path + '">' + imageMarkup(dorm, 0) + '</a>' +
         '<div class="card-body"><span class="tag">' + typeLabel(dorm) + '</span>' +
         '<h3><a href="' + path + '">' + escape(dorm.name) + '</a></h3>' +
@@ -190,7 +190,7 @@
         document.querySelector('.stats').setAttribute('aria-label', 'จำนวนข้อมูลจากฐานข้อมูล')
         document.getElementById('stat-dorms').nextElementSibling.textContent = 'หอพักในฐานข้อมูล'
         document.getElementById('stat-reviews').nextElementSibling.textContent = 'รีวิว'
-        document.querySelector('.map-caption').textContent = 'ภาพประกอบ · ไม่ใช่แผนที่จริง'
+
       }
       document.getElementById('stat-universities').textContent = universities.length
 
@@ -202,12 +202,9 @@
         document.getElementById('recommended-description').textContent = university ? (live ? 'หอพักใกล้ ' : 'ข้อมูลตัวอย่างใกล้ ') + university.name : (live ? 'หอพักจากทุกมหาวิทยาลัย' : 'ลองสำรวจหอพักตัวอย่างจากทุกมหาวิทยาลัย')
         hydrateImages()
         document.getElementById('view-all').href = searchPath(values)
-        document.getElementById('map-university').textContent = university?.shortName || 'มหาวิทยาลัย'
+        app.catalogMap.renderUniversityMap(university)
         document.getElementById('header-university').textContent = university?.shortName || 'ค้นหาหอใกล้มหาวิทยาลัย'
-        document.getElementById('map-dorms').innerHTML = recommendations.map((dorm, index) =>
-          '<a class="map-label map-label-' + index + '" href="' + escape(detailPath(dorm, values)) + '">' +
-          '<strong>★ ' + (ratingSummary(dorm).average?.toFixed(1) || '–') + ' ' + escape(dorm.name) + '</strong>' +
-          '<small>' + (values.university ? dorm.distances[values.university] + ' กม. · ' : '') + 'เริ่ม ฿' + money(dorm.min) + '</small></a>').join('')
+
       }
       updateRecommendations()
       form.elements.university.addEventListener('change', updateRecommendations)
@@ -301,19 +298,19 @@
         '<div class="gallery" aria-label="รูปประกอบหอพัก">' + [1, 2, 3, 4, 5].map((number) =>
           '<button type="button" class="gallery-image" data-gallery="' + number + '" aria-label="ดูภาพที่ ' + number + ' ของ ' + escape(dorm.name) + '">' + imageMarkup(dorm, number - 1) + '</button>').join('') + '</div>' +
         '<div class="detail-layout"><div class="detail-content">' +
-        '<section class="detail-section"><h2>เกี่ยวกับหอพัก</h2><p class="muted body-copy">' + escape(dorm.description) + '</p><div class="detail-tags"><span class="tag">' + typeLabel(dorm) + '</span>' +
+        '<section class="detail-section" data-reveal="up"><h2>เกี่ยวกับหอพัก</h2><p class="muted body-copy">' + escape(dorm.description) + '</p><div class="detail-tags"><span class="tag">' + typeLabel(dorm) + '</span>' +
         (university ? '<span class="tag">ใกล้ ' + escape(university.shortName) + '</span>' : '') +
         '<span class="tag">ช่วงราคา ฿' + money(dorm.min) + '–฿' + money(dorm.max) + '</span></div></section>' +
-        '<section class="detail-section"><h2>สิ่งอำนวยความสะดวก</h2><div class="amenities">' +
+        '<section class="detail-section" data-reveal="up"><h2>สิ่งอำนวยความสะดวก</h2><div class="amenities">' +
         dorm.amenities.map((id) => '<div class="amenity"><span aria-hidden="true">✓</span>' + escape(amenityNames[id] || id) + '</div>').join('') + '</div></section>' +
-        '<section class="detail-section"><div class="section-heading"><h2>รีวิวจากผู้พัก</h2>' + action('reviews', 'ดูรีวิวทั้งหมด →', 'text-button') + '</div>' +
+        '<section class="detail-section" data-reveal="up"><div class="section-heading"><h2>รีวิวจากผู้พัก</h2>' + action('reviews', 'ดูรีวิวทั้งหมด →', 'text-button') + '</div>' +
         '<p>' + ratingMarkup(dorm) + '</p><p class="muted field-hint review-disclaimer">' + (live ? (summary.unavailable ? 'ยังไม่สามารถแสดงคะแนนและรีวิวจริงได้' : 'รีวิวจากฐานข้อมูล') : 'ข้อความสาธิต ไม่ใช่รีวิวจากผู้เข้าพักจริง') + '</p>' +
         (summary.count ? reviewPreviews.map((review) =>
           '<article class="review"><span class="avatar" aria-hidden="true">ตย</span><div><div class="review-meta"><strong>' + escape(review.author) + '</strong><span>· ' +
           new Intl.DateTimeFormat('th-TH-u-ca-gregory', { day: 'numeric', month: 'short', year: 'numeric' }).format(new Date(review.date + 'T12:00:00')) +
           ' · ★ ' + review.rating + '</span></div><p class="muted">' + escape(review.text) + '</p></div></article>').join('')
           : '<p class="muted no-reviews">' + (summary.unavailable ? 'รอเชื่อมระบบรีวิวจากป่าน' : 'ยังไม่มีรีวิวสำหรับหอพักนี้') + '</p>') + '</section>' +
-        '<section class="detail-section"><h2>ตำแหน่งโดยประมาณ</h2><p class="muted address">' + escape(dorm.address) + '</p><div class="map-placeholder"><span aria-hidden="true">⌖</span><strong>' +
+        '<section class="detail-section" data-reveal="up"><h2>ตำแหน่งโดยประมาณ</h2><p class="muted address">' + escape(dorm.address) + '</p><div class="map-placeholder"><span aria-hidden="true">⌖</span><strong>' +
         (university ? 'บริเวณ ' + escape(university.shortName) : 'บริเวณมหาวิทยาลัย') + '</strong><small>ภาพประกอบ · ยังไม่ได้เชื่อมต่อแผนที่จริง</small></div></section>' +
         '<a class="text-link back-link" href="' + back + '">← กลับผลการค้นหาเดิม</a></div>' +
         '<aside class="price-panel" aria-label="สรุปราคาและคะแนน"><p class="muted">ราคาเริ่มต้น</p><p class="detail-price">฿' + money(dorm.min) + ' <small>/ เดือน</small></p>' +

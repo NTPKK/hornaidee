@@ -4,28 +4,33 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="ค้นหาหอพัก กรองตามมหาวิทยาลัย งบประมาณ ประเภท ระยะทาง และสิ่งอำนวยความสะดวก">
-  <meta name="theme-color" content="#586884">
+  <meta name="theme-color" content="#2367D1">
   <title>ค้นหาหอพัก — หอไหนดี</title>
-  <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="catalog.css">
+  <link rel="stylesheet" href="style.css?v=20261116-intro-handoff">
+  <link rel="stylesheet" href="catalog.css?v=20261116-room-v2">
   <script src="catalog-data.js" defer></script>
-  <script src="script.js" defer></script>
+  <script src="script.js?v=20261116-intro-handoff" defer></script>
   <script src="catalog-config.js" defer></script>
   <script src="catalog-api.js" defer></script>
   <script src="catalog-actions.js" defer></script>
-  <script src="catalog.js" defer></script>
+  <script src="catalog.js?v=20261116-motion4" defer></script>
 </head>
 <body data-page="search">
   <a class="skip-link" href="#main-content">ข้ามไปยังเนื้อหา</a>
   <header id="header"></header>
-  <main id="main-content" class="container section search-page">
-    <nav class="breadcrumb" aria-label="เส้นทางหน้า"><a href="index.html">หน้าแรก</a><span aria-hidden="true">›</span><span aria-current="page">ค้นหาหอพัก</span></nav>
-    <h1 class="page-title">ค้นหาหอพักใกล้มหาวิทยาลัย</h1>
-    <p class="muted page-description">กรองตัวเลือกจากทำเล ราคา ประเภท และสิ่งอำนวยความสะดวก</p>
+  <main id="main-content" class="search-page">
+    <section class="search-heading" aria-labelledby="search-title">
+      <div class="container search-heading-copy">
+        <nav class="breadcrumb" aria-label="เส้นทางหน้า"><a href="index.html">หน้าแรก</a><span aria-hidden="true">›</span><span aria-current="page">ค้นหาหอพัก</span></nav>
+        <h1 class="page-title" id="search-title" data-reveal="up">ค้นหาหอพัก <span class="search-heading-emphasis">ใกล้มหาวิทยาลัย</span></h1>
+        <p class="page-description" data-reveal="up" data-reveal-delay="100">กรองตัวเลือกจากทำเล ราคา ประเภท และสิ่งอำนวยความสะดวก</p>
+      </div>
+    </section>
+    <div class="container search-content">
     <button type="button" id="filter-toggle" class="button mobile-filter-toggle" aria-controls="filter-panel" aria-expanded="false">ปรับตัวกรอง <span aria-hidden="true">☷</span></button>
 
     <form id="filters" class="search-layout filters-closed" novalidate>
-      <aside class="filter-panel" id="filter-panel" aria-label="ตัวกรองหอพัก">
+      <aside class="filter-panel" id="filter-panel" aria-label="ตัวกรองหอพัก" data-reveal="up">
         <h2>ตัวกรอง</h2>
         <div class="filter-group">
           <label for="filter-university">มหาวิทยาลัย</label>
@@ -72,7 +77,7 @@
       </aside>
 
       <section class="results-section" aria-label="ผลการค้นหา">
-        <div class="results-toolbar">
+        <div class="results-toolbar" data-reveal="up" data-reveal-delay="100">
           <div><h2 id="result-count" aria-live="polite">กำลังเตรียมรายการ</h2><p class="muted field-hint" id="result-context">ข้อมูลตัวอย่าง</p></div>
           <div class="results-controls">
             <label class="sr-only" for="search-query">ค้นหาชื่อหอพัก</label>
@@ -91,6 +96,7 @@
         <div id="results" class="result-list"></div>
       </section>
     </form>
+    </div>
   </main>
   <footer id="footer"></footer>
   <noscript><p class="noscript">เปิด JavaScript เพื่อทดลองค้นหาและดูรายละเอียดหอพัก</p></noscript>
