@@ -437,39 +437,132 @@
       return [...stored.values(), ...local.values()].slice(0, 15)
     }
     function openGallery(dorm, photos, index) {
-      const controls = photos.length > 1
-        ? '<div class="gallery-viewer-controls"><button type="button" class="button" data-gallery-step="-1">ก่อนหน้า</button><p role="status"></p><button type="button" class="button" data-gallery-step="1">ถัดไป</button></div>'
-        : ''
-      app.ui.showInfo('รูปหอพัก · ' + dorm.name, '', '<div class="gallery-viewer-photo"></div>' + controls)
+      const multiple = photos.length > 1
+      const previous = '<button type="button" class="gallery-viewer-button gallery-viewer-arrow" data-gallery-step="-1" aria-label="ภาพก่อนหน้า"></button>'
+      const next = '<button type="button" class="gallery-viewer-button gallery-viewer-arrow" data-gallery-step="1" aria-label="ภาพถัดไป"></button>'
+      app.ui.showInfo('รูปหอพัก · ' + dorm.name, '',
+        '<div class="gallery-viewer-toolbar">' +
+        (multiple ? '<p role="status"></p>' : '') +
+        '<div class="gallery-viewer-zoom" role="group" aria-label="ปุ่มซูมภาพ">' +
+        '<button type="button" class="gallery-viewer-button" data-gallery-zoom="-1" aria-label="ซูมออก">−</button>' +
+        '<button type="button" class="gallery-viewer-button" data-gallery-zoom="1" aria-label="ซูมเข้า">+</button></div></div>' +
+        '<div class="gallery-viewer-stage">' + (multiple ? previous : '') +
+        '<div class="gallery-viewer-photo" role="region" aria-label="พื้นที่ดูรูป"><div class="gallery-viewer-frame"></div></div>' +
+        (multiple ? next : '') + '</div>')
       const dialog = document.getElementById('info-dialog')
       const photo = dialog.querySelector('.gallery-viewer-photo')
-      const position = dialog.querySelector('.gallery-viewer-controls [role="status"]')
+      const frame = photo.querySelector('.gallery-viewer-frame')
+      const position = dialog.querySelector('.gallery-viewer-toolbar [role="status"]')
+      const zoomOut = dialog.querySelector('[data-gallery-zoom="-1"]')
+      const zoomIn = dialog.querySelector('[data-gallery-zoom="1"]')
       const description = document.getElementById('dialog-description')
+      const maxZoom = 2.5
+      let zoom = 1
+      let pressedBackdrop = false
+      let pan = null
       dialog.classList.add('catalog-gallery-dialog')
+
+      function setZoom(level) {
+        stopPan()
+        const centerX = (photo.scrollLeft + photo.clientWidth / 2) / frame.offsetWidth
+        const centerY = (photo.scrollTop + photo.clientHeight / 2) / frame.offsetHeight
+        zoom = level
+        photo.style.setProperty('--gallery-zoom', zoom)
+        photo.toggleAttribute('data-zoomed', zoom > 1)
+        if (zoom > 1) photo.tabIndex = 0
+        else photo.removeAttribute('tabindex')
+        photo.scrollLeft = zoom > 1 ? centerX * frame.offsetWidth - photo.clientWidth / 2 : 0
+        photo.scrollTop = zoom > 1 ? centerY * frame.offsetHeight - photo.clientHeight / 2 : 0
+        zoomOut.setAttribute('aria-disabled', zoom === 1)
+        zoomIn.setAttribute('aria-disabled', zoom === maxZoom)
+      }
+
+      function startPan(event) {
+        if (zoom === 1 || event.pointerType !== 'mouse' || event.button !== 0 || !event.target.closest('img')) return
+        event.preventDefault()
+        pan = {
+          pointerId: event.pointerId,
+          x: event.clientX,
+          y: event.clientY,
+          left: photo.scrollLeft,
+          top: photo.scrollTop,
+        }
+        frame.setPointerCapture(event.pointerId)
+        photo.setAttribute('data-panning', '')
+      }
+
+      function movePan(event) {
+        if (pan?.pointerId !== event.pointerId) return
+        if (!(event.buttons & 1)) {
+          stopPan()
+          return
+        }
+        photo.scrollLeft = pan.left + pan.x - event.clientX
+        photo.scrollTop = pan.top + pan.y - event.clientY
+      }
+
+      function stopPan() {
+        if (!pan) return
+        const { pointerId } = pan
+        pan = null
+        if (frame.hasPointerCapture(pointerId)) frame.releasePointerCapture(pointerId)
+        photo.removeAttribute('data-panning')
+      }
+
       function showPhoto() {
         const { picture, preview } = photos[index]
         const credit = photoCredit(dorm, picture)
         description.textContent = preview ? 'รูปจาก ' + preview.source_name + ' · ตัวอย่างสำหรับตรวจในเครื่อง' : 'รูปหอพักจากฐานข้อมูล'
         if (credit) description.innerHTML = escape(authorizedPhoto(dorm, picture).caption) + ' · ' + credit
-        photo.innerHTML = photoMarkup(dorm, picture, preview)
+        frame.innerHTML = photoMarkup(dorm, picture, preview)
+        setZoom(1)
         if (position) position.textContent = 'ภาพที่ ' + (index + 1) + ' จาก ' + photos.length
-        hydrateImages(photo)
+        hydrateImages(frame)
       }
       function step(direction) {
         index = (index + direction + photos.length) % photos.length
         showPhoto()
       }
       function onKey(event) {
+        if (event.target === photo && zoom > 1) return
         if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return
         event.preventDefault()
         step(event.key === 'ArrowLeft' ? -1 : 1)
       }
+      function isBackdrop(event) {
+        if (event.target !== dialog) return false
+        const { left, right, top, bottom } = dialog.getBoundingClientRect()
+        return event.clientX < left || event.clientX >= right || event.clientY < top || event.clientY >= bottom
+      }
+      function onPointerDown(event) {
+        pressedBackdrop = isBackdrop(event)
+      }
+      function onClick(event) {
+        if (pressedBackdrop && isBackdrop(event)) dialog.close()
+        pressedBackdrop = false
+      }
       for (const button of dialog.querySelectorAll('[data-gallery-step]')) {
         button.addEventListener('click', () => step(Number(button.dataset.galleryStep)))
       }
-      if (controls) dialog.addEventListener('keydown', onKey)
+      for (const button of [zoomOut, zoomIn]) {
+        button.addEventListener('click', (event) => {
+          // The shared click handler also matches aria-disabled controls.
+          event.preventDefault()
+          if (button.getAttribute('aria-disabled') === 'true' || !frame.querySelector('img')) return
+          setZoom(zoom + Number(button.dataset.galleryZoom) * 0.5)
+        })
+      }
+      frame.addEventListener('pointerdown', startPan)
+      frame.addEventListener('pointermove', movePan)
+      frame.addEventListener('lostpointercapture', stopPan)
+      if (multiple) dialog.addEventListener('keydown', onKey)
+      dialog.addEventListener('pointerdown', onPointerDown)
+      dialog.addEventListener('click', onClick)
       dialog.addEventListener('close', () => {
+        stopPan()
         dialog.removeEventListener('keydown', onKey)
+        dialog.removeEventListener('pointerdown', onPointerDown)
+        dialog.removeEventListener('click', onClick)
         dialog.classList.remove('catalog-gallery-dialog')
       }, { once: true })
       showPhoto()

@@ -6,12 +6,12 @@
   <meta name="theme-color" content="#182f59">
   <title>เข้าสู่ระบบ — หอไหนดี</title>
   <link rel="stylesheet" href="style.css?v=20261119-calm-loading">
-  <link rel="stylesheet" href="auth.css?v=20261119-social-auth">
+  <link rel="stylesheet" href="auth.css?v=20261119-password-recovery">
   <script src="supabase-config.js" defer></script>
   <script src="catalog-data.js" defer></script>
   <script src="script.js?v=20261119-calm-loading" defer></script>
-  <script src="auth.js?v=20261119-account-forms" defer></script>
-  <script type="module" src="supabase-auth.js?v=20261119-social-auth"></script>
+  <script src="auth.js?v=20261119-password-recovery" defer></script>
+  <script type="module" src="supabase-auth.js?v=20261119-password-recovery"></script>
 </head>
 <body data-page="login">
 <a class="skip-link" href="#main-content">ข้ามไปยังเนื้อหา</a>
@@ -50,6 +50,7 @@
             <input id="password" name="password" type="password" autocomplete="current-password" required>
             <button class="auth-password-toggle" type="button" aria-controls="password" aria-label="แสดงรหัสผ่าน" data-password-toggle="รหัสผ่าน" hidden>แสดง</button>
           </div>
+          <a class="auth-forgot-link" href="forgot-password.html">ลืมรหัสผ่าน?</a>
         </div>
       </div>
       <div class="auth-actions">

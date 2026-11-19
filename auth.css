@@ -63,6 +63,17 @@
 }
 .auth-password-toggle:hover { background: var(--blue-soft); }
 .auth-password-toggle:focus-visible { outline-offset: -2px; }
+.auth-forgot-link {
+  display: inline-flex;
+  align-items: center;
+  justify-self: end;
+  min-height: 44px;
+  color: var(--brand);
+  font-size: 14px;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.auth-forgot-link:hover { color: var(--brand-deep); }
 .auth-form .radio-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 4px; }
 .auth-form .radio-row label {
   display: flex;
@@ -83,6 +94,7 @@
 .auth-actions .primary { min-height: var(--button-height-primary); }
 .auth-actions .primary:disabled { background: var(--brand); border-color: var(--brand); color: white; }
 .auth-actions .form-status { margin: 0; overflow-wrap: anywhere; }
+.auth-form[data-auth="reset"] .form-status { margin: 0; }
 .auth-actions .terms { color: var(--muted); font-size: 12px; line-height: 20px; text-align: center; }
 .auth-social { display: grid; gap: 12px; }
 .auth-social-divider { display: flex; align-items: center; gap: 12px; color: var(--muted); font-size: 14px; line-height: 20px; }

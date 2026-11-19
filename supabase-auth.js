@@ -6,9 +6,18 @@ if (!config?.url || !config?.publishableKey) throw new Error('ไม่พบก
 
 // Keep the callback URL before the SDK consumes the OAuth response.
 const oauthCallback = new URLSearchParams(location.search).get('oauth') === '1' ? new URL(location.href) : null
+const isResetPage = document.body.dataset.page === 'reset-password'
+const recoveryParams = isResetPage ? new URLSearchParams(location.hash.slice(1)) : null
+const fromRecoveryLink = recoveryParams?.get('type') === 'recovery' &&
+  recoveryParams.has('access_token') && recoveryParams.has('refresh_token')
 
 export const supabase = createClient(config.url, config.publishableKey, {
-  auth: { persistSession: true, autoRefreshToken: true, detectSessionInUrl: true }
+  auth: {
+    // Keep the recovery session separate from accounts signed in on other pages.
+    persistSession: !isResetPage,
+    autoRefreshToken: !isResetPage,
+    detectSessionInUrl: !isResetPage || fromRecoveryLink
+  }
 })
 
 const $ = (selector, parent = document) => parent.querySelector(selector)
@@ -190,14 +199,75 @@ async function handleProfile(form) {
   showStatus(form, 'บันทึกข้อมูลโปรไฟล์เรียบร้อยแล้ว', 'success')
 }
 
+async function handleForgotPassword(form) {
+  const { email } = Object.fromEntries(new FormData(form))
+  const redirectTo = new URL('reset-password.html', location.href).href
+  const { error } = await supabase.auth.resetPasswordForEmail(email.trim(), { redirectTo })
+  if (error?.status === 429) {
+    showStatus(form, 'มีคำขอหลายครั้งเกินไป กรุณารอสักครู่แล้วลองใหม่', 'error')
+    return
+  }
+  if (error && !['user_not_found', 'email_address_not_authorized'].includes(error.code)) throw error
+  showStatus(form, 'กรุณาตรวจสอบกล่องข้อความ', 'success')
+}
+
+const invalidRecoveryLink = 'ลิงก์ตั้งรหัสผ่านใช้ไม่ได้หรือหมดอายุ กรุณาขอลิงก์ใหม่'
+
+function finishPasswordReset(form, message, state) {
+  form.dataset.recoveryState = 'finished'
+  $('[data-reset-fields]', form).hidden = true
+  $('[data-reset-retry]', form).hidden = state === 'success'
+  showStatus(form, message, state)
+}
+
+async function initPasswordReset(form) {
+  if (fromRecoveryLink) showStatus(form, 'กำลังตรวจสอบลิงก์ตั้งรหัสผ่าน…')
+  try {
+    if (fromRecoveryLink) {
+      const { data, error } = await supabase.auth.getSession()
+      if (!error && data.session?.user) {
+        form.dataset.recoveryState = 'ready'
+        $('[data-reset-fields]', form).hidden = false
+        $('.form-status', form).hidden = true
+        setBusy(form, false)
+        return
+      }
+    }
+  } catch {
+    // The same retry link covers failed and expired callbacks.
+  } finally {
+    if (location.hash || location.search) history.replaceState(history.state, '', location.pathname)
+  }
+  finishPasswordReset(form, invalidRecoveryLink, 'error')
+}
+
+async function handlePasswordReset(form) {
+  const { password } = Object.fromEntries(new FormData(form))
+  const { error } = await supabase.auth.updateUser({ password })
+  if (error) {
+    if (error.name === 'AuthSessionMissingError' || ['bad_jwt', 'session_expired', 'session_not_found', 'refresh_token_not_found', 'refresh_token_already_used'].includes(error.code)) {
+      finishPasswordReset(form, invalidRecoveryLink, 'error')
+    } else if (error.code === 'same_password') {
+      showStatus(form, 'กรุณาเลือกรหัสผ่านที่ต่างจากรหัสผ่านเดิม', 'error')
+    } else if (error.code === 'weak_password') {
+      showStatus(form, 'กรุณาตั้งรหัสผ่านที่คาดเดาได้ยากขึ้น', 'error')
+    } else {
+      throw error
+    }
+    return
+  }
+  form.reset()
+  finishPasswordReset(form, 'ตั้งรหัสผ่านใหม่เรียบร้อยแล้ว กลับไปเข้าสู่ระบบด้วยรหัสผ่านใหม่ได้เลย', 'success')
+}
+
 function preserveReturnToLinks() {
   const returnTo = new URLSearchParams(location.search).get('returnTo')
   if (!returnTo) return
   const target = `returnTo=${encodeURIComponent(safeReturnPath(returnTo))}`
-  const registerLink = $('a[href="register.html"]')
-  const loginLink = $('a[href="login.html"]')
-  if (registerLink) registerLink.href = `register.html?${target}`
-  if (loginLink) loginLink.href = `login.html?${target}`
+  for (const page of ['register.html', 'login.html', 'forgot-password.html']) {
+    const link = $(`a[href="${page}"]`)
+    if (link) link.href = `${page}?${target}`
+  }
 }
 
 async function completeOAuthLogin(group) {
@@ -270,6 +340,7 @@ function bindAuthForms() {
       event.preventDefault()
       if (form.dataset.authBusy === 'true') return
       const mode = form.dataset.auth
+      if (mode === 'reset' && form.dataset.recoveryState !== 'ready') return
       const errors = window.Hornaidee?.auth?.validateAuthValues(mode, Object.fromEntries(new FormData(form))) || {}
       for (const field of form.querySelectorAll('[aria-invalid="true"]')) field.removeAttribute('aria-invalid')
       const first = Object.keys(errors)[0]
@@ -286,8 +357,16 @@ function bindAuthForms() {
         if (mode === 'login') await handleLogin(form)
         else if (mode === 'register') await handleRegister(form)
         else if (mode === 'profile') await handleProfile(form)
-      } catch (error) { showStatus(form, thaiError(error), 'error') }
-      finally { form.dataset.authBusy = 'false'; setBusy(form, false) }
+        else if (mode === 'forgot') await handleForgotPassword(form)
+        else if (mode === 'reset') await handlePasswordReset(form)
+      } catch (error) {
+        const message = mode === 'forgot' ? 'ส่งลิงก์ตั้งรหัสผ่านไม่สำเร็จ กรุณาลองใหม่'
+          : mode === 'reset' ? 'บันทึกรหัสผ่านใหม่ไม่สำเร็จ กรุณาลองใหม่' : thaiError(error)
+        showStatus(form, message, 'error')
+      } finally {
+        form.dataset.authBusy = 'false'
+        if (mode !== 'reset' || form.dataset.recoveryState === 'ready') setBusy(form, false)
+      }
     })
   })
 }
@@ -362,6 +441,10 @@ async function initAuthForms() {
     for (const select of selects) select.innerHTML = '<option value="">ไม่ระบุ</option>' + data.map(u => `<option value="${escapeHtml(u.id)}">${escapeHtml(u.name)}</option>`).join('')
   }
   bindAuthForms()
+  if (isResetPage) {
+    await initPasswordReset($('form[data-auth="reset"]'))
+    return
+  }
   await initProfilePage()
   for (const form of forms) setBusy(form, false)
 }

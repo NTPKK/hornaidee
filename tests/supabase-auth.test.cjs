@@ -6,19 +6,22 @@ const vm = require('node:vm')
 
 function load({
   forms = [], userResult = { data: { user: null }, error: null }, signIn, oauth, session = null,
-  href = 'https://example.org/login.html', social = null, fetchSettings, database = {}, elements = {}, selects = []
+  href = 'https://example.org/login.html', social = null, fetchSettings, database = {}, elements = {}, selects = [],
+  resetPasswordForEmail, updateUser, sessionError = null, configureClient
 } = {}) {
   const sdk = { ...database, auth: {
     getUser: async () => userResult,
-    getSession: async () => ({ data: { session }, error: null }),
+    getSession: async () => ({ data: { session }, error: sessionError }),
     onAuthStateChange() {},
     signInWithPassword: signIn || (async () => ({ error: null })),
     signInWithOAuth: oauth,
+    resetPasswordForEmail, updateUser,
   } }
   const url = new URL(href)
   const ctx = {
     SUPABASE_CONFIG: { url: 'https://example.supabase.co', publishableKey: 'sb_publishable_test' },
-    createClient: () => sdk, URL, URLSearchParams, console, Event, setTimeout, clearTimeout, AbortSignal,
+    createClient: (url, key, options) => { configureClient?.(options.auth); return sdk },
+    URL, URLSearchParams, console, Event, setTimeout, clearTimeout, AbortSignal,
     fetch: fetchSettings,
     location: { href, origin: url.origin, pathname: url.pathname, search: url.search, hash: url.hash, replace(value) { this.redirect = value } },
     history: { replaceState(state, title, value) { this.cleanedUrl = value } },
@@ -46,6 +49,26 @@ function socialGroup(mode) {
     addEventListener(type, handler) { this[type] = handler },
   }))
   return { feedback, buttons, closest: () => form, querySelector: () => feedback, querySelectorAll: () => buttons }
+}
+
+function recoveryForm(mode) {
+  const status = { dataset: {} }
+  const submit = { dataset: {}, disabled: true, textContent: 'บันทึก' }
+  const fields = { hidden: true }
+  const retry = { hidden: true }
+  const input = { setAttribute() {}, focus() {} }
+  const nodes = {
+    '.form-status': status, 'button[type="submit"]': submit,
+    '[data-reset-fields]': fields, '[data-reset-retry]': retry,
+  }
+  const form = {
+    dataset: { auth: mode }, values: {},
+    querySelector: selector => nodes[selector] || input,
+    querySelectorAll: () => [],
+    addEventListener(type, fn) { if (type === 'submit') this.submit = () => fn({ preventDefault() {} }) },
+    reset() { this.values = {} },
+  }
+  return { form, status, submit, fields, retry }
 }
 
 test('missing auth session is treated as signed out and redirects safely', async () => {
@@ -86,6 +109,87 @@ test('returnTo accepts only known local pages, including protocol-looking paths'
   }
   await ctx.HornaideeAuth.requireAuth({ returnTo: '/dorm.html?id=room&university=ku#reviews' })
   assert.equal(ctx.location.redirect, 'login.html?returnTo=dorm.html%3Fid%3Droom%26university%3Dku%23reviews')
+})
+
+test('forgot password validates email and uses the same-site reset page with a neutral response', async () => {
+  const { form, status } = recoveryForm('forgot')
+  const calls = []
+  const back = {}
+  load({
+    href: 'https://example.org/site/forgot-password.html?returnTo=writereview.html%3Fid%3Dtest',
+    forms: [form], elements: { 'a[href="login.html"]': back },
+    resetPasswordForEmail: async (email, { redirectTo }) => {
+      calls.push({ email, redirectTo })
+      return { error: { code: 'user_not_found' } }
+    },
+  })
+  await form.submit()
+  assert.equal(status.dataset.state, 'error')
+  assert.deepEqual(calls, [])
+  form.values.email = ' test@example.org '
+  await form.submit()
+  assert.deepEqual(calls, [{ email: 'test@example.org', redirectTo: 'https://example.org/site/reset-password.html' }])
+  assert.equal(status.dataset.state, 'success')
+  assert.equal(status.textContent, 'กรุณาตรวจสอบกล่องข้อความ')
+  assert.equal(back.href, 'login.html?returnTo=writereview.html%3Fid%3Dtest')
+})
+
+test('a verified recovery link enables password confirmation and saves the new password once', async () => {
+  const { form, status, submit, fields, retry } = recoveryForm('reset')
+  const calls = []
+  const ctx = load({
+    href: 'https://example.org/site/reset-password.html#type=recovery&access_token=access&refresh_token=refresh',
+    forms: [form], elements: { 'form[data-auth="reset"]': form }, session: { user: { id: 'recovery-user' } },
+    configureClient(auth) {
+      assert.equal(auth.detectSessionInUrl, true)
+      assert.equal(auth.persistSession, false)
+      assert.equal(auth.autoRefreshToken, false)
+    },
+    updateUser: async ({ password }) => { calls.push(password); return { error: null } },
+  })
+  await new Promise(resolve => setImmediate(resolve))
+  assert.equal(ctx.history.cleanedUrl, '/site/reset-password.html')
+  assert.equal(fields.hidden, false)
+  assert.equal(submit.disabled, false)
+
+  form.values = { password: 'new-password', confirm: 'mis-typed' }
+  await form.submit()
+  assert.equal(status.dataset.state, 'error')
+  assert.deepEqual(calls, [])
+
+  form.values.confirm = form.values.password
+  await form.submit()
+  await form.submit()
+  assert.deepEqual(calls, ['new-password'])
+  assert.deepEqual(form.values, {})
+  assert.equal(status.dataset.state, 'success')
+  assert.equal(fields.hidden, true)
+  assert.equal(retry.hidden, true)
+  assert.equal(submit.disabled, true)
+})
+
+test('direct, expired, and unrelated callbacks cannot update a password, even with an existing session', async () => {
+  const callback = '#type=recovery&access_token=invalid&refresh_token=invalid'
+  for (const fragment of ['', '#error_code=otp_expired', callback.replace('recovery', 'signup'), callback]) {
+    const { form, status, submit, fields, retry } = recoveryForm('reset')
+    load({
+      href: 'https://example.org/reset-password.html' + fragment,
+      forms: [form], elements: { 'form[data-auth="reset"]': form }, session: { user: { id: 'signed-in' } },
+      sessionError: { code: 'bad_jwt' },
+      configureClient(auth) {
+        assert.equal(auth.detectSessionInUrl, fragment === callback)
+        assert.equal(auth.persistSession, false)
+      },
+      updateUser: async () => assert.fail('Unverified recovery requested a password update'),
+    })
+    await new Promise(resolve => setImmediate(resolve))
+    form.values = { password: 'new-password', confirm: 'new-password' }
+    await form.submit()
+    assert.equal(fields.hidden, true)
+    assert.equal(retry.hidden, false)
+    assert.equal(submit.disabled, true)
+    assert.equal(status.dataset.state, 'error')
+  }
 })
 
 test('both account pages start Google and Facebook OAuth with a safe return destination', async () => {

@@ -16,11 +16,11 @@
         errors.university = 'กรุณาเลือกมหาวิทยาลัยจากรายการ หรือเลือกไม่ระบุ'
       }
     }
-    if (mode === 'login' || mode === 'register') {
+    if (mode === 'login' || mode === 'register' || mode === 'forgot') {
       if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) errors.email = 'กรุณากรอกอีเมลให้ถูกต้อง'
-      if (!password) errors.password = 'กรุณากรอกรหัสผ่าน'
     }
-    if (mode === 'register') {
+    if (mode === 'login' && !password) errors.password = 'กรุณากรอกรหัสผ่าน'
+    if (mode === 'register' || mode === 'reset') {
       if (password.length < 8) errors.password = 'รหัสผ่านต้องยาวอย่างน้อย 8 ตัวอักษร'
       if (password !== String(values.confirm || '')) errors.confirm = 'รหัสผ่านและยืนยันรหัสผ่านไม่ตรงกัน'
     }
@@ -68,10 +68,11 @@
       feedback.hidden = false
       feedback.dataset.state = first ? 'error' : 'notice'
       feedback.textContent = first ? errors[first]
+        : form.dataset.auth === 'forgot' ? 'ยังส่งลิงก์ไม่ได้ กรุณาโหลดหน้าอีกครั้งแล้วลองใหม่'
         : 'ตรวจรูปแบบข้อมูลผ่านแล้ว แต่หน้านี้ยังไม่เชื่อมระบบสมาชิก จึงยังไม่ได้เข้าสู่ระบบ สมัครสมาชิก หรือบันทึกข้อมูล'
       if (first) form.querySelector('[name="' + first + '"]')?.focus()
     })
     // Enable only after the submit handler is attached; no accidental native credential submission.
-    submit.disabled = false
+    if (form.dataset.auth !== 'reset') submit.disabled = false
   }
 })(globalThis)
