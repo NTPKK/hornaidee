@@ -1,0 +1,2409 @@
+{
+  "collected_at": "2026-11-18T05:00:17.876Z",
+  "pages": [
+    {
+      "url": "https://www.renthub.in.th/อพาร์ทเม้นท์-ห้องพัก-หอพัก/ม-เกษตรศาสตร์",
+      "page": 1,
+      "pagination": {
+        "__typename": "PaginationType",
+        "page": 1,
+        "perPage": 40,
+        "totalCount": 903,
+        "totalPages": 23
+      },
+      "zone": {
+        "id": "295",
+        "name": "ม.เกษตรศาสตร์",
+        "location": {
+          "__typename": "LocationCoordinatesType",
+          "lat": 13.8414489999999,
+          "lng": 100.57464899999798
+        }
+      },
+      "listings": [
+        {
+          "id": "40706",
+          "name": "The emerald apartment",
+          "slug": "the-emerald-apartment",
+          "propertyType": "APARTMENT",
+          "houseNumber": "49/22",
+          "street": "8",
+          "road": "ประชาชื่น นนทบุรี",
+          "subdistrict": "บางเขน",
+          "district": "เมืองนนทบุรี",
+          "province": "นนทบุรี",
+          "distance": 4470,
+          "price": {
+            "__typename": "SearchListingPriceType",
+            "monthly": {
+              "__typename": "MonthlyPriceType",
+              "minPrice": 3000,
+              "maxPrice": 6000,
+              "type": "AMOUNT"
+            },
+            "daily": {
+              "__typename": "DailyPriceType",
+              "minPrice": 0,
+              "maxPrice": 0,
+              "type": "NO_DAILY_RENTAL"
+            },
+            "shortTerm": {
+              "__typename": "ShortTermPriceType",
+              "shortContract": false,
+              "minPrice": null,
+              "maxPrice": null,
+              "oneMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "threeMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "sixMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              }
+            }
+          },
+          "coverPicture": "/listing_picture/201511/20151125/aMoVBLGZ2xm51kf3dzbL.jpg",
+          "modifiedAt": "2021-11-01T06:56:11.664Z",
+          "updatedAt": "2024-05-01T07:16:31.922Z"
+        },
+        {
+          "id": "67423",
+          "name": "SpaceLab Studio I อพาร์ทเมนท์ใหม่ รัชดา 36",
+          "slug": "spacelab-studio-i-อพาร์ทเมนท์ใหม่-รัชดา-36",
+          "propertyType": "APARTMENT",
+          "houseNumber": "19",
+          "street": "รัชดาภิเษก 36 แยก 9",
+          "road": "รัชดาภิเษก",
+          "subdistrict": "จันทรเกษม",
+          "district": "จตุจักร",
+          "province": "กรุงเทพมหานคร",
+          "distance": 1969,
+          "price": {
+            "__typename": "SearchListingPriceType",
+            "monthly": {
+              "__typename": "MonthlyPriceType",
+              "minPrice": 5700,
+              "maxPrice": 6500,
+              "type": "AMOUNT"
+            },
+            "daily": {
+              "__typename": "DailyPriceType",
+              "minPrice": 0,
+              "maxPrice": 0,
+              "type": "NO_DAILY_RENTAL"
+            },
+            "shortTerm": {
+              "__typename": "ShortTermPriceType",
+              "shortContract": false,
+              "minPrice": null,
+              "maxPrice": null,
+              "oneMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "threeMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "sixMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              }
+            }
+          },
+          "coverPicture": "/listing_picture/202403/20240319/ie1Mwh5eKos2cXLccAEZ.jpg",
+          "modifiedAt": null,
+          "updatedAt": "2026-10-01T05:09:04.403Z"
+        },
+        {
+          "id": "62930",
+          "name": "กรรณิกา สวีท (รัชดาภิเษก 36 แยก 9-7)",
+          "slug": "กรรณิกา-สวีท-รัชดาภิเษก-36-แยก-9-7",
+          "propertyType": "APARTMENT",
+          "houseNumber": "416",
+          "street": "รัชดาภิเษก 36 แยก 9-7",
+          "road": "รัชดาภิเษก ",
+          "subdistrict": "จันทรเกษม",
+          "district": "จตุจักร",
+          "province": "กรุงเทพมหานคร",
+          "distance": 2244,
+          "price": {
+            "__typename": "SearchListingPriceType",
+            "monthly": {
+              "__typename": "MonthlyPriceType",
+              "minPrice": 5500,
+              "maxPrice": 8000,
+              "type": "AMOUNT"
+            },
+            "daily": {
+              "__typename": "DailyPriceType",
+              "minPrice": 0,
+              "maxPrice": 0,
+              "type": "NO_DAILY_RENTAL"
+            },
+            "shortTerm": {
+              "__typename": "ShortTermPriceType",
+              "shortContract": false,
+              "minPrice": null,
+              "maxPrice": null,
+              "oneMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "threeMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "sixMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              }
+            }
+          },
+          "coverPicture": "/listing_picture/202204/20220415/YtVYjkPwTQn2BcUycNeb.jpg",
+          "modifiedAt": "2025-06-20T05:36:42.649Z",
+          "updatedAt": "2026-11-17T23:44:42.001Z"
+        },
+        {
+          "id": "43296",
+          "name": "โฮมแมนชั่น2​ ลาดพร้าววังหิน​ 82​ (ใกล้สี่แยกวังหิน)",
+          "slug": "โฮมแมนชั่น2​-ลาดพร้าววังหิน​-82​-ใกล้สี่แยกวังหิน",
+          "propertyType": "APARTMENT",
+          "houseNumber": "12,14,16",
+          "street": "ลาดพร้าววังหิน82",
+          "road": "ลาดพร้าว-วังหิน",
+          "subdistrict": "ลาดพร้าว",
+          "district": "ลาดพร้าว",
+          "province": "กรุงเทพมหานคร",
+          "distance": 2295,
+          "price": {
+            "__typename": "SearchListingPriceType",
+            "monthly": {
+              "__typename": "MonthlyPriceType",
+              "minPrice": 4000,
+              "maxPrice": 7000,
+              "type": "AMOUNT"
+            },
+            "daily": {
+              "__typename": "DailyPriceType",
+              "minPrice": 0,
+              "maxPrice": 0,
+              "type": "NO_DAILY_RENTAL"
+            },
+            "shortTerm": {
+              "__typename": "ShortTermPriceType",
+              "shortContract": false,
+              "minPrice": null,
+              "maxPrice": null,
+              "oneMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "threeMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "sixMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              }
+            }
+          },
+          "coverPicture": "/listing_picture/201804/20180415/T7c2SSFJodeFizcMAqYB.jpg",
+          "modifiedAt": "2025-11-21T05:33:59.355Z",
+          "updatedAt": "2026-10-28T05:30:06.022Z"
+        },
+        {
+          "id": "31984",
+          "name": "เดอะแกรนด์ แมนชั่น ใกล้MRTลาดพร้าว MRTรัชดา MRTพหลโยธิน",
+          "slug": "เดอะแกรนด์-แมนชั่น-ใกล้mrtลาดพร้าว-mrtรัชดา-mrtพหลโยธิน",
+          "propertyType": "APARTMENT",
+          "houseNumber": "15",
+          "street": "ลาดพร้าว35",
+          "road": "ลาดพร้าว",
+          "subdistrict": "จันทรเกษม",
+          "district": "จตุจักร",
+          "province": "กรุงเทพมหานคร",
+          "distance": 3967,
+          "price": {
+            "__typename": "SearchListingPriceType",
+            "monthly": {
+              "__typename": "MonthlyPriceType",
+              "minPrice": 5600,
+              "maxPrice": 7800,
+              "type": "AMOUNT"
+            },
+            "daily": {
+              "__typename": "DailyPriceType",
+              "minPrice": 600,
+              "maxPrice": 600,
+              "type": "AMOUNT"
+            },
+            "shortTerm": {
+              "__typename": "ShortTermPriceType",
+              "shortContract": false,
+              "minPrice": null,
+              "maxPrice": null,
+              "oneMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "threeMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "sixMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              }
+            }
+          },
+          "coverPicture": "/listing_picture/202507/20250707/aLsvYrQfJwCWiFzVT7Wu.jpg",
+          "modifiedAt": "2026-06-28T07:50:13.161Z",
+          "updatedAt": "2026-06-28T07:50:13.162Z"
+        },
+        {
+          "id": "13086",
+          "name": "พี.เค.แมนชั่น เซอร์วิสอพาร์ทเม้นท์ (P.K. Mansion Serviced Apartment)",
+          "slug": "พี-เค-แมนชั่น-เซอร์วิสอพาร์ทเม้นท์-p-k-mansion-serviced-apartment",
+          "propertyType": "APARTMENT",
+          "houseNumber": "1783/91",
+          "street": "ลาดพร้าว 35/2",
+          "road": "ลาดพร้าว ",
+          "subdistrict": "สามเสนนอก",
+          "district": "ห้วยขวาง",
+          "province": "กรุงเทพมหานคร",
+          "distance": 4495,
+          "price": {
+            "__typename": "SearchListingPriceType",
+            "monthly": {
+              "__typename": "MonthlyPriceType",
+              "minPrice": 4000,
+              "maxPrice": 19000,
+              "type": "AMOUNT"
+            },
+            "daily": {
+              "__typename": "DailyPriceType",
+              "minPrice": 0,
+              "maxPrice": 0,
+              "type": "NO_DAILY_RENTAL"
+            },
+            "shortTerm": {
+              "__typename": "ShortTermPriceType",
+              "shortContract": false,
+              "minPrice": null,
+              "maxPrice": null,
+              "oneMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "threeMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "sixMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              }
+            }
+          },
+          "coverPicture": "/listing_picture/202111/20211126/ui1W3eeLJQJSD6E5NQjf.jpg",
+          "modifiedAt": "2025-12-23T06:34:17.232Z",
+          "updatedAt": "2025-12-23T06:34:36.603Z"
+        },
+        {
+          "id": "10898",
+          "name": "พร้อมพันธุ์ 2 ลาดพร้าว 3 ใกล้ MRT พหลโยธิน และ BTS สถานีห้าแยกลาดพร้าว",
+          "slug": "พร้อมพันธุ์-2-ลาดพร้าว-3-ใกล้-mrt-พหลโยธิน-และ-bts-สถานีห้าแยกลาดพร้าว",
+          "propertyType": "APARTMENT",
+          "houseNumber": "1",
+          "street": "ลาดพร้าว 3",
+          "road": "ลาดพร้าว",
+          "subdistrict": "จอมพล",
+          "district": "จตุจักร",
+          "province": "กรุงเทพมหานคร",
+          "distance": 3488,
+          "price": {
+            "__typename": "SearchListingPriceType",
+            "monthly": {
+              "__typename": "MonthlyPriceType",
+              "minPrice": 8550,
+              "maxPrice": 15650,
+              "type": "AMOUNT"
+            },
+            "daily": {
+              "__typename": "DailyPriceType",
+              "minPrice": 0,
+              "maxPrice": 0,
+              "type": "NO_DAILY_RENTAL"
+            },
+            "shortTerm": {
+              "__typename": "ShortTermPriceType",
+              "shortContract": false,
+              "minPrice": null,
+              "maxPrice": null,
+              "oneMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "threeMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "sixMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              }
+            }
+          },
+          "coverPicture": "/listing_picture/202506/20250607/awbrLeWLf6Zifdz4W4Jn.jpg",
+          "modifiedAt": "2026-10-26T08:28:28.256Z",
+          "updatedAt": "2026-10-26T08:28:28.256Z"
+        },
+        {
+          "id": "15419",
+          "name": "ริณวรา อพาร์ทเม้นท์ (RINWARA APARTMENT) ใกล้ ม.เกษตรศาสตร์ (ซ.พหลโยธิน34)",
+          "slug": "ริณวรา-อพาร์ทเม้นท์-rinwara-apartment-ใกล้-ม-เกษตรศาสตร์-ซ-พหลโยธิน34",
+          "propertyType": "APARTMENT",
+          "houseNumber": "55",
+          "street": "พหลโยธิน34",
+          "road": "พหลโยธิน",
+          "subdistrict": "เสนานิคม",
+          "district": "จตุจักร",
+          "province": "กรุงเทพมหานคร",
+          "distance": 640,
+          "price": {
+            "__typename": "SearchListingPriceType",
+            "monthly": {
+              "__typename": "MonthlyPriceType",
+              "minPrice": 6500,
+              "maxPrice": 6800,
+              "type": "AMOUNT"
+            },
+            "daily": {
+              "__typename": "DailyPriceType",
+              "minPrice": 0,
+              "maxPrice": 0,
+              "type": "NO_DAILY_RENTAL"
+            },
+            "shortTerm": {
+              "__typename": "ShortTermPriceType",
+              "shortContract": false,
+              "minPrice": null,
+              "maxPrice": null,
+              "oneMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "threeMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "sixMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              }
+            }
+          },
+          "coverPicture": "/listing_picture/202509/20250922/ztZkM1EY5auCXvkqvhdC.jpg",
+          "modifiedAt": "2025-12-22T01:34:54.139Z",
+          "updatedAt": "2025-12-22T01:34:54.139Z"
+        },
+        {
+          "id": "1908",
+          "name": "วรรธนสิน เพลส รัชดา 36 (WANTHANASIN  PLACE)",
+          "slug": "วรรธนสิน-เพลส-รัชดา-36-wanthanasin-place",
+          "propertyType": "APARTMENT",
+          "houseNumber": "159",
+          "street": "ซ. เสือใหญ่อุทิศ (รัชดา 36 แยก 11-4)",
+          "road": "ถ.รัชดาภิเษก",
+          "subdistrict": "จันทรเกษม",
+          "district": "จตุจักร",
+          "province": "กรุงเทพมหานคร",
+          "distance": 2658,
+          "price": {
+            "__typename": "SearchListingPriceType",
+            "monthly": {
+              "__typename": "MonthlyPriceType",
+              "minPrice": 5000,
+              "maxPrice": 5500,
+              "type": "AMOUNT"
+            },
+            "daily": {
+              "__typename": "DailyPriceType",
+              "minPrice": 0,
+              "maxPrice": 0,
+              "type": "NO_DAILY_RENTAL"
+            },
+            "shortTerm": {
+              "__typename": "ShortTermPriceType",
+              "shortContract": false,
+              "minPrice": null,
+              "maxPrice": null,
+              "oneMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "threeMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "sixMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              }
+            }
+          },
+          "coverPicture": "/listing_picture/202004/20200408/5ynrEarEQYirrKjFyxwM.jpg",
+          "modifiedAt": "2026-05-13T09:18:07.836Z",
+          "updatedAt": "2026-05-13T09:18:07.836Z"
+        },
+        {
+          "id": "67314",
+          "name": "โอลีฟ วิภา-พหล",
+          "slug": "โอลีฟ-วิภา-พหล",
+          "propertyType": "APARTMENT",
+          "houseNumber": "28/59",
+          "street": "ซอยวิภาวดีรังสิต 60 แยก 12",
+          "road": "-",
+          "subdistrict": "ตลาดบางเขน",
+          "district": "หลักสี่",
+          "province": "กรุงเทพมหานคร",
+          "distance": 2410,
+          "price": {
+            "__typename": "SearchListingPriceType",
+            "monthly": {
+              "__typename": "MonthlyPriceType",
+              "minPrice": 6200,
+              "maxPrice": 7000,
+              "type": "AMOUNT"
+            },
+            "daily": {
+              "__typename": "DailyPriceType",
+              "minPrice": 0,
+              "maxPrice": 0,
+              "type": "NO_DAILY_RENTAL"
+            },
+            "shortTerm": {
+              "__typename": "ShortTermPriceType",
+              "shortContract": false,
+              "minPrice": null,
+              "maxPrice": null,
+              "oneMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "threeMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "sixMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              }
+            }
+          },
+          "coverPicture": "/listing_picture/202402/20240223/BbibVAZvnhu4xuN4z2ZK.jpg",
+          "modifiedAt": "2026-11-09T09:13:57.408Z",
+          "updatedAt": "2026-11-09T09:13:57.409Z"
+        },
+        {
+          "id": "65483",
+          "name": "วรรัตน์แมนชั่น (ซอยลาดพร้าว 35)",
+          "slug": "วรรัตน์แมนชั่น-ซอยลาดพร้าว-35",
+          "propertyType": "APARTMENT",
+          "houseNumber": "67/22",
+          "street": "ลาดพร้าว 35",
+          "road": "ลาดพร้าว",
+          "subdistrict": "จันทรเกษม",
+          "district": "จตุจักร",
+          "province": "กรุงเทพมหานคร",
+          "distance": 4184,
+          "price": {
+            "__typename": "SearchListingPriceType",
+            "monthly": {
+              "__typename": "MonthlyPriceType",
+              "minPrice": 8500,
+              "maxPrice": 12500,
+              "type": "AMOUNT"
+            },
+            "daily": {
+              "__typename": "DailyPriceType",
+              "minPrice": 0,
+              "maxPrice": 0,
+              "type": "NO_DAILY_RENTAL"
+            },
+            "shortTerm": {
+              "__typename": "ShortTermPriceType",
+              "shortContract": false,
+              "minPrice": null,
+              "maxPrice": null,
+              "oneMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "threeMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "sixMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              }
+            }
+          },
+          "coverPicture": "/listing_picture/202304/20230403/TN2Rye2HqLUASc59p6HW.jpg",
+          "modifiedAt": "2026-03-28T11:53:01.309Z",
+          "updatedAt": "2026-10-01T03:20:24.175Z"
+        },
+        {
+          "id": "36658",
+          "name": "พลอยจีน อพาร์ทเมนท์ ตึก 2-3 หอสห และ หอสตรี",
+          "slug": "พลอยจีน-อพาร์ทเมนท์-ตึก-2-3-หอสห-และ-หอสตรี",
+          "propertyType": "APARTMENT",
+          "houseNumber": "33",
+          "street": "พหลโยธิน 34",
+          "road": "พหลโยธิน",
+          "subdistrict": "เสนานิคม",
+          "district": "จตุจักร",
+          "province": "กรุงเทพมหานคร",
+          "distance": 519,
+          "price": {
+            "__typename": "SearchListingPriceType",
+            "monthly": {
+              "__typename": "MonthlyPriceType",
+              "minPrice": 5500,
+              "maxPrice": 6000,
+              "type": "AMOUNT"
+            },
+            "daily": {
+              "__typename": "DailyPriceType",
+              "minPrice": 0,
+              "maxPrice": 0,
+              "type": "NO_DAILY_RENTAL"
+            },
+            "shortTerm": {
+              "__typename": "ShortTermPriceType",
+              "shortContract": false,
+              "minPrice": null,
+              "maxPrice": null,
+              "oneMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "threeMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "sixMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              }
+            }
+          },
+          "coverPicture": "/listing_picture/201705/20170509/AJ9kFcDYBZuhmFb1yNCf.jpg",
+          "modifiedAt": "2024-12-05T12:50:03.954Z",
+          "updatedAt": "2026-09-24T03:33:08.766Z"
+        },
+        {
+          "id": "31051",
+          "name": "มีสุข เรสิเดนซ์ อพาร์ทเมนท์พร้อมอยู่ ติดถนนใหญ่ อยู่แยกพงษ์เพชร ให้เช่าระยะสั้นได้",
+          "slug": "มีสุข-เรสิเดนซ์-อพาร์ทเมนท์พร้อมอยู่-ติดถนนใหญ่-อยู่แยกพงษ์เพชร-ให้เช่าระยะสั้นได้",
+          "propertyType": "APARTMENT",
+          "houseNumber": "120/32",
+          "street": "-",
+          "road": "งามวงศ์วาน",
+          "subdistrict": "บางเขน",
+          "district": "เมืองนนทบุรี",
+          "province": "นนทบุรี",
+          "distance": 3634,
+          "price": {
+            "__typename": "SearchListingPriceType",
+            "monthly": {
+              "__typename": "MonthlyPriceType",
+              "minPrice": 4900,
+              "maxPrice": 5200,
+              "type": "AMOUNT"
+            },
+            "daily": {
+              "__typename": "DailyPriceType",
+              "minPrice": 0,
+              "maxPrice": 0,
+              "type": "NO_DAILY_RENTAL"
+            },
+            "shortTerm": {
+              "__typename": "ShortTermPriceType",
+              "shortContract": false,
+              "minPrice": null,
+              "maxPrice": null,
+              "oneMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "threeMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "sixMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              }
+            }
+          },
+          "coverPicture": "/listing_picture/201703/20170331/cKeo1HtAQWU8TD6EWFwi.jpg",
+          "modifiedAt": "2022-06-22T05:26:57.849Z",
+          "updatedAt": "2023-08-12T02:06:29.938Z"
+        },
+        {
+          "id": "8074",
+          "name": "เดอะเรสท์@ประชาชื่น ใกล้แยกประชานุกูลและทางด่วน เครื่องใช้ไฟฟ้า+เฟอร์ครบครัน",
+          "slug": "เดอะเรสท์-ประชาชื่น-ใกล้แยกประชานุกูลและทางด่วน-เครื่องใช้ไฟฟ้า-เฟอร์ครบครัน",
+          "propertyType": "APARTMENT",
+          "houseNumber": "82/841",
+          "street": "",
+          "road": "ประชาชื่น",
+          "subdistrict": "ลาดยาว",
+          "district": "จตุจักร",
+          "province": "กรุงเทพมหานคร",
+          "distance": 3697,
+          "price": {
+            "__typename": "SearchListingPriceType",
+            "monthly": {
+              "__typename": "MonthlyPriceType",
+              "minPrice": 5800,
+              "maxPrice": 7000,
+              "type": "AMOUNT"
+            },
+            "daily": {
+              "__typename": "DailyPriceType",
+              "minPrice": 0,
+              "maxPrice": 0,
+              "type": "NO_DAILY_RENTAL"
+            },
+            "shortTerm": {
+              "__typename": "ShortTermPriceType",
+              "shortContract": false,
+              "minPrice": null,
+              "maxPrice": null,
+              "oneMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "threeMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "sixMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              }
+            }
+          },
+          "coverPicture": "/listing_picture/201908/20190814/CSAaKjqMJtrat7XJ1oo3.jpg",
+          "modifiedAt": "2022-07-18T07:36:20.931Z",
+          "updatedAt": "2024-05-13T06:19:12.195Z"
+        },
+        {
+          "id": "6423",
+          "name": "เซเว่นเดย์แมนชั่น",
+          "slug": "เซเว่นเดย์แมนชั่น",
+          "propertyType": "APARTMENT",
+          "houseNumber": "9/5",
+          "street": " ซอยลาดพร้าว 37",
+          "road": "ถนนลาดพร้าว",
+          "subdistrict": "สามเสนนอก",
+          "district": "ห้วยขวาง",
+          "province": "กรุงเทพมหานคร",
+          "distance": 4494,
+          "price": {
+            "__typename": "SearchListingPriceType",
+            "monthly": {
+              "__typename": "MonthlyPriceType",
+              "minPrice": 4200,
+              "maxPrice": 4500,
+              "type": "AMOUNT"
+            },
+            "daily": {
+              "__typename": "DailyPriceType",
+              "minPrice": 0,
+              "maxPrice": 0,
+              "type": "NO_DAILY_RENTAL"
+            },
+            "shortTerm": {
+              "__typename": "ShortTermPriceType",
+              "shortContract": false,
+              "minPrice": null,
+              "maxPrice": null,
+              "oneMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "threeMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "sixMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              }
+            }
+          },
+          "coverPicture": "/listing_picture/202404/20240423/MCYmkwgA7q57ULiCqVkr.jpg",
+          "modifiedAt": "2021-09-25T02:37:38.925Z",
+          "updatedAt": "2024-04-23T08:51:52.472Z"
+        },
+        {
+          "id": "48136",
+          "name": "Playground Studio I อพาร์ทเมนท์ใหม่ รัชดา 36",
+          "slug": "playground-studio-i-อพาร์ทเมนท์ใหม่-รัชดา-36",
+          "propertyType": "APARTMENT",
+          "houseNumber": "7",
+          "street": "รัชดา 36 แยก 9",
+          "road": "รัชดาภิเษก",
+          "subdistrict": "จันทรเกษม",
+          "district": "จตุจักร",
+          "province": "กรุงเทพมหานคร",
+          "distance": 1986,
+          "price": {
+            "__typename": "SearchListingPriceType",
+            "monthly": {
+              "__typename": "MonthlyPriceType",
+              "minPrice": 5500,
+              "maxPrice": 6500,
+              "type": "AMOUNT"
+            },
+            "daily": {
+              "__typename": "DailyPriceType",
+              "minPrice": 0,
+              "maxPrice": 0,
+              "type": "NO_DAILY_RENTAL"
+            },
+            "shortTerm": {
+              "__typename": "ShortTermPriceType",
+              "shortContract": false,
+              "minPrice": null,
+              "maxPrice": null,
+              "oneMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "threeMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "sixMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              }
+            }
+          },
+          "coverPicture": "/listing_picture/202308/20230823/MUdqjYvcNj4GduHiyvf8.jpg",
+          "modifiedAt": "2022-07-10T14:24:45.600Z",
+          "updatedAt": "2026-10-01T05:09:06.922Z"
+        },
+        {
+          "id": "8430",
+          "name": "โนโวล อพาร์ทเม้นท์ บางซื่อ ประชาชื่น",
+          "slug": "โนโวล-อพาร์ทเม้นท์-บางซื่อ-ประชาชื่น",
+          "propertyType": "APARTMENT",
+          "houseNumber": "60",
+          "street": "ประชาชื่น 30",
+          "road": "ประชาชื่น",
+          "subdistrict": "บางซื่อ",
+          "district": "บางซื่อ",
+          "province": "กรุงเทพมหานคร",
+          "distance": 4344,
+          "price": {
+            "__typename": "SearchListingPriceType",
+            "monthly": {
+              "__typename": "MonthlyPriceType",
+              "minPrice": 4700,
+              "maxPrice": 5000,
+              "type": "AMOUNT"
+            },
+            "daily": {
+              "__typename": "DailyPriceType",
+              "minPrice": 0,
+              "maxPrice": 0,
+              "type": "NO_DAILY_RENTAL"
+            },
+            "shortTerm": {
+              "__typename": "ShortTermPriceType",
+              "shortContract": false,
+              "minPrice": null,
+              "maxPrice": null,
+              "oneMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "threeMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "sixMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              }
+            }
+          },
+          "coverPicture": "/listing_picture/201709/20170922/RwEBYUc1Su5DW3VrwoB7.jpg",
+          "modifiedAt": "2026-01-14T07:03:27.080Z",
+          "updatedAt": "2026-01-14T07:03:27.081Z"
+        },
+        {
+          "id": "11409",
+          "name": "เดอะพาร์คเรสเซิเด้นท์@ลาดพร้าว10",
+          "slug": "เดอะพาร์คเรสเซิเด้นท์-ลาดพร้าว10",
+          "propertyType": "APARTMENT",
+          "houseNumber": "212/33-34",
+          "street": "ลาดพร้าว10",
+          "road": "ลาดพร้าว",
+          "subdistrict": "จอมพล",
+          "district": "จตุจักร",
+          "province": "กรุงเทพมหานคร",
+          "distance": 3880,
+          "price": {
+            "__typename": "SearchListingPriceType",
+            "monthly": {
+              "__typename": "MonthlyPriceType",
+              "minPrice": 7000,
+              "maxPrice": 12000,
+              "type": "AMOUNT"
+            },
+            "daily": {
+              "__typename": "DailyPriceType",
+              "minPrice": 0,
+              "maxPrice": 0,
+              "type": "NO_DAILY_RENTAL"
+            },
+            "shortTerm": {
+              "__typename": "ShortTermPriceType",
+              "shortContract": false,
+              "minPrice": null,
+              "maxPrice": null,
+              "oneMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "threeMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "sixMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              }
+            }
+          },
+          "coverPicture": "/listing_picture/202107/20210706/gLjH3aDrLeMC8bNnfTYb.jpg",
+          "modifiedAt": "2026-01-20T08:01:32.662Z",
+          "updatedAt": "2026-01-20T08:02:17.662Z"
+        },
+        {
+          "id": "23953",
+          "name": "PORTICO RESIDENCE ( หลัง ม.จันทรเกษม ไม่ติดรถไฟฟ้า / ห้ามเลี้ยงสัตว์ ) ",
+          "slug": "portico-residence-หลัง-ม-จันทรเกษม-ไม่ติดรถไฟฟ้า-ห้ามเลี้ยงสัตว์",
+          "propertyType": "APARTMENT",
+          "houseNumber": "598-599",
+          "street": "รัชดาภิเษก 36 (เสือใหญ่อุทิศ) ซอย9-9",
+          "road": "รัชดาภิเษก",
+          "subdistrict": "จันทรเกษม",
+          "district": "จตุจักร",
+          "province": "กรุงเทพมหานคร",
+          "distance": 2299,
+          "price": {
+            "__typename": "SearchListingPriceType",
+            "monthly": {
+              "__typename": "MonthlyPriceType",
+              "minPrice": 5600,
+              "maxPrice": 13600,
+              "type": "AMOUNT"
+            },
+            "daily": {
+              "__typename": "DailyPriceType",
+              "minPrice": 0,
+              "maxPrice": 0,
+              "type": "NO_DAILY_RENTAL"
+            },
+            "shortTerm": {
+              "__typename": "ShortTermPriceType",
+              "shortContract": false,
+              "minPrice": null,
+              "maxPrice": null,
+              "oneMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "threeMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "sixMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              }
+            }
+          },
+          "coverPicture": "/listing_picture/201605/20160516/Gr6r28WAnntoxbmTZKua.jpg",
+          "modifiedAt": "2026-11-16T04:23:28.510Z",
+          "updatedAt": "2026-11-18T03:59:11.449Z"
+        },
+        {
+          "id": "70181",
+          "name": "เศรษฐีเฮาส์",
+          "slug": "เศรษฐีเฮาส์",
+          "propertyType": "APARTMENT",
+          "houseNumber": "21",
+          "street": "ลาดปลาเค้า 72",
+          "road": "ลาดปลาเค้า",
+          "subdistrict": "อนุสาวรีย์",
+          "district": "บางเขน",
+          "province": "กรุงเทพมหานคร",
+          "distance": 4459,
+          "price": {
+            "__typename": "SearchListingPriceType",
+            "monthly": {
+              "__typename": "MonthlyPriceType",
+              "minPrice": 4900,
+              "maxPrice": 11000,
+              "type": "AMOUNT"
+            },
+            "daily": {
+              "__typename": "DailyPriceType",
+              "minPrice": 0,
+              "maxPrice": 0,
+              "type": "NO_DAILY_RENTAL"
+            },
+            "shortTerm": {
+              "__typename": "ShortTermPriceType",
+              "shortContract": false,
+              "minPrice": null,
+              "maxPrice": null,
+              "oneMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "threeMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "sixMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              }
+            }
+          },
+          "coverPicture": "/listing_picture/202510/20251030/4Co7MJbSxGLp8PnrhZa7.jpg",
+          "modifiedAt": "2026-04-01T10:36:30.516Z",
+          "updatedAt": "2026-11-18T04:43:03.012Z"
+        },
+        {
+          "id": "37036",
+          "name": "แองจี้ เรสซิเดนซ์ 2 (รัชดา36)",
+          "slug": "แองจี้-เรสซิเดนซ์-2-รัชดา36",
+          "propertyType": "APARTMENT",
+          "houseNumber": "191",
+          "street": "รัชดาภิเษก 36 แยก 9-13",
+          "road": "รัชดาภิเษก",
+          "subdistrict": "จันทรเกษม",
+          "district": "จตุจักร",
+          "province": "กรุงเทพมหานคร",
+          "distance": 2853,
+          "price": {
+            "__typename": "SearchListingPriceType",
+            "monthly": {
+              "__typename": "MonthlyPriceType",
+              "minPrice": 5800,
+              "maxPrice": 8000,
+              "type": "AMOUNT"
+            },
+            "daily": {
+              "__typename": "DailyPriceType",
+              "minPrice": 0,
+              "maxPrice": 0,
+              "type": "NO_DAILY_RENTAL"
+            },
+            "shortTerm": {
+              "__typename": "ShortTermPriceType",
+              "shortContract": false,
+              "minPrice": null,
+              "maxPrice": null,
+              "oneMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "threeMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "sixMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              }
+            }
+          },
+          "coverPicture": "/listing_picture/202504/20250421/TahmeuXwjb4r5NRHb219.jpg",
+          "modifiedAt": "2026-07-05T15:52:34.128Z",
+          "updatedAt": "2026-07-05T15:52:34.128Z"
+        },
+        {
+          "id": "17885",
+          "name": "The Privy Place (เดอะ พรีวี่ เพลส)",
+          "slug": "the-privy-place-เดอะ-พรีวี่-เพลส",
+          "propertyType": "APARTMENT",
+          "houseNumber": "66/40 หมู่ที่1",
+          "street": "ประชาชื่น-นนทบุรี 7",
+          "road": "ประชาชื่น",
+          "subdistrict": "บางเขน",
+          "district": "เมืองนนทบุรี",
+          "province": "นนทบุรี",
+          "distance": 4261,
+          "price": {
+            "__typename": "SearchListingPriceType",
+            "monthly": {
+              "__typename": "MonthlyPriceType",
+              "minPrice": 6000,
+              "maxPrice": 13000,
+              "type": "AMOUNT"
+            },
+            "daily": {
+              "__typename": "DailyPriceType",
+              "minPrice": 0,
+              "maxPrice": 0,
+              "type": "NO_DAILY_RENTAL"
+            },
+            "shortTerm": {
+              "__typename": "ShortTermPriceType",
+              "shortContract": false,
+              "minPrice": null,
+              "maxPrice": null,
+              "oneMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "threeMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "sixMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              }
+            }
+          },
+          "coverPicture": "/listing_picture/201605/20160510/gYE5voWbqhdDH38cf1Pe.jpg",
+          "modifiedAt": "2025-08-12T12:51:04.166Z",
+          "updatedAt": "2026-11-12T03:45:55.137Z"
+        },
+        {
+          "id": "11156",
+          "name": "Tuscany Avenue Service Apartment  //Free Wi-Fi",
+          "slug": "tuscany-avenue-service-apartment-free-wi-fi",
+          "propertyType": "APARTMENT",
+          "houseNumber": "492",
+          "street": "พหลโยธิน24",
+          "road": "พหลโยธิน",
+          "subdistrict": "จอมพล",
+          "district": "จตุจักร",
+          "province": "กรุงเทพมหานคร",
+          "distance": 2424,
+          "price": {
+            "__typename": "SearchListingPriceType",
+            "monthly": {
+              "__typename": "MonthlyPriceType",
+              "minPrice": 8500,
+              "maxPrice": 20000,
+              "type": "AMOUNT"
+            },
+            "daily": {
+              "__typename": "DailyPriceType",
+              "minPrice": 1200,
+              "maxPrice": 3000,
+              "type": "AMOUNT"
+            },
+            "shortTerm": {
+              "__typename": "ShortTermPriceType",
+              "shortContract": true,
+              "minPrice": 9500,
+              "maxPrice": 20000,
+              "oneMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": true,
+                "minPrice": 10500,
+                "maxPrice": 20000
+              },
+              "threeMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": true,
+                "minPrice": 10000,
+                "maxPrice": 18500
+              },
+              "sixMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": true,
+                "minPrice": 9500,
+                "maxPrice": 17500
+              }
+            }
+          },
+          "coverPicture": "/listing_picture/202106/20210615/KLGJ9ybmSi9k5tUnRuJ7.jpg",
+          "modifiedAt": "2025-07-13T01:33:11.129Z",
+          "updatedAt": "2026-11-17T09:19:38.207Z"
+        },
+        {
+          "id": "43390",
+          "name": "อีซซี่ ไลฟ์ เรซสิเด้นส์",
+          "slug": "อีซซี่-ไลฟ์-เรซสิเด้นส์",
+          "propertyType": "APARTMENT",
+          "houseNumber": "23/85",
+          "street": "งามวงศ์วาน 43 ",
+          "road": "งามวงศ์วาน",
+          "subdistrict": "ทุ่งสองห้อง",
+          "district": "หลักสี่",
+          "province": "กรุงเทพมหานคร",
+          "distance": 3051,
+          "price": {
+            "__typename": "SearchListingPriceType",
+            "monthly": {
+              "__typename": "MonthlyPriceType",
+              "minPrice": 5600,
+              "maxPrice": 6000,
+              "type": "AMOUNT"
+            },
+            "daily": {
+              "__typename": "DailyPriceType",
+              "minPrice": 0,
+              "maxPrice": 0,
+              "type": "NO_DAILY_RENTAL"
+            },
+            "shortTerm": {
+              "__typename": "ShortTermPriceType",
+              "shortContract": false,
+              "minPrice": null,
+              "maxPrice": null,
+              "oneMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "threeMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "sixMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              }
+            }
+          },
+          "coverPicture": "/listing_picture/201812/20181225/dyrxUsT3ytQ6LskXAdFo.jpg",
+          "modifiedAt": "2026-09-12T04:40:59.955Z",
+          "updatedAt": "2026-09-12T04:40:59.956Z"
+        },
+        {
+          "id": "12302",
+          "name": "พรรณ พรรณ เพลส รัชดาลาดพร้าว (Pan Pan Place @Ladprao 23/ Ratchada 30) ใกล้MRT ลาดพร้าว (งดรับรายวัน)",
+          "slug": "พรรณ-พรรณ-เพลส-รัชดาลาดพร้าว-pan-pan-place-ladprao-23-ratchada-30-ใกล้mrt-ลาดพร้าว-งดรับรายวัน",
+          "propertyType": "APARTMENT",
+          "houseNumber": "22/77 ",
+          "street": "23",
+          "road": "ลาดพร้าว ",
+          "subdistrict": "จันทรเกษม",
+          "district": "จตุจักร",
+          "province": "กรุงเทพมหานคร",
+          "distance": 3650,
+          "price": {
+            "__typename": "SearchListingPriceType",
+            "monthly": {
+              "__typename": "MonthlyPriceType",
+              "minPrice": 7500,
+              "maxPrice": 8500,
+              "type": "AMOUNT"
+            },
+            "daily": {
+              "__typename": "DailyPriceType",
+              "minPrice": 0,
+              "maxPrice": 0,
+              "type": "NO_DAILY_RENTAL"
+            },
+            "shortTerm": {
+              "__typename": "ShortTermPriceType",
+              "shortContract": false,
+              "minPrice": null,
+              "maxPrice": null,
+              "oneMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "threeMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "sixMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              }
+            }
+          },
+          "coverPicture": "/listing_picture/201506/20150602/yHeFhHVgB9aKcmcrjCBL.jpg",
+          "modifiedAt": "2026-07-12T09:46:59.621Z",
+          "updatedAt": "2026-07-12T09:47:44.672Z"
+        },
+        {
+          "id": "68417",
+          "name": "โปรโมชั่น เปิดใหม่ ไม่มีเงินประกัน (วังหิน 46 แมนชั่น)",
+          "slug": "โปรโมชั่น-เปิดใหม่-ไม่มีเงินประกัน-วังหิน-46-แมนชั่น",
+          "propertyType": "APARTMENT",
+          "houseNumber": "8",
+          "street": "ลาดพร้าว-วังหิน 46",
+          "road": "ลาดพร้าว-วังหิน",
+          "subdistrict": "ลาดพร้าว",
+          "district": "ลาดพร้าว",
+          "province": "กรุงเทพมหานคร",
+          "distance": 3247,
+          "price": {
+            "__typename": "SearchListingPriceType",
+            "monthly": {
+              "__typename": "MonthlyPriceType",
+              "minPrice": 4300,
+              "maxPrice": 5500,
+              "type": "AMOUNT"
+            },
+            "daily": {
+              "__typename": "DailyPriceType",
+              "minPrice": 0,
+              "maxPrice": 0,
+              "type": "NO_DAILY_RENTAL"
+            },
+            "shortTerm": {
+              "__typename": "ShortTermPriceType",
+              "shortContract": false,
+              "minPrice": null,
+              "maxPrice": null,
+              "oneMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "threeMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "sixMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              }
+            }
+          },
+          "coverPicture": "/listing_picture/202604/20260408/rvoeiry83yntxxLCvEWM.jpg",
+          "modifiedAt": "2026-04-08T03:51:30.239Z",
+          "updatedAt": "2026-04-08T03:51:30.240Z"
+        },
+        {
+          "id": "15382",
+          "name": "Irene Place (ไอรีนเพลส)",
+          "slug": "irene-place-ไอรีนเพลส",
+          "propertyType": "APARTMENT",
+          "houseNumber": "54/1",
+          "street": "ซอย  2",
+          "road": "ถ. เทศบาลรังสรรค์เหนือ",
+          "subdistrict": "ลาดยาว",
+          "district": "จตุจักร",
+          "province": "กรุงเทพมหานคร",
+          "distance": 3450,
+          "price": {
+            "__typename": "SearchListingPriceType",
+            "monthly": {
+              "__typename": "MonthlyPriceType",
+              "minPrice": 4700,
+              "maxPrice": 6500,
+              "type": "AMOUNT"
+            },
+            "daily": {
+              "__typename": "DailyPriceType",
+              "minPrice": 0,
+              "maxPrice": 0,
+              "type": "NO_DAILY_RENTAL"
+            },
+            "shortTerm": {
+              "__typename": "ShortTermPriceType",
+              "shortContract": false,
+              "minPrice": null,
+              "maxPrice": null,
+              "oneMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "threeMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "sixMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              }
+            }
+          },
+          "coverPicture": "/listing_picture/201508/20150807/mcf3PyXj41tmyybBcG6P.jpg",
+          "modifiedAt": "2026-02-13T13:08:39.704Z",
+          "updatedAt": "2026-02-13T13:08:39.705Z"
+        },
+        {
+          "id": "11088",
+          "name": "Riski Residence งามวงศ์วาน ซอย 8  ใกล้ The Mall กระทรวงสาธารณสุข",
+          "slug": "riski-residence-งามวงศ์วาน-ซอย-8-ใกล้-the-mall-กระทรวงสาธารณสุข",
+          "propertyType": "APARTMENT",
+          "houseNumber": "20",
+          "street": "งามวงศ์วาน 8",
+          "road": "งามวงศ์วาน",
+          "subdistrict": "บางเขน",
+          "district": "เมืองนนทบุรี",
+          "province": "นนทบุรี",
+          "distance": 4516,
+          "price": {
+            "__typename": "SearchListingPriceType",
+            "monthly": {
+              "__typename": "MonthlyPriceType",
+              "minPrice": 5500,
+              "maxPrice": 13000,
+              "type": "AMOUNT"
+            },
+            "daily": {
+              "__typename": "DailyPriceType",
+              "minPrice": 750,
+              "maxPrice": 1380,
+              "type": "AMOUNT"
+            },
+            "shortTerm": {
+              "__typename": "ShortTermPriceType",
+              "shortContract": true,
+              "minPrice": 5500,
+              "maxPrice": 6000,
+              "oneMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": true,
+                "minPrice": 6000,
+                "maxPrice": 6000
+              },
+              "threeMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": true,
+                "minPrice": 6000,
+                "maxPrice": 6000
+              },
+              "sixMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": true,
+                "minPrice": 5500,
+                "maxPrice": 5500
+              }
+            }
+          },
+          "coverPicture": "/listing_picture/202309/20230910/x7iKeTg1od4LuzgYzUfH.jpg",
+          "modifiedAt": "2026-10-24T05:17:03.137Z",
+          "updatedAt": "2026-10-24T05:17:03.137Z"
+        },
+        {
+          "id": "28190",
+          "name": "พาโน รัชดา 36 อพาร์ทเมนท์",
+          "slug": "พาโน-รัชดา-36-อพาร์ทเมนท์",
+          "propertyType": "APARTMENT",
+          "houseNumber": "19/88",
+          "street": "เสือใหญ่อุทิศ",
+          "road": "รัชดาภิเษก",
+          "subdistrict": "จันทรเกษม",
+          "district": "จตุจักร",
+          "province": "กรุงเทพมหานคร",
+          "distance": 2457,
+          "price": {
+            "__typename": "SearchListingPriceType",
+            "monthly": {
+              "__typename": "MonthlyPriceType",
+              "minPrice": 6300,
+              "maxPrice": 6600,
+              "type": "AMOUNT"
+            },
+            "daily": {
+              "__typename": "DailyPriceType",
+              "minPrice": 0,
+              "maxPrice": 0,
+              "type": "NO_DAILY_RENTAL"
+            },
+            "shortTerm": {
+              "__typename": "ShortTermPriceType",
+              "shortContract": false,
+              "minPrice": null,
+              "maxPrice": null,
+              "oneMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "threeMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "sixMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              }
+            }
+          },
+          "coverPicture": "/listing_picture/201608/20160816/AUzgWkMXWrVhuz5cBMib.jpg",
+          "modifiedAt": "2026-08-08T09:34:21.586Z",
+          "updatedAt": "2026-08-08T09:34:21.587Z"
+        },
+        {
+          "id": "12458",
+          "name": "Sena Residence เสนาเรสซิเด้นซ์",
+          "slug": "sena-residence-เสนาเรสซิเด้นซ์",
+          "propertyType": "APARTMENT",
+          "houseNumber": "64",
+          "street": "พหลโยธิน 32 (เสนา 1)",
+          "road": "พหลโยธิน",
+          "subdistrict": "จันทรเกษม",
+          "district": "จตุจักร",
+          "province": "กรุงเทพมหานคร",
+          "distance": 1054,
+          "price": {
+            "__typename": "SearchListingPriceType",
+            "monthly": {
+              "__typename": "MonthlyPriceType",
+              "minPrice": 5500,
+              "maxPrice": 6500,
+              "type": "AMOUNT"
+            },
+            "daily": {
+              "__typename": "DailyPriceType",
+              "minPrice": 0,
+              "maxPrice": 0,
+              "type": "NO_DAILY_RENTAL"
+            },
+            "shortTerm": {
+              "__typename": "ShortTermPriceType",
+              "shortContract": false,
+              "minPrice": null,
+              "maxPrice": null,
+              "oneMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "threeMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "sixMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              }
+            }
+          },
+          "coverPicture": "/listing_picture/201501/20150112/4rSgWqwBXvFAxJn2zasb.jpg",
+          "modifiedAt": "2026-09-09T10:24:21.843Z",
+          "updatedAt": "2026-09-09T10:24:21.843Z"
+        },
+        {
+          "id": "45791",
+          "name": "บ้านอักษรา ถนนงามวงศ์วาน หลักสี่",
+          "slug": "บ้านอักษรา-ถนนงามวงศ์วาน-หลักสี่",
+          "propertyType": "APARTMENT",
+          "houseNumber": "31/43",
+          "street": "งามวงศ์วาน 47 แยก 10",
+          "road": "งามวงศ์วาน",
+          "subdistrict": "ทุ่งสองห้อง",
+          "district": "หลักสี่",
+          "province": "กรุงเทพมหานคร",
+          "distance": 2847,
+          "price": {
+            "__typename": "SearchListingPriceType",
+            "monthly": {
+              "__typename": "MonthlyPriceType",
+              "minPrice": 5000,
+              "maxPrice": 5500,
+              "type": "AMOUNT"
+            },
+            "daily": {
+              "__typename": "DailyPriceType",
+              "minPrice": 0,
+              "maxPrice": 0,
+              "type": "NO_DAILY_RENTAL"
+            },
+            "shortTerm": {
+              "__typename": "ShortTermPriceType",
+              "shortContract": false,
+              "minPrice": null,
+              "maxPrice": null,
+              "oneMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "threeMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "sixMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              }
+            }
+          },
+          "coverPicture": "/listing_picture/201809/20180918/AkDymLHSE1wati4DMCm2.jpg",
+          "modifiedAt": "2025-05-20T06:35:39.513Z",
+          "updatedAt": "2026-05-27T03:51:24.444Z"
+        },
+        {
+          "id": "14296",
+          "name": "@44 @45 Exclusive Apartment Prachacheun  ( แอทสี่สิบสี่ เอกซ์คลูซีฟ อพาร์ทเมนท์ ประชาชื่น)",
+          "slug": "44-45-exclusive-apartment-prachacheun-แอทสี่สิบสี่-เอกซ์คลูซีฟ-อพาร์ทเมนท์-ประชาชื่น",
+          "propertyType": "APARTMENT",
+          "houseNumber": " 1361",
+          "street": "ประชาชื่น 44",
+          "road": "ถ.ประชาชื่น",
+          "subdistrict": "บางซื่อ",
+          "district": "บางซื่อ",
+          "province": "กรุงเทพมหานคร",
+          "distance": 3673,
+          "price": {
+            "__typename": "SearchListingPriceType",
+            "monthly": {
+              "__typename": "MonthlyPriceType",
+              "minPrice": 5000,
+              "maxPrice": 8500,
+              "type": "AMOUNT"
+            },
+            "daily": {
+              "__typename": "DailyPriceType",
+              "minPrice": 0,
+              "maxPrice": 0,
+              "type": "NO_DAILY_RENTAL"
+            },
+            "shortTerm": {
+              "__typename": "ShortTermPriceType",
+              "shortContract": false,
+              "minPrice": null,
+              "maxPrice": null,
+              "oneMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "threeMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "sixMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              }
+            }
+          },
+          "coverPicture": "/listing_picture/201602/20160227/gvq5RVUj6s7ugECG6jXF.jpg",
+          "modifiedAt": "2025-06-09T06:44:48.994Z",
+          "updatedAt": "2025-06-09T06:44:48.995Z"
+        },
+        {
+          "id": "71747",
+          "name": "ขวัญ นิวาส",
+          "slug": "ขวัญ-นิวาส--3ce2050b",
+          "propertyType": "APARTMENT",
+          "houseNumber": "1168/4",
+          "street": "พหลโยธิน 22",
+          "road": "พหลโยธิน",
+          "subdistrict": "จอมพล",
+          "district": "จตุจักร",
+          "province": "กรุงเทพมหานคร",
+          "distance": 3255,
+          "price": {
+            "__typename": "SearchListingPriceType",
+            "monthly": {
+              "__typename": "MonthlyPriceType",
+              "minPrice": 12000,
+              "maxPrice": 14000,
+              "type": "AMOUNT"
+            },
+            "daily": {
+              "__typename": "DailyPriceType",
+              "minPrice": 1500,
+              "maxPrice": 1500,
+              "type": "AMOUNT"
+            },
+            "shortTerm": {
+              "__typename": "ShortTermPriceType",
+              "shortContract": false,
+              "minPrice": null,
+              "maxPrice": null,
+              "oneMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "threeMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "sixMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              }
+            }
+          },
+          "coverPicture": "/listing_picture/202610/20261016/2JvAcjf2yhmKskH5UixF.jpg",
+          "modifiedAt": "2026-11-13T07:15:40.711Z",
+          "updatedAt": "2026-11-18T04:30:05.134Z"
+        },
+        {
+          "id": "65462",
+          "name": "เอ็น.ดี.เพลส อพาร์ทเม้นท์",
+          "slug": "เอ็น-ดี-เพลส-อพาร์ทเม้นท์",
+          "propertyType": "APARTMENT",
+          "houseNumber": "41",
+          "street": "36",
+          "road": "รัชดาภิเษก",
+          "subdistrict": "จันทรเกษม",
+          "district": "จตุจักร",
+          "province": "กรุงเทพมหานคร",
+          "distance": 2701,
+          "price": {
+            "__typename": "SearchListingPriceType",
+            "monthly": {
+              "__typename": "MonthlyPriceType",
+              "minPrice": 4200,
+              "maxPrice": 4500,
+              "type": "AMOUNT"
+            },
+            "daily": {
+              "__typename": "DailyPriceType",
+              "minPrice": 0,
+              "maxPrice": 0,
+              "type": "NO_DAILY_RENTAL"
+            },
+            "shortTerm": {
+              "__typename": "ShortTermPriceType",
+              "shortContract": false,
+              "minPrice": null,
+              "maxPrice": null,
+              "oneMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "threeMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "sixMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              }
+            }
+          },
+          "coverPicture": "/listing_picture/202304/20230411/6GNGoRYLXzFGm9jgTWX9.jpg",
+          "modifiedAt": "2025-09-04T06:42:46.639Z",
+          "updatedAt": "2025-09-04T06:42:56.649Z"
+        },
+        {
+          "id": "58755",
+          "name": "Blocs@18.By.netprasom",
+          "slug": "blocs-18-by-netprasom",
+          "propertyType": "APARTMENT",
+          "houseNumber": "36/4",
+          "street": "ลาดพร้าว18",
+          "road": "ลาดพร้าว",
+          "subdistrict": "จอมพล",
+          "district": "จตุจักร",
+          "province": "กรุงเทพมหานคร",
+          "distance": 4179,
+          "price": {
+            "__typename": "SearchListingPriceType",
+            "monthly": {
+              "__typename": "MonthlyPriceType",
+              "minPrice": 6000,
+              "maxPrice": 8500,
+              "type": "AMOUNT"
+            },
+            "daily": {
+              "__typename": "DailyPriceType",
+              "minPrice": 0,
+              "maxPrice": 0,
+              "type": "NO_DAILY_RENTAL"
+            },
+            "shortTerm": {
+              "__typename": "ShortTermPriceType",
+              "shortContract": false,
+              "minPrice": null,
+              "maxPrice": null,
+              "oneMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "threeMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "sixMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              }
+            }
+          },
+          "coverPicture": "/listing_picture/202103/20210304/EUuAJqvCy4rrLBDbeDF8.jpg",
+          "modifiedAt": "2025-11-23T04:25:26.258Z",
+          "updatedAt": "2025-11-23T04:25:26.259Z"
+        },
+        {
+          "id": "54394",
+          "name": "หอพักคริสตัล งามวงศ์วาน ประชาชื่นนนท์4 แยกพงษ์เพรช โรงพยาบาลนนทเวช",
+          "slug": "หอพักคริสตัล-งามวงศ์วาน-ประชาชื่นนนท์4-แยกพงษ์เพรช-โรงพยาบาลนนทเวช",
+          "propertyType": "APARTMENT",
+          "houseNumber": "68/25",
+          "street": "ประชาชื่น-นนทบุรี4",
+          "road": "ประชาชื่น",
+          "subdistrict": "บางเขน",
+          "district": "เมืองนนทบุรี",
+          "province": "นนทบุรี",
+          "distance": 3993,
+          "price": {
+            "__typename": "SearchListingPriceType",
+            "monthly": {
+              "__typename": "MonthlyPriceType",
+              "minPrice": 3200,
+              "maxPrice": 3500,
+              "type": "AMOUNT"
+            },
+            "daily": {
+              "__typename": "DailyPriceType",
+              "minPrice": 0,
+              "maxPrice": 0,
+              "type": "NO_DAILY_RENTAL"
+            },
+            "shortTerm": {
+              "__typename": "ShortTermPriceType",
+              "shortContract": false,
+              "minPrice": null,
+              "maxPrice": null,
+              "oneMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "threeMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "sixMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              }
+            }
+          },
+          "coverPicture": "/listing_picture/202006/20200610/fMgYDpejThVYvqeWY7kK.jpg",
+          "modifiedAt": "2025-03-01T15:06:15.892Z",
+          "updatedAt": "2025-03-01T15:06:15.893Z"
+        },
+        {
+          "id": "70190",
+          "name": "โรงแรมเปิดใหม่ สำหรับผู้หญิงเท่านั้น! ติดMRTลาดพร้าว ตกแต่งสวยงาม ปลอดภัย เดินทางสะดวก",
+          "slug": "โรงแรมเปิดใหม่-สำหรับผู้หญิงเท่านั้น-ติดmrtลาดพร้าว-ตกแต่งสวยงาม-ปลอดภัย-เดินทางสะดวก",
+          "propertyType": "APARTMENT",
+          "houseNumber": "-",
+          "street": "ลาดพร้าว26",
+          "road": "ลาดพร้าว",
+          "subdistrict": "จอมพล",
+          "district": "จตุจักร",
+          "province": "กรุงเทพมหานคร",
+          "distance": 3927,
+          "price": {
+            "__typename": "SearchListingPriceType",
+            "monthly": {
+              "__typename": "MonthlyPriceType",
+              "minPrice": 27000,
+              "maxPrice": 30000,
+              "type": "AMOUNT"
+            },
+            "daily": {
+              "__typename": "DailyPriceType",
+              "minPrice": 650,
+              "maxPrice": 2900,
+              "type": "AMOUNT"
+            },
+            "shortTerm": {
+              "__typename": "ShortTermPriceType",
+              "shortContract": true,
+              "minPrice": 27000,
+              "maxPrice": 30000,
+              "oneMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": true,
+                "minPrice": 27000,
+                "maxPrice": 30000
+              },
+              "threeMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": true,
+                "minPrice": 27000,
+                "maxPrice": 30000
+              },
+              "sixMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": true,
+                "minPrice": 27000,
+                "maxPrice": 30000
+              }
+            }
+          },
+          "coverPicture": "/listing_picture/202510/20251010/Qr6HqzdxyxKZyT1ZmuzG.jpg",
+          "modifiedAt": "2026-06-23T02:16:56.668Z",
+          "updatedAt": "2026-06-23T02:16:56.668Z"
+        },
+        {
+          "id": "48531",
+          "name": "เรือนสุดสุขอพาร์ตเมนต์",
+          "slug": "เรือนสุดสุขอพาร์ตเมนต์",
+          "propertyType": "APARTMENT",
+          "houseNumber": "629/12-13",
+          "street": "ลาดพร้าว 3",
+          "road": "ลาดพร้าว",
+          "subdistrict": "จอมพล",
+          "district": "จตุจักร",
+          "province": "กรุงเทพมหานคร",
+          "distance": 3303,
+          "price": {
+            "__typename": "SearchListingPriceType",
+            "monthly": {
+              "__typename": "MonthlyPriceType",
+              "minPrice": 3900,
+              "maxPrice": 5100,
+              "type": "AMOUNT"
+            },
+            "daily": {
+              "__typename": "DailyPriceType",
+              "minPrice": 0,
+              "maxPrice": 0,
+              "type": "NO_DAILY_RENTAL"
+            },
+            "shortTerm": {
+              "__typename": "ShortTermPriceType",
+              "shortContract": true,
+              "minPrice": 3900,
+              "maxPrice": 5100,
+              "oneMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "threeMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "sixMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": true,
+                "minPrice": 3900,
+                "maxPrice": 5100
+              }
+            }
+          },
+          "coverPicture": "/listing_picture/201903/20190325/FJFNKMMxoFwXk7zg3rL1.jpg",
+          "modifiedAt": "2026-08-15T09:17:15.086Z",
+          "updatedAt": "2026-08-15T09:17:15.087Z"
+        },
+        {
+          "id": "6907",
+          "name": "ดีเฮ้าส์ งามวงศ์วาน / D-Haus Ngamwaongwan",
+          "slug": "ดีเฮ้าส์-งามวงศ์วาน-d-haus-ngamwaongwan",
+          "propertyType": "APARTMENT",
+          "houseNumber": "8",
+          "street": "ซอยงามวงศ์วาน 23",
+          "road": "งามวงศ์วาน",
+          "subdistrict": "บางเขน",
+          "district": "เมืองนนทบุรี",
+          "province": "นนทบุรี",
+          "distance": 4576,
+          "price": {
+            "__typename": "SearchListingPriceType",
+            "monthly": {
+              "__typename": "MonthlyPriceType",
+              "minPrice": 5000,
+              "maxPrice": 7000,
+              "type": "AMOUNT"
+            },
+            "daily": {
+              "__typename": "DailyPriceType",
+              "minPrice": 700,
+              "maxPrice": 900,
+              "type": "AMOUNT"
+            },
+            "shortTerm": {
+              "__typename": "ShortTermPriceType",
+              "shortContract": true,
+              "minPrice": 5000,
+              "maxPrice": 7000,
+              "oneMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": true,
+                "minPrice": 6000,
+                "maxPrice": 7000
+              },
+              "threeMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "sixMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": true,
+                "minPrice": 5000,
+                "maxPrice": 6000
+              }
+            }
+          },
+          "coverPicture": "/listing_picture/202306/20230601/PKftESPRFfFomTkLxQip.jpg",
+          "modifiedAt": "2026-02-04T02:30:30.733Z",
+          "updatedAt": "2026-11-18T03:41:12.621Z"
+        },
+        {
+          "id": "65108",
+          "name": "เดอะ วรรณ อพาร์ทเมนท์  ใกล้เดอะมอลล์งามวงศ์วาน",
+          "slug": "เดอะ-วรรณ-อพาร์ทเมนท์-ใกล้เดอะมอลล์งามวงศ์วาน",
+          "propertyType": "APARTMENT",
+          "houseNumber": "1",
+          "street": "ซอยงามวงศ์วาน 25 แยก 2",
+          "road": "งามวงศ์วาน",
+          "subdistrict": "บางเขน",
+          "district": "เมืองนนทบุรี",
+          "province": "นนทบุรี",
+          "distance": 4322,
+          "price": {
+            "__typename": "SearchListingPriceType",
+            "monthly": {
+              "__typename": "MonthlyPriceType",
+              "minPrice": 4800,
+              "maxPrice": 6000,
+              "type": "AMOUNT"
+            },
+            "daily": {
+              "__typename": "DailyPriceType",
+              "minPrice": 0,
+              "maxPrice": 0,
+              "type": "NO_DAILY_RENTAL"
+            },
+            "shortTerm": {
+              "__typename": "ShortTermPriceType",
+              "shortContract": false,
+              "minPrice": null,
+              "maxPrice": null,
+              "oneMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "threeMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "sixMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              }
+            }
+          },
+          "coverPicture": "/listing_picture/202302/20230215/gx6J3B9n2E5Qmk6Hx2j3.jpg",
+          "modifiedAt": "2026-03-26T05:12:28.404Z",
+          "updatedAt": "2026-03-26T05:12:28.405Z"
+        }
+      ],
+      "condos": [
+        {
+          "id": "6568302",
+          "project": {
+            "__typename": "ProjectForSearchListingType",
+            "id": "4824",
+            "name": "โมดิซ วอลท์ เกษตร - ศรีปทุม",
+            "nameEnglish": "MODIZ VAULT Kaset - Sripatum",
+            "logo": "/pictures/202405/20240529/gn6AGWVke14fmHaWJvDU/bb6e1093.jpg",
+            "coverPicture": "/pictures/202405/20240529/C3C3YTqXXas2A2XVowuC/be7210af.jpg",
+            "address": "จตุจักร กรุงเทพมหานคร",
+            "slug": "modiz-vault-kaset-sripatum"
+          },
+          "slug": "ให้เช่า-modiz-vault-kasetsripatum-ใกล้-bts-บางบัว",
+          "postType": "FOR_RENT",
+          "propertyType": "CONDO",
+          "price": {
+            "__typename": "PriceType",
+            "forRent": {
+              "__typename": "ForRent",
+              "monthly": {
+                "__typename": "MonthlyForRentType",
+                "type": "AMOUNT",
+                "price": 12900
+              },
+              "daily": {
+                "__typename": "DailyForRentType",
+                "type": "NO_DAILY_RENTAL",
+                "price": null
+              }
+            },
+            "forSale": {
+              "__typename": "ForSaleType",
+              "type": null,
+              "price": null
+            },
+            "forSaleDownPayment": {
+              "__typename": "ForSaleDownPaymentType",
+              "type": null,
+              "paid": null,
+              "profit": null
+            },
+            "forSaleDeposit": {
+              "__typename": "ForSaleDepositType",
+              "type": null,
+              "paid": null,
+              "profit": null
+            }
+          },
+          "roomInformation": {
+            "__typename": "RoomInformationType",
+            "numberOfBed": 1,
+            "numberOfBath": 1,
+            "roomArea": 24.65,
+            "onFloor": "12",
+            "roomType": "ONE_BED_ROOM"
+          },
+          "coverPicture": "/pictures/202611/20261114/ofy99gb9GQNW52h2bsTX/be7210af.jpg",
+          "modifiedAt": null,
+          "updatedAt": "2026-11-16T02:57:15.155Z"
+        },
+        {
+          "id": "6507237",
+          "project": {
+            "__typename": "ProjectForSearchListingType",
+            "id": "4824",
+            "name": "โมดิซ วอลท์ เกษตร - ศรีปทุม",
+            "nameEnglish": "MODIZ VAULT Kaset - Sripatum",
+            "logo": "/pictures/202405/20240529/gn6AGWVke14fmHaWJvDU/bb6e1093.jpg",
+            "coverPicture": "/pictures/202405/20240529/C3C3YTqXXas2A2XVowuC/be7210af.jpg",
+            "address": "จตุจักร กรุงเทพมหานคร",
+            "slug": "modiz-vault-kaset-sripatum"
+          },
+          "slug": "พร้อมย้ายเข้าอยู่-คอนโด-โมดิซ-วอล์ท-เกษตร-ศรีปทุม-เฟอร์นิเจอร์ครบ-เครื่องใช้ไฟฟ้าครบ",
+          "postType": "FOR_RENT",
+          "propertyType": "CONDO",
+          "price": {
+            "__typename": "PriceType",
+            "forRent": {
+              "__typename": "ForRent",
+              "monthly": {
+                "__typename": "MonthlyForRentType",
+                "type": "AMOUNT",
+                "price": 13999
+              },
+              "daily": {
+                "__typename": "DailyForRentType",
+                "type": "NO_DAILY_RENTAL",
+                "price": null
+              }
+            },
+            "forSale": {
+              "__typename": "ForSaleType",
+              "type": null,
+              "price": null
+            },
+            "forSaleDownPayment": {
+              "__typename": "ForSaleDownPaymentType",
+              "type": null,
+              "paid": null,
+              "profit": null
+            },
+            "forSaleDeposit": {
+              "__typename": "ForSaleDepositType",
+              "type": null,
+              "paid": null,
+              "profit": null
+            }
+          },
+          "roomInformation": {
+            "__typename": "RoomInformationType",
+            "numberOfBed": 1,
+            "numberOfBath": 1,
+            "roomArea": 28,
+            "onFloor": "11",
+            "roomType": "ONE_BED_ROOM"
+          },
+          "coverPicture": "/pictures/202610/20261022/BX7Tz7k7eemPc4Y5sDPm/be7210af.jpg",
+          "modifiedAt": null,
+          "updatedAt": "2026-11-16T02:03:25.431Z"
+        },
+        {
+          "id": "6550169",
+          "project": {
+            "__typename": "ProjectForSearchListingType",
+            "id": "4824",
+            "name": "โมดิซ วอลท์ เกษตร - ศรีปทุม",
+            "nameEnglish": "MODIZ VAULT Kaset - Sripatum",
+            "logo": "/pictures/202405/20240529/gn6AGWVke14fmHaWJvDU/bb6e1093.jpg",
+            "coverPicture": "/pictures/202405/20240529/C3C3YTqXXas2A2XVowuC/be7210af.jpg",
+            "address": "จตุจักร กรุงเทพมหานคร",
+            "slug": "modiz-vault-kaset-sripatum"
+          },
+          "slug": "ให้เช่าห้องคอนโด-modiz-vault-เกษตร-ศรีปทุม--c63109e5",
+          "postType": "FOR_RENT",
+          "propertyType": "CONDO",
+          "price": {
+            "__typename": "PriceType",
+            "forRent": {
+              "__typename": "ForRent",
+              "monthly": {
+                "__typename": "MonthlyForRentType",
+                "type": "AMOUNT",
+                "price": 12500
+              },
+              "daily": {
+                "__typename": "DailyForRentType",
+                "type": "NO_DAILY_RENTAL",
+                "price": null
+              }
+            },
+            "forSale": {
+              "__typename": "ForSaleType",
+              "type": null,
+              "price": null
+            },
+            "forSaleDownPayment": {
+              "__typename": "ForSaleDownPaymentType",
+              "type": null,
+              "paid": null,
+              "profit": null
+            },
+            "forSaleDeposit": {
+              "__typename": "ForSaleDepositType",
+              "type": null,
+              "paid": null,
+              "profit": null
+            }
+          },
+          "roomInformation": {
+            "__typename": "RoomInformationType",
+            "numberOfBed": 1,
+            "numberOfBath": 1,
+            "roomArea": 22,
+            "onFloor": "11",
+            "roomType": "STUDIO"
+          },
+          "coverPicture": "/pictures/202611/20261109/kQYK8T1mP8Hg9L7ARkqU/be7210af.jpg",
+          "modifiedAt": null,
+          "updatedAt": "2026-11-09T02:41:39.346Z"
+        }
+      ]
+    }
+  ]
+}

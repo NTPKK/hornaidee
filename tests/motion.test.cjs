@@ -4,14 +4,16 @@ const fs = require('node:fs')
 const path = require('node:path')
 const vm = require('node:vm')
 
-function page({ reduced = true, query = '', saved, storageBlocked = false, unsupported = false } = {}) {
+function page({ reduced = false, query = '', saved, storageBlocked = false, unsupported = false } = {}) {
   const listeners = []
   const records = []
   const targets = []
   const watched = new Set()
   const attrs = {}
   const header = { innerHTML: '' }
-  let intersect, changed, mutated
+  let intersect, mutated
+  const motionListeners = []
+  const preference = { matches: reduced, addEventListener(_, fn) { motionListeners.push(fn) } }
   const toggle = { setAttribute(k, v) { attrs[k] = v } }
   const html = { dataset: {} }
   function target() {
@@ -34,12 +36,14 @@ function page({ reduced = true, query = '', saved, storageBlocked = false, unsup
     body: { dataset: { page: 'home' } },
     getElementById(id) { return id === 'info-dialog' ? {} : id === 'header' ? header : null },
     querySelector(selector) { return selector === '.motion-toggle' ? toggle : null },
-    querySelectorAll() { return targets },
+    querySelectorAll(selector) {
+      return selector === '[data-reveal-state="pending"]' ? targets.filter(node => node.dataset.revealState === 'pending') : targets
+    },
     addEventListener(type, fn) { if (type === 'click') listeners.push(fn) },
   }
   const sandbox = {
     document, URLSearchParams, location: { search: query },
-    matchMedia: () => ({ matches: reduced, addEventListener(_, fn) { changed = fn } }),
+    matchMedia: query => query.includes('prefers-reduced-motion') ? preference : { matches: false },
     sessionStorage: {
       getItem() { if (storageBlocked) throw Error('blocked'); return saved },
       setItem(_, value) { if (storageBlocked) throw Error('blocked'); saved = value },
@@ -53,6 +57,7 @@ function page({ reduced = true, query = '', saved, storageBlocked = false, unsup
     MutationObserver: class {
       constructor(fn) { mutated = fn }
       observe() {}
+      disconnect() {}
     },
   }
   if (unsupported) sandbox.IntersectionObserver = undefined
@@ -62,12 +67,15 @@ function page({ reduced = true, query = '', saved, storageBlocked = false, unsup
     reveal(node = first) { intersect([{ target: node, isIntersecting: true }]) },
     click() { for (const fn of listeners) fn({ target: { closest: selector => selector === '.motion-toggle' ? toggle : null } }) },
     mutate() { mutated() },
-    preferenceChanged() { changed() },
+    reduceMotion() {
+      preference.matches = true
+      for (const fn of motionListeners) fn()
+    },
   }
 }
 
-test('motion stays on despite a previous disabled preference and reduced query', () => {
-  const p = page({ reduced: true, saved: 'reduced', query: '?motion=reduced' })
+test('old site overrides do not disable scroll reveals when the system allows motion', () => {
+  const p = page({ saved: 'reduced', query: '?motion=reduced' })
   assert.equal(p.html.dataset.motion, 'full')
   assert.ok(p.watched.has(p.first))
   assert.equal(p.first.dataset.revealState, 'pending')
@@ -75,6 +83,23 @@ test('motion stays on despite a previous disabled preference and reduced query',
   assert.equal(p.first.dataset.revealState, 'running')
   p.records[0].animation.onfinish()
   assert.equal(p.first.dataset.revealState, 'done')
+})
+
+test('the system preference keeps reveal content visible and cancels motion already in progress', () => {
+  const initial = page({ reduced: true, saved: 'full', query: '?motion=full' })
+  assert.equal(initial.html.dataset.motion, 'reduced')
+  assert.equal(initial.first.dataset.revealState, undefined)
+  assert.equal(initial.watched.size, 0)
+
+  const active = page()
+  const pending = active.target()
+  active.mutate()
+  active.reveal()
+  active.reduceMotion()
+  assert.equal(active.html.dataset.motion, 'reduced')
+  assert.equal(active.watched.size, 0)
+  assert.equal(active.records[0].animation.cancelled, true)
+  assert.equal(pending.dataset.revealState, 'done')
 })
 
 test('the shared header contains profile navigation without a motion switch', () => {

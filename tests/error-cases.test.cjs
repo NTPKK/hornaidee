@@ -51,7 +51,7 @@ test('empty database returns empty collections', async () => {
   assert.equal(data.dorms.length, 0)
   assert.equal(data.universities.length, 0)
 })
-for (const patch of [{ price_min: -1 }, { price_min: null }, { price_min: 'bad' }, { price_min: ' ' }, { price_min: true }, { price_max: 0 }, { type: 'other' }, { name: '' }]) {
+for (const patch of [{ price_min: -1 }, { price_min: undefined }, { price_min: 'bad' }, { price_min: ' ' }, { price_min: true }, { price_max: 0 }, { type: 'other' }, { name: '' }]) {
   test('invalid database dorm rejected: ' + JSON.stringify(patch), async () => {
     const dorm = { id: 'test', name: 'Test', type: 'dorm', price_min: 1, price_max: 10, ...patch }
     const request = async url => ({ ok: true, json: async () => {
@@ -126,15 +126,18 @@ test('empty member forms and tampered optional university are rejected', () => {
 
 async function details({ id = 'real', loadError = false, reviews } = {}) {
   const nodes = {}, statuses = []
+  const loadingRegion = { append(node) { statuses.push(node); node.parent = loadingRegion } }
   let reloads = 0
   const element = () => ({ innerHTML: '', textContent: '', attrs: {}, events: {},
     setAttribute(k, v) { this.attrs[k] = v }, removeAttribute(k) { delete this.attrs[k] },
-    prepend(node) { statuses.push(node) }, addEventListener(k, f) { this.events[k] = f } })
+    prepend(node) { node.parent = this }, addEventListener(k, f) { this.events[k] = f } })
   const doc = { body: { dataset: { page: 'dorm' } }, createElement: element,
-    getElementById: key => nodes[key] ||= element(), querySelector: () => null, querySelectorAll: () => [], addEventListener() {} }
-  const sandbox = { URLSearchParams, location: { search: '?id=' + id + '&from=' + encodeURIComponent('q=test&university=bad'), reload: () => reloads++ } }
+    getElementById: key => nodes[key] ||= element(),
+    querySelector: selector => selector === '[data-catalog-loading]' ? loadingRegion : null,
+    querySelectorAll: () => [], addEventListener() {} }
+  const sandbox = { URL, URLSearchParams, location: { search: '?id=' + id + '&from=' + encodeURIComponent('q=test&university=bad'), reload: () => reloads++ } }
   vm.createContext(sandbox)
-  for (const file of ['catalog-data.js', 'script.js']) vm.runInContext(fs.readFileSync(path.join(__dirname, '..', file), 'utf8'), sandbox)
+  for (const file of ['catalog-data.js', 'script.js', 'catalog-map.js']) vm.runInContext(fs.readFileSync(path.join(__dirname, '..', file), 'utf8'), sandbox)
   const api = sandbox.Hornaidee
   api.catalogConfig = { mode: 'supabase' }
   api.integrations = reviews ? { loadReviews: reviews } : {}
@@ -146,7 +149,7 @@ async function details({ id = 'real', loadError = false, reviews } = {}) {
   sandbox.document = doc
   vm.runInContext(fs.readFileSync(path.join(__dirname, '..', 'catalog.js'), 'utf8'), sandbox)
   await new Promise(resolve => setImmediate(resolve))
-  return { nodes, statuses, reloads: () => reloads }
+  return { nodes, statuses, loadingRegion, ready: api.catalogReady, reloads: () => reloads }
 }
 test('page load failure removes busy state, shows retry and reloads on retry', async () => {
   const { nodes, reloads } = await details({ loadError: true })
@@ -172,13 +175,28 @@ for (const [label, reviews] of [
   test('review adapter ' + label + ' preserves details and labels review data unavailable', async () => {
     const { nodes, statuses } = await details({ reviews })
     assert.match(nodes['dorm-details'].innerHTML, /Database dorm/)
-    assert.match(nodes['dorm-details'].innerHTML, /ยังไม่เชื่อมข้อมูลรีวิว/)
+    assert.match(nodes['dorm-details'].innerHTML, /โหลดรีวิวไม่สำเร็จ/)
     assert.match(statuses[0].textContent, /โหลดรีวิวไม่สำเร็จ/)
+    assert.equal(statuses[0].parent, nodes['main-content'])
     assert.equal(nodes['main-content'].attrs['aria-busy'], undefined)
   })
 }
 test('successful zero-review response is distinct from an adapter failure', async () => {
   const { nodes } = await details({ reviews: async () => ({ real: [] }) })
-  assert.match(nodes['dorm-details'].innerHTML, /ยังไม่มีรีวิวสำหรับหอพักนี้/)
-  assert.doesNotMatch(nodes['dorm-details'].innerHTML, /ยังไม่เชื่อมข้อมูลรีวิว/)
+  assert.match(nodes['dorm-details'].innerHTML, /ยังไม่มีรีวิว/)
+  assert.doesNotMatch(nodes['dorm-details'].innerHTML, /โหลดรีวิวไม่สำเร็จ/)
+})
+test('catalog keeps its loading message inside the loading region until reviews finish', async () => {
+  let finishReviews
+  const reviews = new Promise(resolve => { finishReviews = resolve })
+  const { nodes, statuses, loadingRegion, ready } = await details({ reviews: () => reviews })
+  assert.equal(nodes['main-content'].attrs['aria-busy'], 'true')
+  assert.equal(statuses[0].textContent, 'กำลังโหลดข้อมูลหอพัก…')
+  assert.notEqual(statuses[0].hidden, true)
+  assert.equal(statuses[0].parent, loadingRegion)
+
+  finishReviews({ real: [] })
+  await ready
+  assert.equal(nodes['main-content'].attrs['aria-busy'], undefined)
+  assert.equal(statuses[0].hidden, true)
 })

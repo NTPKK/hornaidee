@@ -32,9 +32,11 @@ function getDormInfo(dorm) {
         : `<figcaption>ภาพหอพัก</figcaption>`}
     </figure>
     <h2 id="dorm-card-title" class="dorm-name">${esc(dorm.name)}</h2>
-    <p class="dorm-meta">${dorm.type === 'condo' ? 'คอนโด' : 'หอพัก'}</p>
+    <p class="dorm-meta">${dorm.isMappedPlace ? 'อาคารพักอาศัยจากแผนที่' : dorm.type === 'condo' ? 'คอนโด' : 'หอพัก'}</p>
     <p class="price">
-      <strong>฿${dorm.price.toLocaleString()}</strong> <small>/ เดือน</small>
+      ${typeof dorm.price === 'number' && Number.isFinite(dorm.price) && dorm.price >= 0
+        ? `<strong>฿${dorm.price.toLocaleString()}</strong> <small>/ เดือน</small>`
+        : '<span>ยังไม่มีข้อมูลราคา</span>'}
     </p>
     <a href="writereview.html?id=${encodeURIComponent(dorm.id)}" class="btn btn-primary">เขียนรีวิว</a>
     <a href="dorm.html?id=${encodeURIComponent(dorm.id)}" class="btn btn-outline">ดูข้อมูลหอพัก</a>`;
@@ -72,13 +74,13 @@ function getReviews(reviews, sort) {
 
   $("review-list").innerHTML = sorted.map((r) => `
     <li>
-      <article class="review" data-reveal="up">
+      <article class="review">
         <header class="review-head">
           <div class="author-wrap">
             <span class="avatar" aria-hidden="true">${esc(r.author_name.slice(0, 2))}</span>
             <address class="author">
               <strong>${esc(r.author_name)}</strong>
-              <small>ผู้เช่าพัก · ${esc(mockDorm.name)}</small>
+              <small>สมาชิก · ${esc(mockDorm.name)}</small>
             </address>
           </div>
           <time class="review-date" datetime="${esc(r.created_at)}">${formatDate(r.created_at)}</time>
@@ -87,14 +89,13 @@ function getReviews(reviews, sort) {
         <h3 class="review-title">${esc(r.title)}</h3>
         <p class="review-body">${esc(r.body)}</p>
       </article>
-    </li>`).join("");
+    </li>`).join("") || '<li class="review-empty"><p>ยังไม่มีรีวิวของหอนี้</p></li>';
 }
 /* ===================== Init ===================== */
 async function init() {
   try {
     const app = globalThis.Hornaidee;
     const live = app.catalogConfig?.mode === 'supabase';
-    const data = live ? await app.catalogApi.createReader(app.catalogConfig).load() : app;
     const id = new URLSearchParams(location.search).get('id');
     if (!id) {
       $('page-title').textContent = 'เลือกหอพักเพื่อดูรีวิว';
@@ -104,23 +105,23 @@ async function init() {
       $('review-list').innerHTML = '<li class="review-empty"><p>เริ่มจากหอที่คุณสนใจ</p><a class="btn btn-primary" href="search.html">ค้นหาหอพัก</a></li>';
       return;
     }
+    const data = live ? await app.catalogApi.createReader(app.catalogConfig).load({ includePlaces: true }) : app;
     const dorm = data.dorms.find(d => d.id === id);
     if (!dorm) throw new Error('ไม่พบหอพักนี้');
     mockDorm = { ...dorm, price: dorm.min, image_url: '' };
     getDormInfo(mockDorm);
-    if (live) {
-      $('page-title').textContent = 'รีวิว ' + dorm.name;
-      $('list-title').textContent = 'ยังไม่เชื่อมข้อมูลรีวิวจากฐานข้อมูล';
-      $('score').textContent = '–';
+    if (live && dorm.reviewsAvailable !== true) {
+      $('review-description').textContent = 'โหลดรีวิวไม่สำเร็จ กรุณาโหลดหน้าอีกครั้ง';
+      $('summary-section').hidden = true;
+      $('review-results').hidden = true;
       return;
     }
-    const reviews = dorm.reviews.map(r => ({ rating: r.rating, title: '', body: r.text, author_name: r.author, created_at: r.date + 'T12:00:00' }));
-    getDormInfo(mockDorm);
+    const reviews = dorm.reviews.map(r => ({ rating: r.rating, title: r.title || '', body: r.text, author_name: r.author, created_at: r.createdAt || r.date + 'T12:00:00' }));
     getSummary(reviews);
     getReviews(reviews, "newest");
-    $('page-title').textContent += ' · ตัวอย่าง';
-    $('review-description').textContent = 'รีวิวสาธิตจากข้อมูลตัวอย่าง ไม่ใช่ข้อมูลผู้พักจริง';
-
+    if (!live) $('page-title').textContent += ' · ตัวอย่าง';
+    $('review-description').textContent = live ? 'คะแนนและประสบการณ์ที่สมาชิกเผยแพร่เกี่ยวกับหอนี้' : 'รีวิวสาธิตจากข้อมูลตัวอย่าง ไม่ใช่ข้อมูลผู้พักจริง';
+    $("sort").disabled = !reviews.length;
     $("sort").addEventListener("change", (e) => getReviews(reviews, e.target.value));
   } catch (err) {
     console.error(err);

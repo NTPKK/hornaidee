@@ -1,0 +1,7 @@
+{
+  "checked_at": "2026-11-18",
+  "project": "dlcjxzoogubtjjseynsr",
+  "method": "Supabase SQL Editor; dry run rollback then committed inserts",
+  "results": "item\nvalue\nrental_catalog\n62\nnew_apartments\n34\nnew_condo_projects\n19\nmapped_places\n47\ntotal_catalog\n109\nsource_photo_references\n53\nunlinked_dorms\n0\nprofiles\n0\nreviews\n0\nfavorites\n0\nrls_enabled\ntrue",
+  "sql_saved": true
+}

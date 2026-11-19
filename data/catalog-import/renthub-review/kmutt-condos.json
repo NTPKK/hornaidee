@@ -1,0 +1,3066 @@
+{
+  "url": "https://propertyhub.in.th/เช่าคอนโด/ม-เทคโนโลยีพระจอมเกล้าธนบุรี",
+  "collected_at": "2026-11-18T05:00:17.809Z",
+  "listings": [
+    {
+      "id": "4455836",
+      "project": {
+        "id": "141",
+        "name": "อิซซี่ คอนโด สุขสวัสดิ์",
+        "nameEnglish": "ISSI Condo Suksawat",
+        "logo": "/pictures/201602/20160220/v6K3dTxffpeZViqtApxH/eacf0be6.jpg",
+        "coverPicture": "/pictures/202503/20250304/2Ew3yFL4V6Q2cKEE521H/be7210af.jpg",
+        "address": "ราษฎร์บูรณะ กรุงเทพมหานคร",
+        "slug": "issi-condo-suksawat"
+      },
+      "slug": "wow-wow-wow-มีข่าวดีมาบอก-ให้เช่า-issi-condo-suksawat-ห้องใหม่แกะกล่อง-เฟอร์ใหม่ครบชุด-ในราคาที่ปังปุริเย่--a37c08ea",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 7500
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": null
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 1,
+        "numberOfBath": 1,
+        "roomArea": 25,
+        "onFloor": "12",
+        "roomType": "ONE_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202503/20250319/ezmLNeoCXQV27ZKfXh1o/be7210af.jpg",
+      "modifiedAt": "2026-10-26T14:16:04.047Z",
+      "updatedAt": "2026-11-06T16:38:59.999Z"
+    },
+    {
+      "id": "5765225",
+      "project": {
+        "id": "4101",
+        "name": "เดอะ คีย์ พระราม 3",
+        "nameEnglish": "The Key Rama 3",
+        "logo": "/pictures/202107/20210705/2LNcS7sqy1yjKDrzRxUn/bb6e1093.jpg",
+        "coverPicture": "/pictures/202509/20250922/CJ3nuch6j1efrQ5kjyjV/be7210af.jpg",
+        "address": "บางคอแหลม กรุงเทพมหานคร",
+        "slug": "the-key-rama-3"
+      },
+      "slug": "ปล่อยเช่าคอนโด-เดอะ-คีย์-พระราม-3-ห้องที่วิวแม่น้ำเจ้าพระยาที่สวยที่สุดในโครงการ-ห้องใหม่มือหนึ่ง-สภาพใหม่กริ๊บ-ห้องพร้อมอยู่-มีเฟอร์ครบทุกอย่าง",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 17000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": null
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 1,
+        "numberOfBath": 1,
+        "roomArea": 31,
+        "onFloor": "11",
+        "roomType": "ONE_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202602/20260203/qzYv3Ke97MjfL3eg7y11/be7210af.jpg",
+      "modifiedAt": null,
+      "updatedAt": "2026-11-17T03:17:17.904Z"
+    },
+    {
+      "id": "6282969",
+      "project": {
+        "id": "239",
+        "name": "ยู ดีไลท์ เรสซิเด้นซ์ ริเวอร์ฟร้อนท์ พระราม 3",
+        "nameEnglish": "U Delight Residence Riverfront Rama 3",
+        "logo": null,
+        "coverPicture": "/pictures/202606/20260611/JYLyGieaTtCm4BC463Dg/be7210af.jpg",
+        "address": "ยานนาวา กรุงเทพมหานคร",
+        "slug": "u-delight-residence-riverfront-rama-3--2"
+      },
+      "slug": "คอนโดสองห้องนอน-ชั้น-23-ที่-u-delight-residence-riverfront-rama-3-id-3166582",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 23000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": 0
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 2,
+        "numberOfBath": 1,
+        "roomArea": 56,
+        "onFloor": "23",
+        "roomType": "TWO_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202608/20260807/gzEqPtPj9p3VbfX6BDnt/be7210af.jpg",
+      "modifiedAt": null,
+      "updatedAt": "2026-11-06T17:20:12.240Z"
+    },
+    {
+      "id": "5335278",
+      "project": {
+        "id": "4492",
+        "name": "เฟล็กซี่ สุขสวัสดิ์",
+        "nameEnglish": "Flexi Suksawat",
+        "logo": "/pictures/202602/20260218/ySh8MskEuhvcR5KrvDy7/bb6e1093.jpg",
+        "coverPicture": "/pictures/202509/20250918/BeDvmF9bsYeUYPcbg7Vi/be7210af.jpg",
+        "address": "ราษฎร์บูรณะ กรุงเทพมหานคร",
+        "slug": "flexi-suksawat"
+      },
+      "slug": "คอนโดให้เช่า-พร้อมอยู่-โครงการ-เฟล็กซี่-สุขสวัสดิ์-ห้องใหม่-ทำเลดี-ตกแต่งครบ-ใกล้รถไฟฟ้าสายสีม่วงใต้-สถานนีบางประกอก--ab1109a3",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 9000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": null
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 1,
+        "numberOfBath": 1,
+        "roomArea": 23,
+        "onFloor": "2 - 6",
+        "roomType": "ONE_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202508/20250814/UcrBna4W4H25mBtQuzWo/be7210af.jpg",
+      "modifiedAt": "2026-11-10T06:57:39.646Z",
+      "updatedAt": "2026-11-10T07:04:49.796Z"
+    },
+    {
+      "id": "4161783",
+      "project": {
+        "id": "239",
+        "name": "ยู ดีไลท์ เรสซิเด้นซ์ ริเวอร์ฟร้อนท์ พระราม 3",
+        "nameEnglish": "U Delight Residence Riverfront Rama 3",
+        "logo": null,
+        "coverPicture": "/pictures/202606/20260611/JYLyGieaTtCm4BC463Dg/be7210af.jpg",
+        "address": "ยานนาวา กรุงเทพมหานคร",
+        "slug": "u-delight-residence-riverfront-rama-3--2"
+      },
+      "slug": "คอนโด-1-ห้องนอน-ที่-ยู-ดีไลท์-เรสซิเดน-พระราม-3-ริเวอร์ฟร้อนท์-ใน-บางโพงพาง-id-435847",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 18000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": 0
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 1,
+        "numberOfBath": 1,
+        "roomArea": 51,
+        "onFloor": "28",
+        "roomType": "ONE_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202605/20260528/SsgPsLrJahqz3izqNPNh/be7210af.jpg",
+      "modifiedAt": null,
+      "updatedAt": "2026-11-17T19:59:29.576Z"
+    },
+    {
+      "id": "5169844",
+      "project": {
+        "id": "4492",
+        "name": "เฟล็กซี่ สุขสวัสดิ์",
+        "nameEnglish": "Flexi Suksawat",
+        "logo": "/pictures/202602/20260218/ySh8MskEuhvcR5KrvDy7/bb6e1093.jpg",
+        "coverPicture": "/pictures/202509/20250918/BeDvmF9bsYeUYPcbg7Vi/be7210af.jpg",
+        "address": "ราษฎร์บูรณะ กรุงเทพมหานคร",
+        "slug": "flexi-suksawat"
+      },
+      "slug": "คอนโดให้เช่า-พร้อมอยู่-โครงการ-เฟล็กซี่-สุขสวัสดิ์-ห้องใหม่-ทำเลดี-ตกแต่งครบ-ใกล้รถไฟฟ้าสายสีม่วงใต้-สถานนีบางประกอก--ac79099e",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 9000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": null
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 1,
+        "numberOfBath": 1,
+        "roomArea": 23,
+        "onFloor": "2 - 6",
+        "roomType": "ONE_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202506/20250611/2PFovCVLKvtGqfgZyQcZ/be7210af.jpg",
+      "modifiedAt": "2026-11-10T07:04:43.253Z",
+      "updatedAt": "2026-11-10T07:04:48.717Z"
+    },
+    {
+      "id": "4860109",
+      "project": {
+        "id": "1459",
+        "name": "แชปเตอร์ วัน โมเดิร์น ดัชต์ ราษฎร์บูรณะ 33",
+        "nameEnglish": "Chapter One Modern Dutch Rat Burana 33",
+        "logo": "/pictures/202107/20210719/DxDBTgD8rDypfRY5wi4m/bb6e1093.jpg",
+        "coverPicture": "/pictures/202503/20250318/W1P37Psm7jtT9TVYpSMX/be7210af.jpg",
+        "address": "ราษฎร์บูรณะ กรุงเทพมหานคร",
+        "slug": "chapter-one-modern-dutch-rat-burana-33"
+      },
+      "slug": "ว่าง-ให้เช่า-chapter-one-modern-dutch-วิวแม่น้ำ-มีเฟอร์-ไฟฟ้า-จองด่วน-จองก่อนมีสิทธิ์ก่อน-โทรเลย-092-9865625",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 7500
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": null
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 1,
+        "numberOfBath": 1,
+        "roomArea": 30,
+        "onFloor": "29",
+        "roomType": "ONE_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202412/20241214/kunUUDD94VM3sFftb2Wt/be7210af.jpg",
+      "modifiedAt": "2026-10-14T05:22:31.537Z",
+      "updatedAt": "2026-11-07T09:59:08.153Z"
+    },
+    {
+      "id": "5823868",
+      "project": {
+        "id": "4492",
+        "name": "เฟล็กซี่ สุขสวัสดิ์",
+        "nameEnglish": "Flexi Suksawat",
+        "logo": "/pictures/202602/20260218/ySh8MskEuhvcR5KrvDy7/bb6e1093.jpg",
+        "coverPicture": "/pictures/202509/20250918/BeDvmF9bsYeUYPcbg7Vi/be7210af.jpg",
+        "address": "ราษฎร์บูรณะ กรุงเทพมหานคร",
+        "slug": "flexi-suksawat"
+      },
+      "slug": "ปล่อยเช่าคอนโด-flexi-suksawat-ใกล้-บิ๊กซีบางปะกอก-ราคาดีมากก",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 8000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": null
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 1,
+        "numberOfBath": 1,
+        "roomArea": 23,
+        "onFloor": "6",
+        "roomType": "ONE_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202602/20260222/4Lg9qXuRebW1GE827rUm/be7210af.jpg",
+      "modifiedAt": "2026-10-26T07:17:40.291Z",
+      "updatedAt": "2026-11-12T06:17:23.972Z"
+    },
+    {
+      "id": "6499440",
+      "project": {
+        "id": "4101",
+        "name": "เดอะ คีย์ พระราม 3",
+        "nameEnglish": "The Key Rama 3",
+        "logo": "/pictures/202107/20210705/2LNcS7sqy1yjKDrzRxUn/bb6e1093.jpg",
+        "coverPicture": "/pictures/202509/20250922/CJ3nuch6j1efrQ5kjyjV/be7210af.jpg",
+        "address": "บางคอแหลม กรุงเทพมหานคร",
+        "slug": "the-key-rama-3"
+      },
+      "slug": "ห้องพร้อมอยู่-the-key-rama-3-เดอะ-คีย์-พระราม-3",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 32000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": null
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 2,
+        "numberOfBath": 1,
+        "roomArea": 54,
+        "onFloor": "17",
+        "roomType": "TWO_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202610/20261019/jCGxVevAsxQhB6ZynQL7/be7210af.jpg",
+      "modifiedAt": "2026-10-19T12:54:52.123Z",
+      "updatedAt": "2026-11-16T15:38:58.225Z"
+    },
+    {
+      "id": "6371783",
+      "project": {
+        "id": "213",
+        "name": "ศุภาลัย คาซ่า ริวา",
+        "nameEnglish": "Supalai Casa Riva",
+        "logo": "/pictures/202012/20201221/wQus1cAAtcLACbFnhp7k/bb6e1093.jpg",
+        "coverPicture": "/pictures/202509/20250922/ccZecqg5ovSmMUd28GXB/be7210af.jpg",
+        "address": "บางคอแหลม กรุงเทพมหานคร",
+        "slug": "supalai-casa-riva"
+      },
+      "slug": "ให้เช่า🪄supalai-casa-riva🪄ห้องสวย-ทำเลดี-วิวแม่น้ำเจ้าพระยา-เดินทางสะดวกถนนเจริญกรุง-ถนนพระราม-3ps-32573061line-propsync",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 13000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": null
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 1,
+        "numberOfBath": 1,
+        "roomArea": 44,
+        "onFloor": "21-25",
+        "roomType": "ONE_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202609/20260906/dydaXXmfbNRn2mK5qmCB/be7210af.jpg",
+      "modifiedAt": null,
+      "updatedAt": "2026-11-18T05:00:09.392Z"
+    },
+    {
+      "id": "6331422",
+      "project": {
+        "id": "213",
+        "name": "ศุภาลัย คาซ่า ริวา",
+        "nameEnglish": "Supalai Casa Riva",
+        "logo": "/pictures/202012/20201221/wQus1cAAtcLACbFnhp7k/bb6e1093.jpg",
+        "coverPicture": "/pictures/202509/20250922/ccZecqg5ovSmMUd28GXB/be7210af.jpg",
+        "address": "บางคอแหลม กรุงเทพมหานคร",
+        "slug": "supalai-casa-riva"
+      },
+      "slug": "ให้เช่า🪄supalai-casa-riva-vista-🪄ห้องสวย-ทำเลดีถนนพระราม-3-ถ-ตก-ถ-เจริญกรุง-asiatique-เดินทางสะดวก-สาทรสบายps-22601558line-propsync",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 10000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": null
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 1,
+        "numberOfBath": 1,
+        "roomArea": 44,
+        "onFloor": "15-19",
+        "roomType": "ONE_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202608/20260827/FRFA62DWsTHKCcm6YqdJ/be7210af.jpg",
+      "modifiedAt": null,
+      "updatedAt": "2026-11-18T05:00:09.392Z"
+    },
+    {
+      "id": "6512928",
+      "project": {
+        "id": "239",
+        "name": "ยู ดีไลท์ เรสซิเด้นซ์ ริเวอร์ฟร้อนท์ พระราม 3",
+        "nameEnglish": "U Delight Residence Riverfront Rama 3",
+        "logo": null,
+        "coverPicture": "/pictures/202606/20260611/JYLyGieaTtCm4BC463Dg/be7210af.jpg",
+        "address": "ยานนาวา กรุงเทพมหานคร",
+        "slug": "u-delight-residence-riverfront-rama-3--2"
+      },
+      "slug": "ให้เช่า🪄-ยู-ดีไลท์-เรสซิเดนซ์-ริเวอร์ฟร้อนท์-🪄ห้องสวย-ทำเลดี-ใกล้สาทรเพียง-5-นาทีps-32524038line-propsync",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 12000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": null
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 1,
+        "numberOfBath": 1,
+        "roomArea": 30,
+        "onFloor": "20-25",
+        "roomType": "ONE_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202610/20261024/izUMH5i1bjHvBCsE52z2/be7210af.jpg",
+      "modifiedAt": null,
+      "updatedAt": "2026-11-18T05:00:09.392Z"
+    },
+    {
+      "id": "4544311",
+      "project": {
+        "id": "239",
+        "name": "ยู ดีไลท์ เรสซิเด้นซ์ ริเวอร์ฟร้อนท์ พระราม 3",
+        "nameEnglish": "U Delight Residence Riverfront Rama 3",
+        "logo": null,
+        "coverPicture": "/pictures/202606/20260611/JYLyGieaTtCm4BC463Dg/be7210af.jpg",
+        "address": "ยานนาวา กรุงเทพมหานคร",
+        "slug": "u-delight-residence-riverfront-rama-3--2"
+      },
+      "slug": "ให้เช่า-ยู-ดีไลท์-เรสซิเดนซ์-ริเวอร์ฟร้อนท์-พระราม3-772-679-2216",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 18000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": null
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 1,
+        "numberOfBath": 1,
+        "roomArea": 50.63,
+        "onFloor": "22",
+        "roomType": "ONE_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202607/20260706/QhNABzJneHHGVuyeEWgM/be7210af.jpg",
+      "modifiedAt": "2026-09-01T10:50:19.613Z",
+      "updatedAt": "2026-11-18T05:00:08.549Z"
+    },
+    {
+      "id": "6549023",
+      "project": {
+        "id": "11200",
+        "name": "เคฟ ลูมินัส บางมด",
+        "nameEnglish": "Kave Luminous Bangmod",
+        "logo": "/pictures/202405/20240529/CiLidWeSnMnxBygEoZNR/bb6e1093.jpg",
+        "coverPicture": "/pictures/202605/20260521/XKfiVz8AUQ6FU8DMy43d/be7210af.jpg",
+        "address": "ทุ่งครุ กรุงเทพมหานคร",
+        "slug": "kave-luminous-bangmod"
+      },
+      "slug": "ให้เช่า-เคฟ-ลูมินัส-บางมด-เลขที่-789-342-วิวสระ-ห้ามเลี้ยงสัตว์",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 11000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": null
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 1,
+        "numberOfBath": 1,
+        "roomArea": 26,
+        "onFloor": "3",
+        "roomType": "ONE_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202611/20261108/rXLHv3ALCBMReAUj5MQb/be7210af.jpg",
+      "modifiedAt": null,
+      "updatedAt": "2026-11-18T05:00:08.549Z"
+    },
+    {
+      "id": "6484855",
+      "project": {
+        "id": "213",
+        "name": "ศุภาลัย คาซ่า ริวา",
+        "nameEnglish": "Supalai Casa Riva",
+        "logo": "/pictures/202012/20201221/wQus1cAAtcLACbFnhp7k/bb6e1093.jpg",
+        "coverPicture": "/pictures/202509/20250922/ccZecqg5ovSmMUd28GXB/be7210af.jpg",
+        "address": "บางคอแหลม กรุงเทพมหานคร",
+        "slug": "supalai-casa-riva"
+      },
+      "slug": "ให้เช่า-ศุภาลัย-คาซ่าริวา-วิสต้า-1-เลขที่-780-589-เจริญกรุง-พระราม3",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 29900
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": null
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 1,
+        "numberOfBath": 1,
+        "roomArea": 99.44,
+        "onFloor": "25",
+        "roomType": "ONE_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202610/20261013/MgqZEYUcJCxAyEsXqLP5/be7210af.jpg",
+      "modifiedAt": "2026-11-11T03:55:13.106Z",
+      "updatedAt": "2026-11-18T05:00:08.549Z"
+    },
+    {
+      "id": "5995373",
+      "project": {
+        "id": "1362",
+        "name": "ไอวี่ ริเวอร์",
+        "nameEnglish": "Ivy River",
+        "logo": "/pictures/201602/20160220/Rj3VbLVWvpp3W9nQHaVn/eacf0be6.jpg",
+        "coverPicture": "/pictures/202503/20250318/Zy8QrqUFTBg3NqXVccwr/be7210af.jpg",
+        "address": "ราษฎร์บูรณะ กรุงเทพมหานคร",
+        "slug": "ivy-river"
+      },
+      "slug": "คอนโด-2-ห้องนอน-ที่-ไอวี่-ริเวอร์-ใน-บางปะกอก-id-1516090",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 33000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": 0
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 2,
+        "numberOfBath": 2,
+        "roomArea": 114,
+        "onFloor": "30",
+        "roomType": "TWO_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202604/20260424/un2TMQ3vrCydjD8dzXGm/be7210af.jpg",
+      "modifiedAt": null,
+      "updatedAt": "2026-11-18T04:59:36.570Z"
+    },
+    {
+      "id": "6554348",
+      "project": {
+        "id": "1362",
+        "name": "ไอวี่ ริเวอร์",
+        "nameEnglish": "Ivy River",
+        "logo": "/pictures/201602/20160220/Rj3VbLVWvpp3W9nQHaVn/eacf0be6.jpg",
+        "coverPicture": "/pictures/202503/20250318/Zy8QrqUFTBg3NqXVccwr/be7210af.jpg",
+        "address": "ราษฎร์บูรณะ กรุงเทพมหานคร",
+        "slug": "ivy-river"
+      },
+      "slug": "คอนโด-2-ห้องนอน-ที่-ไอวี่-ริเวอร์-ใน-บางปะกอก-id-3519090",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 30000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": 0
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 2,
+        "numberOfBath": 2,
+        "roomArea": 107,
+        "onFloor": "18",
+        "roomType": "TWO_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202611/20261111/9xkVk8ETqC1n2c6sS7D9/be7210af.jpg",
+      "modifiedAt": null,
+      "updatedAt": "2026-11-18T04:59:36.570Z"
+    },
+    {
+      "id": "5905265",
+      "project": {
+        "id": "212",
+        "name": "สตาร์ วิว",
+        "nameEnglish": "Star View",
+        "logo": "/pictures/201602/20160220/HBtmSbjioGpwjcxr4Esb/bb6e1093.jpg",
+        "coverPicture": "/pictures/202509/20250922/725bub8pYc1HMAG4MhDL/be7210af.jpg",
+        "address": "บางคอแหลม กรุงเทพมหานคร",
+        "slug": "star-view"
+      },
+      "slug": "คอนโด-2-ห้องนอน-ที่-สตาร์วิว-พระราม-3-ใกล้-พระราม-3-id-2380417--a55208c5",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 48000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": 0
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 2,
+        "numberOfBath": 2,
+        "roomArea": 82,
+        "onFloor": "46",
+        "roomType": "TWO_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202603/20260321/Mn8dM1M7Ha8zU68nUAPA/be7210af.jpg",
+      "modifiedAt": null,
+      "updatedAt": "2026-11-18T04:59:36.048Z"
+    },
+    {
+      "id": "5944094",
+      "project": {
+        "id": "3800",
+        "name": "คณาพญา เรสซิเดนซ์",
+        "nameEnglish": "Canapaya Residences",
+        "logo": "/pictures/202011/20201102/Nx2dsgFBY9pWfvErQD95/bb6e1093.jpg",
+        "coverPicture": "/pictures/202509/20250922/XqJSSbNwPZwbdEFemyPB/be7210af.jpg",
+        "address": "บางคอแหลม กรุงเทพมหานคร",
+        "slug": "canapaya-residences"
+      },
+      "slug": "คอนโด-2-ห้องนอน-ที่-คณาพญา-เรสซิเดนซ์-พระราม-3-ใกล้-พระราม-3-id-2784203",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 100000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": 0
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 2,
+        "numberOfBath": 2,
+        "roomArea": 88,
+        "onFloor": "35",
+        "roomType": "TWO_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202604/20260404/wWN7e52HgCuoRjuRSro6/be7210af.jpg",
+      "modifiedAt": null,
+      "updatedAt": "2026-11-18T04:59:36.048Z"
+    },
+    {
+      "id": "5586236",
+      "project": {
+        "id": "1362",
+        "name": "ไอวี่ ริเวอร์",
+        "nameEnglish": "Ivy River",
+        "logo": "/pictures/201602/20160220/Rj3VbLVWvpp3W9nQHaVn/eacf0be6.jpg",
+        "coverPicture": "/pictures/202503/20250318/Zy8QrqUFTBg3NqXVccwr/be7210af.jpg",
+        "address": "ราษฎร์บูรณะ กรุงเทพมหานคร",
+        "slug": "ivy-river"
+      },
+      "slug": "คอนโด-2-ห้องนอน-ที่-ไอวี่-ริเวอร์-ใน-บางปะกอก-id-2438889",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 35000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": 0
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 2,
+        "numberOfBath": 2,
+        "roomArea": 100,
+        "onFloor": "21",
+        "roomType": "TWO_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202511/20251118/gX5if1448KfXuTwBoyQd/be7210af.jpg",
+      "modifiedAt": null,
+      "updatedAt": "2026-11-18T04:59:36.048Z"
+    },
+    {
+      "id": "5714224",
+      "project": {
+        "id": "832",
+        "name": "สลิลธารา",
+        "nameEnglish": "Salintara",
+        "logo": null,
+        "coverPicture": "/pictures/202509/20250922/CYRJ23QrbjACL5iKPDb7/be7210af.jpg",
+        "address": "บางคอแหลม กรุงเทพมหานคร",
+        "slug": "salintara"
+      },
+      "slug": "คอนโด-2-ห้องนอน-ที่-สลิลธารา-คอนโดมิเนียม-ใน-บางโคล่-id-2548183",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 38000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": 0
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 2,
+        "numberOfBath": 2,
+        "roomArea": 126,
+        "onFloor": "",
+        "roomType": "TWO_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202601/20260115/DPmRnYgAPF4wta7ZBfov/be7210af.jpg",
+      "modifiedAt": null,
+      "updatedAt": "2026-11-18T04:59:36.048Z"
+    },
+    {
+      "id": "5833530",
+      "project": {
+        "id": "1362",
+        "name": "ไอวี่ ริเวอร์",
+        "nameEnglish": "Ivy River",
+        "logo": "/pictures/201602/20160220/Rj3VbLVWvpp3W9nQHaVn/eacf0be6.jpg",
+        "coverPicture": "/pictures/202503/20250318/Zy8QrqUFTBg3NqXVccwr/be7210af.jpg",
+        "address": "ราษฎร์บูรณะ กรุงเทพมหานคร",
+        "slug": "ivy-river"
+      },
+      "slug": "คอนโด-1-ห้องนอน-ที่-ไอวี่-ริเวอร์-ใน-บางปะกอก-id-2678961",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 42000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": 0
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 1,
+        "numberOfBath": 2,
+        "roomArea": 100,
+        "onFloor": "",
+        "roomType": "ONE_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202602/20260226/H5Yxj3FLcaNpPg1s4ZAL/be7210af.jpg",
+      "modifiedAt": null,
+      "updatedAt": "2026-11-18T04:59:36.048Z"
+    },
+    {
+      "id": "6055948",
+      "project": {
+        "id": "3800",
+        "name": "คณาพญา เรสซิเดนซ์",
+        "nameEnglish": "Canapaya Residences",
+        "logo": "/pictures/202011/20201102/Nx2dsgFBY9pWfvErQD95/bb6e1093.jpg",
+        "coverPicture": "/pictures/202509/20250922/XqJSSbNwPZwbdEFemyPB/be7210af.jpg",
+        "address": "บางคอแหลม กรุงเทพมหานคร",
+        "slug": "canapaya-residences"
+      },
+      "slug": "คอนโด-3-ห้องนอน-ที่-คณาพญา-เรสซิเดนซ์-พระราม-3-ใกล้-พระราม-3-id-2901472",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 120000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": 0
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 3,
+        "numberOfBath": 3,
+        "roomArea": 138,
+        "onFloor": "",
+        "roomType": "THREE_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202605/20260514/5VfFEE7Mqq1pBmgQ1NnF/be7210af.jpg",
+      "modifiedAt": null,
+      "updatedAt": "2026-11-18T04:59:36.048Z"
+    },
+    {
+      "id": "6308009",
+      "project": {
+        "id": "4101",
+        "name": "เดอะ คีย์ พระราม 3",
+        "nameEnglish": "The Key Rama 3",
+        "logo": "/pictures/202107/20210705/2LNcS7sqy1yjKDrzRxUn/bb6e1093.jpg",
+        "coverPicture": "/pictures/202509/20250922/CJ3nuch6j1efrQ5kjyjV/be7210af.jpg",
+        "address": "บางคอแหลม กรุงเทพมหานคร",
+        "slug": "the-key-rama-3"
+      },
+      "slug": "คอนโด-2-ห้องนอน-ชั้น-19-the-key-rama-3-ขนาด-55-ตร-ม-id-3201516",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 32000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": 0
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 2,
+        "numberOfBath": 2,
+        "roomArea": 55,
+        "onFloor": "19",
+        "roomType": "TWO_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202608/20260817/kzpaNA13H5UKVD94yyqb/be7210af.jpg",
+      "modifiedAt": null,
+      "updatedAt": "2026-11-18T04:59:36.048Z"
+    },
+    {
+      "id": "6377503",
+      "project": {
+        "id": "212",
+        "name": "สตาร์ วิว",
+        "nameEnglish": "Star View",
+        "logo": "/pictures/201602/20160220/HBtmSbjioGpwjcxr4Esb/bb6e1093.jpg",
+        "coverPicture": "/pictures/202509/20250922/725bub8pYc1HMAG4MhDL/be7210af.jpg",
+        "address": "บางคอแหลม กรุงเทพมหานคร",
+        "slug": "star-view"
+      },
+      "slug": "คอนโด-2-ห้องนอน-ให้เช่า-star-view-พระราม-3-id-2854875",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 45000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": 0
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 2,
+        "numberOfBath": 2,
+        "roomArea": 78,
+        "onFloor": "9",
+        "roomType": "TWO_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202609/20260908/7uv3JzPKr5hQi3H1pubH/be7210af.jpg",
+      "modifiedAt": null,
+      "updatedAt": "2026-11-18T04:59:36.048Z"
+    },
+    {
+      "id": "6387746",
+      "project": {
+        "id": "212",
+        "name": "สตาร์ วิว",
+        "nameEnglish": "Star View",
+        "logo": "/pictures/201602/20160220/HBtmSbjioGpwjcxr4Esb/bb6e1093.jpg",
+        "coverPicture": "/pictures/202509/20250922/725bub8pYc1HMAG4MhDL/be7210af.jpg",
+        "address": "บางคอแหลม กรุงเทพมหานคร",
+        "slug": "star-view"
+      },
+      "slug": "คอนโด-2-ห้องนอนที่-star-view-ย่านพระราม-3-กรุงเทพฯ-id-3294229",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 40000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": 0
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 2,
+        "numberOfBath": 2,
+        "roomArea": 78,
+        "onFloor": "12",
+        "roomType": "TWO_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202609/20260910/UV25rbkeZkPSmSEpeTnN/be7210af.jpg",
+      "modifiedAt": null,
+      "updatedAt": "2026-11-18T04:59:36.048Z"
+    },
+    {
+      "id": "6471448",
+      "project": {
+        "id": "212",
+        "name": "สตาร์ วิว",
+        "nameEnglish": "Star View",
+        "logo": "/pictures/201602/20160220/HBtmSbjioGpwjcxr4Esb/bb6e1093.jpg",
+        "coverPicture": "/pictures/202509/20250922/725bub8pYc1HMAG4MhDL/be7210af.jpg",
+        "address": "บางคอแหลม กรุงเทพมหานคร",
+        "slug": "star-view"
+      },
+      "slug": "คอนโด-2-ห้องนอน-ที่-สตาร์วิว-พระราม-3-ใกล้-พระราม-3-id-1648769",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 55000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": 0
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 2,
+        "numberOfBath": 2,
+        "roomArea": 80,
+        "onFloor": "33",
+        "roomType": "TWO_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202610/20261008/Xq4mJ9Gt2Vv4tum2wahj/be7210af.jpg",
+      "modifiedAt": null,
+      "updatedAt": "2026-11-18T04:59:36.048Z"
+    },
+    {
+      "id": "6523697",
+      "project": {
+        "id": "3800",
+        "name": "คณาพญา เรสซิเดนซ์",
+        "nameEnglish": "Canapaya Residences",
+        "logo": "/pictures/202011/20201102/Nx2dsgFBY9pWfvErQD95/bb6e1093.jpg",
+        "coverPicture": "/pictures/202509/20250922/XqJSSbNwPZwbdEFemyPB/be7210af.jpg",
+        "address": "บางคอแหลม กรุงเทพมหานคร",
+        "slug": "canapaya-residences"
+      },
+      "slug": "คอนโด-1-ห้องนอน-ที่-คณาพญา-เรสซิเดนซ์-พระราม-3-ใกล้-พระราม-3-id-3468705",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 47000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": 0
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 1,
+        "numberOfBath": 1,
+        "roomArea": 45,
+        "onFloor": "",
+        "roomType": "ONE_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202610/20261029/nvhvhSQzDbywGn4SgAWx/be7210af.jpg",
+      "modifiedAt": null,
+      "updatedAt": "2026-11-18T04:59:36.048Z"
+    },
+    {
+      "id": "5765740",
+      "project": {
+        "id": "1362",
+        "name": "ไอวี่ ริเวอร์",
+        "nameEnglish": "Ivy River",
+        "logo": "/pictures/201602/20160220/Rj3VbLVWvpp3W9nQHaVn/eacf0be6.jpg",
+        "coverPicture": "/pictures/202503/20250318/Zy8QrqUFTBg3NqXVccwr/be7210af.jpg",
+        "address": "ราษฎร์บูรณะ กรุงเทพมหานคร",
+        "slug": "ivy-river"
+      },
+      "slug": "คอนโด-2-ห้องนอน-ที่-ไอวี่-ริเวอร์-ใน-บางปะกอก-id-2610963",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 35000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": 0
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 2,
+        "numberOfBath": 2,
+        "roomArea": 114,
+        "onFloor": "31",
+        "roomType": "TWO_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202602/20260204/n6i5gHNc5H9DAPWq2Y6g/be7210af.jpg",
+      "modifiedAt": null,
+      "updatedAt": "2026-11-18T04:59:36.048Z"
+    },
+    {
+      "id": "5789139",
+      "project": {
+        "id": "212",
+        "name": "สตาร์ วิว",
+        "nameEnglish": "Star View",
+        "logo": "/pictures/201602/20160220/HBtmSbjioGpwjcxr4Esb/bb6e1093.jpg",
+        "coverPicture": "/pictures/202509/20250922/725bub8pYc1HMAG4MhDL/be7210af.jpg",
+        "address": "บางคอแหลม กรุงเทพมหานคร",
+        "slug": "star-view"
+      },
+      "slug": "คอนโด-3-ห้องนอน-ที่-สตาร์วิว-พระราม-3-ใกล้-พระราม-3-id-2636559",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 160000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": 0
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 3,
+        "numberOfBath": 3,
+        "roomArea": 160,
+        "onFloor": "26",
+        "roomType": "THREE_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202602/20260212/CmLGrF5VUaCb1L5eidpU/be7210af.jpg",
+      "modifiedAt": null,
+      "updatedAt": "2026-11-18T04:59:36.048Z"
+    },
+    {
+      "id": "6392626",
+      "project": {
+        "id": "3800",
+        "name": "คณาพญา เรสซิเดนซ์",
+        "nameEnglish": "Canapaya Residences",
+        "logo": "/pictures/202011/20201102/Nx2dsgFBY9pWfvErQD95/bb6e1093.jpg",
+        "coverPicture": "/pictures/202509/20250922/XqJSSbNwPZwbdEFemyPB/be7210af.jpg",
+        "address": "บางคอแหลม กรุงเทพมหานคร",
+        "slug": "canapaya-residences"
+      },
+      "slug": "ชั้น-48-คอนโด-2-ห้องนอน-canapaya-residences-rama-3-id-3295206",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 128000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": 0
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 2,
+        "numberOfBath": 3,
+        "roomArea": 106,
+        "onFloor": "48",
+        "roomType": "TWO_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202609/20260911/uzyc9nJmXyUmDVYQy6wy/be7210af.jpg",
+      "modifiedAt": null,
+      "updatedAt": "2026-11-18T04:59:36.048Z"
+    },
+    {
+      "id": "6401277",
+      "project": {
+        "id": "239",
+        "name": "ยู ดีไลท์ เรสซิเด้นซ์ ริเวอร์ฟร้อนท์ พระราม 3",
+        "nameEnglish": "U Delight Residence Riverfront Rama 3",
+        "logo": null,
+        "coverPicture": "/pictures/202606/20260611/JYLyGieaTtCm4BC463Dg/be7210af.jpg",
+        "address": "ยานนาวา กรุงเทพมหานคร",
+        "slug": "u-delight-residence-riverfront-rama-3--2"
+      },
+      "slug": "คอนโด-1-ห้องนอน-ชั้น-29-ที่-u-delight-residence-riverfront-rama-3-id-2835055",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 30000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": 0
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 1,
+        "numberOfBath": 1,
+        "roomArea": 56,
+        "onFloor": "29",
+        "roomType": "ONE_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202609/20260914/xGVxWcASpfPeCUrstEMV/be7210af.jpg",
+      "modifiedAt": null,
+      "updatedAt": "2026-11-18T04:59:36.048Z"
+    },
+    {
+      "id": "6018694",
+      "project": {
+        "id": "3800",
+        "name": "คณาพญา เรสซิเดนซ์",
+        "nameEnglish": "Canapaya Residences",
+        "logo": "/pictures/202011/20201102/Nx2dsgFBY9pWfvErQD95/bb6e1093.jpg",
+        "coverPicture": "/pictures/202509/20250922/XqJSSbNwPZwbdEFemyPB/be7210af.jpg",
+        "address": "บางคอแหลม กรุงเทพมหานคร",
+        "slug": "canapaya-residences"
+      },
+      "slug": "คอนโด-1-ห้องนอน-ที่-คณาพญา-เรสซิเดนซ์-พระราม-3-ใกล้-พระราม-3-id-2387541--a95e097d",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 50000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": 0
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 1,
+        "numberOfBath": 1,
+        "roomArea": 45,
+        "onFloor": "17",
+        "roomType": "ONE_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202605/20260503/f8zunp2PxtNMvrZ9TFZ2/be7210af.jpg",
+      "modifiedAt": null,
+      "updatedAt": "2026-11-18T04:59:36.048Z"
+    },
+    {
+      "id": "6234456",
+      "project": {
+        "id": "3800",
+        "name": "คณาพญา เรสซิเดนซ์",
+        "nameEnglish": "Canapaya Residences",
+        "logo": "/pictures/202011/20201102/Nx2dsgFBY9pWfvErQD95/bb6e1093.jpg",
+        "coverPicture": "/pictures/202509/20250922/XqJSSbNwPZwbdEFemyPB/be7210af.jpg",
+        "address": "บางคอแหลม กรุงเทพมหานคร",
+        "slug": "canapaya-residences"
+      },
+      "slug": "คอนโด-2-ห้องนอน-ให้เช่า-ที่แคนาเปีย-เรสซิเดนซ์-พระราม-3-เลี้ยงสัตว์ได้-id-3098701",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 98000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": 0
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 2,
+        "numberOfBath": 2,
+        "roomArea": 110,
+        "onFloor": "",
+        "roomType": "TWO_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202607/20260718/8YTfcmrNuAPzMzJKPybK/be7210af.jpg",
+      "modifiedAt": null,
+      "updatedAt": "2026-11-18T04:59:36.048Z"
+    },
+    {
+      "id": "6307942",
+      "project": {
+        "id": "213",
+        "name": "ศุภาลัย คาซ่า ริวา",
+        "nameEnglish": "Supalai Casa Riva",
+        "logo": "/pictures/202012/20201221/wQus1cAAtcLACbFnhp7k/bb6e1093.jpg",
+        "coverPicture": "/pictures/202509/20250922/ccZecqg5ovSmMUd28GXB/be7210af.jpg",
+        "address": "บางคอแหลม กรุงเทพมหานคร",
+        "slug": "supalai-casa-riva"
+      },
+      "slug": "ห้องกว้าง-1-ห้องนอน-100-ตร-ม-ชั้น-25-supalai-casa-riva-id-3185466",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 35000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": 0
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 1,
+        "numberOfBath": 1,
+        "roomArea": 100,
+        "onFloor": "25",
+        "roomType": "ONE_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202608/20260817/FKVyrHztFkFZKSTuZmaZ/be7210af.jpg",
+      "modifiedAt": null,
+      "updatedAt": "2026-11-18T04:59:36.048Z"
+    },
+    {
+      "id": "6307973",
+      "project": {
+        "id": "4101",
+        "name": "เดอะ คีย์ พระราม 3",
+        "nameEnglish": "The Key Rama 3",
+        "logo": "/pictures/202107/20210705/2LNcS7sqy1yjKDrzRxUn/bb6e1093.jpg",
+        "coverPicture": "/pictures/202509/20250922/CJ3nuch6j1efrQ5kjyjV/be7210af.jpg",
+        "address": "บางคอแหลม กรุงเทพมหานคร",
+        "slug": "the-key-rama-3"
+      },
+      "slug": "คอนโดชั้น-19-แบบ-2-ห้องนอน-the-key-rama-3-id-3202872",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 32000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": 0
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 2,
+        "numberOfBath": 2,
+        "roomArea": 55,
+        "onFloor": "19",
+        "roomType": "TWO_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202608/20260817/em6iP5YmyRFYcEyhw7rW/be7210af.jpg",
+      "modifiedAt": null,
+      "updatedAt": "2026-11-18T04:59:36.048Z"
+    },
+    {
+      "id": "5900991",
+      "project": {
+        "id": "212",
+        "name": "สตาร์ วิว",
+        "nameEnglish": "Star View",
+        "logo": "/pictures/201602/20160220/HBtmSbjioGpwjcxr4Esb/bb6e1093.jpg",
+        "coverPicture": "/pictures/202509/20250922/725bub8pYc1HMAG4MhDL/be7210af.jpg",
+        "address": "บางคอแหลม กรุงเทพมหานคร",
+        "slug": "star-view"
+      },
+      "slug": "คอนโด-2-ห้องนอน-ที่-สตาร์วิว-พระราม-3-ใกล้-พระราม-3-id-2335638--a84108e2",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 35000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": 0
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 2,
+        "numberOfBath": 2,
+        "roomArea": 74,
+        "onFloor": "",
+        "roomType": "TWO_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202603/20260320/9GL93YB1zh2M9XcuLC92/be7210af.jpg",
+      "modifiedAt": null,
+      "updatedAt": "2026-11-18T04:59:36.048Z"
+    },
+    {
+      "id": "5927626",
+      "project": {
+        "id": "3800",
+        "name": "คณาพญา เรสซิเดนซ์",
+        "nameEnglish": "Canapaya Residences",
+        "logo": "/pictures/202011/20201102/Nx2dsgFBY9pWfvErQD95/bb6e1093.jpg",
+        "coverPicture": "/pictures/202509/20250922/XqJSSbNwPZwbdEFemyPB/be7210af.jpg",
+        "address": "บางคอแหลม กรุงเทพมหานคร",
+        "slug": "canapaya-residences"
+      },
+      "slug": "คอนโด-2-ห้องนอน-ที่-คณาพญา-เรสซิเดนซ์-พระราม-3-ใกล้-พระราม-3-id-2768325",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 80000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": 0
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 2,
+        "numberOfBath": 2,
+        "roomArea": 88,
+        "onFloor": "45",
+        "roomType": "TWO_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202603/20260329/x5LeW4LzNwTj4JVzVs3V/be7210af.jpg",
+      "modifiedAt": null,
+      "updatedAt": "2026-11-18T04:59:36.048Z"
+    },
+    {
+      "id": "6032343",
+      "project": {
+        "id": "212",
+        "name": "สตาร์ วิว",
+        "nameEnglish": "Star View",
+        "logo": "/pictures/201602/20160220/HBtmSbjioGpwjcxr4Esb/bb6e1093.jpg",
+        "coverPicture": "/pictures/202509/20250922/725bub8pYc1HMAG4MhDL/be7210af.jpg",
+        "address": "บางคอแหลม กรุงเทพมหานคร",
+        "slug": "star-view"
+      },
+      "slug": "คอนโด-2-ห้องนอน-ที่-สตาร์วิว-พระราม-3-ใกล้-พระราม-3-id-2873190",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 45000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": 0
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 2,
+        "numberOfBath": 2,
+        "roomArea": 78,
+        "onFloor": "9",
+        "roomType": "TWO_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202605/20260507/vfYrJqQXBUpq49FVn1Uk/be7210af.jpg",
+      "modifiedAt": null,
+      "updatedAt": "2026-11-18T04:59:36.048Z"
+    },
+    {
+      "id": "6297066",
+      "project": {
+        "id": "213",
+        "name": "ศุภาลัย คาซ่า ริวา",
+        "nameEnglish": "Supalai Casa Riva",
+        "logo": "/pictures/202012/20201221/wQus1cAAtcLACbFnhp7k/bb6e1093.jpg",
+        "coverPicture": "/pictures/202509/20250922/ccZecqg5ovSmMUd28GXB/be7210af.jpg",
+        "address": "บางคอแหลม กรุงเทพมหานคร",
+        "slug": "supalai-casa-riva"
+      },
+      "slug": "คอนโด-2-ห้องนอน-ชั้น-18-ที่-supalai-casa-riva-vista-2-id-3015814",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 35000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": 0
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 2,
+        "numberOfBath": 1,
+        "roomArea": 64,
+        "onFloor": "18",
+        "roomType": "TWO_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202608/20260812/LRNLzJqUDXEPENrR2bP9/be7210af.jpg",
+      "modifiedAt": null,
+      "updatedAt": "2026-11-18T04:59:36.048Z"
+    },
+    {
+      "id": "6351705",
+      "project": {
+        "id": "212",
+        "name": "สตาร์ วิว",
+        "nameEnglish": "Star View",
+        "logo": "/pictures/201602/20160220/HBtmSbjioGpwjcxr4Esb/bb6e1093.jpg",
+        "coverPicture": "/pictures/202509/20250922/725bub8pYc1HMAG4MhDL/be7210af.jpg",
+        "address": "บางคอแหลม กรุงเทพมหานคร",
+        "slug": "star-view"
+      },
+      "slug": "คอนโด-2-ห้องนอน-ที่-สตาร์วิว-พระราม-3-ใกล้-พระราม-3-id-2083591--a5ae0910",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 40000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": 0
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 2,
+        "numberOfBath": 2,
+        "roomArea": 77,
+        "onFloor": "",
+        "roomType": "TWO_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202609/20260904/BDZ27fUDL7r3iveVMYJa/be7210af.jpg",
+      "modifiedAt": null,
+      "updatedAt": "2026-11-18T04:59:36.048Z"
+    },
+    {
+      "id": "6366218",
+      "project": {
+        "id": "1362",
+        "name": "ไอวี่ ริเวอร์",
+        "nameEnglish": "Ivy River",
+        "logo": "/pictures/201602/20160220/Rj3VbLVWvpp3W9nQHaVn/eacf0be6.jpg",
+        "coverPicture": "/pictures/202503/20250318/Zy8QrqUFTBg3NqXVccwr/be7210af.jpg",
+        "address": "ราษฎร์บูรณะ กรุงเทพมหานคร",
+        "slug": "ivy-river"
+      },
+      "slug": "คอนโด-2-ห้องนอน-ที่-ไอวี่-ริเวอร์-ใน-บางปะกอก-id-3264237",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 30000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": 0
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 2,
+        "numberOfBath": 2,
+        "roomArea": 88,
+        "onFloor": "21",
+        "roomType": "TWO_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202609/20260906/ZSFAUtfQpaV7cph6MTYm/be7210af.jpg",
+      "modifiedAt": null,
+      "updatedAt": "2026-11-18T04:59:36.048Z"
+    },
+    {
+      "id": "6401016",
+      "project": {
+        "id": "239",
+        "name": "ยู ดีไลท์ เรสซิเด้นซ์ ริเวอร์ฟร้อนท์ พระราม 3",
+        "nameEnglish": "U Delight Residence Riverfront Rama 3",
+        "logo": null,
+        "coverPicture": "/pictures/202606/20260611/JYLyGieaTtCm4BC463Dg/be7210af.jpg",
+        "address": "ยานนาวา กรุงเทพมหานคร",
+        "slug": "u-delight-residence-riverfront-rama-3--2"
+      },
+      "slug": "คอนโด-2-ห้องนอน-ที่-ยู-ดีไลท์-เรสซิเดน-พระราม-3-ริเวอร์ฟร้อนท์-ใน-บางโพงพาง-id-2884229",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 30000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": 0
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 2,
+        "numberOfBath": 1,
+        "roomArea": 56,
+        "onFloor": "3",
+        "roomType": "TWO_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202609/20260914/G9DgtdZ3AMnBdDi2vhhx/be7210af.jpg",
+      "modifiedAt": null,
+      "updatedAt": "2026-11-18T04:59:36.048Z"
+    },
+    {
+      "id": "6424306",
+      "project": {
+        "id": "212",
+        "name": "สตาร์ วิว",
+        "nameEnglish": "Star View",
+        "logo": "/pictures/201602/20160220/HBtmSbjioGpwjcxr4Esb/bb6e1093.jpg",
+        "coverPicture": "/pictures/202509/20250922/725bub8pYc1HMAG4MhDL/be7210af.jpg",
+        "address": "บางคอแหลม กรุงเทพมหานคร",
+        "slug": "star-view"
+      },
+      "slug": "คอนโด-2-ห้องนอน-ที่-สตาร์วิว-พระราม-3-ใกล้-พระราม-3-id-3130867",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 45000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": 0
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 2,
+        "numberOfBath": 2,
+        "roomArea": 81,
+        "onFloor": "30",
+        "roomType": "TWO_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202609/20260921/XcmQ7XZ9GAsibEk8iUz1/be7210af.jpg",
+      "modifiedAt": null,
+      "updatedAt": "2026-11-18T04:59:36.048Z"
+    },
+    {
+      "id": "6474208",
+      "project": {
+        "id": "212",
+        "name": "สตาร์ วิว",
+        "nameEnglish": "Star View",
+        "logo": "/pictures/201602/20160220/HBtmSbjioGpwjcxr4Esb/bb6e1093.jpg",
+        "coverPicture": "/pictures/202509/20250922/725bub8pYc1HMAG4MhDL/be7210af.jpg",
+        "address": "บางคอแหลม กรุงเทพมหานคร",
+        "slug": "star-view"
+      },
+      "slug": "คอนโด-2-ห้องนอน-ที่-สตาร์วิว-พระราม-3-ใกล้-พระราม-3-id-3372068",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 55000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": 0
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 2,
+        "numberOfBath": 2,
+        "roomArea": 80,
+        "onFloor": "33",
+        "roomType": "TWO_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202610/20261009/A1VMkDigqy3jr9Z7aTvk/be7210af.jpg",
+      "modifiedAt": null,
+      "updatedAt": "2026-11-18T04:59:36.048Z"
+    },
+    {
+      "id": "6488123",
+      "project": {
+        "id": "212",
+        "name": "สตาร์ วิว",
+        "nameEnglish": "Star View",
+        "logo": "/pictures/201602/20160220/HBtmSbjioGpwjcxr4Esb/bb6e1093.jpg",
+        "coverPicture": "/pictures/202509/20250922/725bub8pYc1HMAG4MhDL/be7210af.jpg",
+        "address": "บางคอแหลม กรุงเทพมหานคร",
+        "slug": "star-view"
+      },
+      "slug": "คอนโด-2-ห้องนอน-ที่-สตาร์วิว-พระราม-3-ใกล้-พระราม-3-id-2865470",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 40000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": 0
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 2,
+        "numberOfBath": 2,
+        "roomArea": 78,
+        "onFloor": "24",
+        "roomType": "TWO_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202610/20261015/HjWohKFdiaPXbEXX8P97/be7210af.jpg",
+      "modifiedAt": null,
+      "updatedAt": "2026-11-18T04:59:36.048Z"
+    },
+    {
+      "id": "6505611",
+      "project": {
+        "id": "4101",
+        "name": "เดอะ คีย์ พระราม 3",
+        "nameEnglish": "The Key Rama 3",
+        "logo": "/pictures/202107/20210705/2LNcS7sqy1yjKDrzRxUn/bb6e1093.jpg",
+        "coverPicture": "/pictures/202509/20250922/CJ3nuch6j1efrQ5kjyjV/be7210af.jpg",
+        "address": "บางคอแหลม กรุงเทพมหานคร",
+        "slug": "the-key-rama-3"
+      },
+      "slug": "ชั้น-26-คอนโด-2-ห้องนอน-the-key-rama-3-ให้เช่า-id-3437164",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 33000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": 0
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 2,
+        "numberOfBath": 2,
+        "roomArea": 55,
+        "onFloor": "26",
+        "roomType": "TWO_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202610/20261022/uSQjUQJ8RtcX7z5c5fvv/be7210af.jpg",
+      "modifiedAt": null,
+      "updatedAt": "2026-11-18T04:59:36.048Z"
+    },
+    {
+      "id": "6526818",
+      "project": {
+        "id": "3800",
+        "name": "คณาพญา เรสซิเดนซ์",
+        "nameEnglish": "Canapaya Residences",
+        "logo": "/pictures/202011/20201102/Nx2dsgFBY9pWfvErQD95/bb6e1093.jpg",
+        "coverPicture": "/pictures/202509/20250922/XqJSSbNwPZwbdEFemyPB/be7210af.jpg",
+        "address": "บางคอแหลม กรุงเทพมหานคร",
+        "slug": "canapaya-residences"
+      },
+      "slug": "คอนโด-2-ห้องนอน-ที่-คณาพญา-เรสซิเดนซ์-พระราม-3-ใกล้-พระราม-3-id-3478614",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 128000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": 0
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 2,
+        "numberOfBath": 3,
+        "roomArea": 106,
+        "onFloor": "48",
+        "roomType": "TWO_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202610/20261030/7gkFYUqD8XA2MWjtYK8p/be7210af.jpg",
+      "modifiedAt": null,
+      "updatedAt": "2026-11-18T04:59:36.048Z"
+    },
+    {
+      "id": "2519269",
+      "project": {
+        "id": "755",
+        "name": "ลุมพินี วิลล์ ราษฎร์บูรณะ - ริเวอร์วิว",
+        "nameEnglish": "Lumpini Ville Ratburana - Riverview",
+        "logo": "/pictures/202602/20260218/7FGdT72fmcLEC2E4zJpn/bb6e1093.jpg",
+        "coverPicture": "/pictures/202503/20250304/XGCvRGnGo4iNkXqEWCSv/be7210af.jpg",
+        "address": "ราษฎร์บูรณะ กรุงเทพมหานคร",
+        "slug": "lumpini-ville-ratburana-riverview"
+      },
+      "slug": "ให้เช่าลุมพินี-วิลล์-ราษฎร์บูรณะ-ริเวอร์วิว-วิวแม่น้ำ-ห้องแต่งสวยบิวท์อินจัดเต็ม-เฟอร์ครบพร้อมอยู่ได้ทันที-ถ้าสนใจจริงๆราคาต่อรองคุยกันได้--3ccb0510",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 7500
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": null
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 1,
+        "numberOfBath": 1,
+        "roomArea": 31,
+        "onFloor": "24",
+        "roomType": "ONE_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202010/20201023/f2QffmfRJVre4wYmRjEX/be7210af.jpg",
+      "modifiedAt": "2024-03-26T14:24:49.730Z",
+      "updatedAt": "2026-11-18T04:59:35.031Z"
+    },
+    {
+      "id": "2537002",
+      "project": {
+        "id": "1362",
+        "name": "ไอวี่ ริเวอร์",
+        "nameEnglish": "Ivy River",
+        "logo": "/pictures/201602/20160220/Rj3VbLVWvpp3W9nQHaVn/eacf0be6.jpg",
+        "coverPicture": "/pictures/202503/20250318/Zy8QrqUFTBg3NqXVccwr/be7210af.jpg",
+        "address": "ราษฎร์บูรณะ กรุงเทพมหานคร",
+        "slug": "ivy-river"
+      },
+      "slug": "ให้เช่าไอวี่-ริเวอร์-ราษฎร์บูรณะ-วิวแม่น้ำ-ห้องแต่งใหม่-เฟอร์นิเจอร์ครบพร้อมอยู่-ใกล้บิ๊กซีบางปะกอก",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 7800
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": null
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 1,
+        "numberOfBath": 1,
+        "roomArea": 30,
+        "onFloor": "27",
+        "roomType": "ONE_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202011/20201102/WrcRYYCdqwWhbbFiyE34/be7210af.jpg",
+      "modifiedAt": "2024-03-26T14:32:22.008Z",
+      "updatedAt": "2026-11-18T04:59:35.031Z"
+    },
+    {
+      "id": "3440787",
+      "project": {
+        "id": "2944",
+        "name": "ลุมพินี วิลล์ ราษฎร์บูรณะ - ริเวอร์วิว 2",
+        "nameEnglish": "Lumpini Ville Ratburana - Riverview 2",
+        "logo": "/pictures/202602/20260218/upuoGvZLM8XsEyv5ZkWA/bb6e1093.jpg",
+        "coverPicture": "/pictures/202503/20250318/67S3Y8JKXHqH8BaskDPz/be7210af.jpg",
+        "address": "ราษฎร์บูรณะ กรุงเทพมหานคร",
+        "slug": "lumpini-ville-ratburana-riverview-2"
+      },
+      "slug": "ให้เช่าลุมพินี-วิลล์-ราษฎร์บูรณะ-ริเวอร์วิว-2-ห้องแต่งใหม่-สวยตรงปก-ราคาถูก-ลดเหลือ6-500-บ-จากราคา7-000บ-โทรจองด่วน-092-986-5625-เจ้าของห้องใจดี",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 6900
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": null
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 1,
+        "numberOfBath": 1,
+        "roomArea": 23,
+        "onFloor": "2",
+        "roomType": "STUDIO"
+      },
+      "coverPicture": "/pictures/202211/20221113/e26HrJi8qPqn9prNrerD/be7210af.jpg",
+      "modifiedAt": "2025-10-15T15:01:05.232Z",
+      "updatedAt": "2026-11-18T04:59:35.031Z"
+    },
+    {
+      "id": "5648025",
+      "project": {
+        "id": "141",
+        "name": "อิซซี่ คอนโด สุขสวัสดิ์",
+        "nameEnglish": "ISSI Condo Suksawat",
+        "logo": "/pictures/201602/20160220/v6K3dTxffpeZViqtApxH/eacf0be6.jpg",
+        "coverPicture": "/pictures/202503/20250304/2Ew3yFL4V6Q2cKEE521H/be7210af.jpg",
+        "address": "ราษฎร์บูรณะ กรุงเทพมหานคร",
+        "slug": "issi-condo-suksawat"
+      },
+      "slug": "ว่างให้เช่าอิซซี่-คอนโด-สุขสวัสดิ์-เฟอร์นิเจอร์-เครื่องใช้ไฟฟ้าครบ-มีเครื่องซักผ้า-ราคาเบาๆติดbig-c-แมคโคร-โทรด่วนก่อนหลุด-092-986-5625",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 7500
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": null
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 1,
+        "numberOfBath": 1,
+        "roomArea": 25,
+        "onFloor": "14",
+        "roomType": "ONE_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202512/20251213/yzMKm1sJ8bzjQYFQRBzM/be7210af.jpg",
+      "modifiedAt": null,
+      "updatedAt": "2026-11-18T04:59:35.031Z"
+    },
+    {
+      "id": "6094241",
+      "project": {
+        "id": "1459",
+        "name": "แชปเตอร์ วัน โมเดิร์น ดัชต์ ราษฎร์บูรณะ 33",
+        "nameEnglish": "Chapter One Modern Dutch Rat Burana 33",
+        "logo": "/pictures/202107/20210719/DxDBTgD8rDypfRY5wi4m/bb6e1093.jpg",
+        "coverPicture": "/pictures/202503/20250318/W1P37Psm7jtT9TVYpSMX/be7210af.jpg",
+        "address": "ราษฎร์บูรณะ กรุงเทพมหานคร",
+        "slug": "chapter-one-modern-dutch-rat-burana-33"
+      },
+      "slug": "ว่าง-ให้เช่า-chapter-one-modern-dutch-วิวแม่น้ำ-เฟอร์-ไฟฟ้า-ครบ-มีเครื่องซักผ้า-ราคาพิเศษ-จองด่วน-โทรเลย-092-9865625",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 8000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": null
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 1,
+        "numberOfBath": 1,
+        "roomArea": 30,
+        "onFloor": "25",
+        "roomType": "ONE_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202605/20260529/kVPe2sKuGYkvd68dZx1q/be7210af.jpg",
+      "modifiedAt": "2026-05-28T19:03:06.842Z",
+      "updatedAt": "2026-11-18T04:59:35.031Z"
+    },
+    {
+      "id": "2882132",
+      "project": {
+        "id": "1036",
+        "name": "ลุมพินี พาร์ค ริเวอร์ไซด์ พระราม 3",
+        "nameEnglish": "Lumpini Park Riverside Rama 3",
+        "logo": "/pictures/202602/20260218/ysZkTNY6LYib4oSrqJJh/bb6e1093.jpg",
+        "coverPicture": "/pictures/202508/20250813/4qgHgseXdEr1Mhg4kH4V/be7210af.jpg",
+        "address": "ยานนาวา กรุงเทพมหานคร",
+        "slug": "lumpini-park-riverside-rama-3"
+      },
+      "slug": "ให้เช่า-ลุมพินี-พาร์ค-ริเวอร์ไซด์-พระราม-3-ตึก-b-ชั้น-23-วิวเห็นแม่น้ำ-เฟอร์ครบ-พร้อมอยู่-line-lifeland",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 10000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": null
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 1,
+        "numberOfBath": 1,
+        "roomArea": 28.5,
+        "onFloor": "23",
+        "roomType": "ONE_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202409/20240911/U7po1Xav1hT1yNYURCyw/be7210af.jpg",
+      "modifiedAt": "2025-08-05T04:14:20.774Z",
+      "updatedAt": "2026-11-18T04:58:23.020Z"
+    },
+    {
+      "id": "4935703",
+      "project": {
+        "id": "48",
+        "name": "เดอะ นิช ไอดี พระราม 2",
+        "nameEnglish": "The Niche id Rama 2",
+        "logo": "/pictures/202602/20260218/zQtXMWFE2wsooVWPcuWK/bb6e1093.jpg",
+        "coverPicture": "/pictures/202503/20250318/7STd7xwwkJtctoni9Unz/be7210af.jpg",
+        "address": "จอมทอง กรุงเทพมหานคร",
+        "slug": "the-niche-id-rama-2"
+      },
+      "slug": "ให้เช่า-เดอะ-นิช-ไอดี-พระราม-2-มีเฟอร์นิเจอร์-เครื่องใช้ไฟฟ้าครบ-แอดไลน์-ihaveroom-ตอบทันที",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 6800
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": null
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 1,
+        "numberOfBath": 1,
+        "roomArea": 30,
+        "onFloor": "6",
+        "roomType": "ONE_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202502/20250204/PCfD9TQwkiFJhjmDXub6/be7210af.jpg",
+      "modifiedAt": "2026-04-22T07:21:06.010Z",
+      "updatedAt": "2026-11-18T04:49:20.568Z"
+    },
+    {
+      "id": "6176159",
+      "project": {
+        "id": "3513",
+        "name": "ลุมพินี วิลล์ สุขสวัสดิ์ - พระราม 2",
+        "nameEnglish": "Lumpini Ville Suksawat - Rama 2",
+        "logo": "/pictures/202602/20260218/MpKTt9jU3ihwU7A3j3KF/bb6e1093.jpg",
+        "coverPicture": "/pictures/202002/20200203/6pf5qEATmjmujjG8gFjz/be7210af.jpg",
+        "address": "จอมทอง กรุงเทพมหานคร",
+        "slug": "lumpini-ville-suksawat-rama-2"
+      },
+      "slug": "ให้เช่า-ลุมพินี-วิลล์-สุขสวัสดิ์-พระราม-2-มีเฟอร์นิเจอร์-เครื่องใช้ไฟฟ้าครบ-แอดไลน์-ihaveroom-ตอบทันที--a9a00930",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 8000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": null
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 1,
+        "numberOfBath": 1,
+        "roomArea": 24,
+        "onFloor": "10",
+        "roomType": "ONE_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202606/20260625/3oN61NZ3f84uFnvRtprQ/be7210af.jpg",
+      "modifiedAt": null,
+      "updatedAt": "2026-11-18T04:49:20.568Z"
+    },
+    {
+      "id": "3023129",
+      "project": {
+        "id": "2944",
+        "name": "ลุมพินี วิลล์ ราษฎร์บูรณะ - ริเวอร์วิว 2",
+        "nameEnglish": "Lumpini Ville Ratburana - Riverview 2",
+        "logo": "/pictures/202602/20260218/upuoGvZLM8XsEyv5ZkWA/bb6e1093.jpg",
+        "coverPicture": "/pictures/202503/20250318/67S3Y8JKXHqH8BaskDPz/be7210af.jpg",
+        "address": "ราษฎร์บูรณะ กรุงเทพมหานคร",
+        "slug": "lumpini-ville-ratburana-riverview-2"
+      },
+      "slug": "ให้เช่าคอนโด-ลุมพินี-วิลล์-ราษฎร์บูรณะ-ริเวอร์วิว-2-มีเฟอร์นิเจอร์-เครื่องใช้ไฟฟ้าครบ-แอดไลน์-ihaveroom-ตอบทันที",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 7000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": null
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 1,
+        "numberOfBath": 1,
+        "roomArea": 22.5,
+        "onFloor": "6",
+        "roomType": "ONE_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202110/20211027/quN3hazKz1iywT1NABkW/be7210af.jpg",
+      "modifiedAt": "2026-04-22T17:55:25.914Z",
+      "updatedAt": "2026-11-18T04:49:13.321Z"
+    },
+    {
+      "id": "3643790",
+      "project": {
+        "id": "755",
+        "name": "ลุมพินี วิลล์ ราษฎร์บูรณะ - ริเวอร์วิว",
+        "nameEnglish": "Lumpini Ville Ratburana - Riverview",
+        "logo": "/pictures/202602/20260218/7FGdT72fmcLEC2E4zJpn/bb6e1093.jpg",
+        "coverPicture": "/pictures/202503/20250304/XGCvRGnGo4iNkXqEWCSv/be7210af.jpg",
+        "address": "ราษฎร์บูรณะ กรุงเทพมหานคร",
+        "slug": "lumpini-ville-ratburana-riverview"
+      },
+      "slug": "ให้เช่าคอนโด-ลุมพินี-วิลล์-ราษฎร์บูรณะ-ริเวอร์วิว-มีเฟอร์นิเจอร์-เครื่องใช้ไฟฟ้าครบ-แอดไลน์-ihaveroom-ตอบทันที",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 7000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": null
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 1,
+        "numberOfBath": 1,
+        "roomArea": 27,
+        "onFloor": "12",
+        "roomType": "ONE_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202303/20230316/uJBfA8kX6CwaDJbdrLnr/be7210af.jpg",
+      "modifiedAt": "2026-04-22T19:35:29.329Z",
+      "updatedAt": "2026-11-18T04:49:13.321Z"
+    },
+    {
+      "id": "5672571",
+      "project": {
+        "id": "48",
+        "name": "เดอะ นิช ไอดี พระราม 2",
+        "nameEnglish": "The Niche id Rama 2",
+        "logo": "/pictures/202602/20260218/zQtXMWFE2wsooVWPcuWK/bb6e1093.jpg",
+        "coverPicture": "/pictures/202503/20250318/7STd7xwwkJtctoni9Unz/be7210af.jpg",
+        "address": "จอมทอง กรุงเทพมหานคร",
+        "slug": "the-niche-id-rama-2"
+      },
+      "slug": "ให้เช่า-เดอะ-นิช-ไอดี-พระราม-2-มีเฟอร์นิเจอร์-เครื่องใช้ไฟฟ้าครบ-แอดไลน์-ihaveroom-ตอบทันที--b55209f3",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 6500
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": null
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 1,
+        "numberOfBath": 1,
+        "roomArea": 31,
+        "onFloor": "2",
+        "roomType": "ONE_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202512/20251224/h9xQDezgL1bAj7QHb8cT/be7210af.jpg",
+      "modifiedAt": "2026-04-22T07:21:32.456Z",
+      "updatedAt": "2026-11-18T04:49:08.209Z"
+    },
+    {
+      "id": "6349625",
+      "project": {
+        "id": "2909",
+        "name": "ออริจินส์ บางมด - พระราม 2",
+        "nameEnglish": "Origins Bangmod - Rama 2",
+        "logo": "/pictures/202105/20210511/yU16Gts9RXW9xCNeAkcd/bb6e1093.jpg",
+        "coverPicture": "/pictures/202503/20250318/pQ8M28YpSxSjeTm6mVaQ/be7210af.jpg",
+        "address": "จอมทอง กรุงเทพมหานคร",
+        "slug": "origins-bangmod-rama-2--a4fc090b"
+      },
+      "slug": "ให้เช่า-ออริจินส์-บางมด-พระราม-2-มีเฟอร์นิเจอร์-เครื่องใช้ไฟฟ้าครบ-แอดไลน์-ihaveroom-ตอบทันที--b31509b2",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 8000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": null
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 1,
+        "numberOfBath": 1,
+        "roomArea": 28,
+        "onFloor": "16",
+        "roomType": "ONE_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202609/20260903/xXxeUCfeugL4EQ1okWqc/be7210af.jpg",
+      "modifiedAt": null,
+      "updatedAt": "2026-11-18T04:49:04.010Z"
+    }
+  ]
+}

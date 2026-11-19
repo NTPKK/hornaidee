@@ -1,0 +1,23 @@
+{
+  "verified_at": "2026-11-18",
+  "project_ref": "dlcjxzoogubtjjseynsr",
+  "method": "Supabase SQL Editor, successful transaction dry run with immediate constraints and rollback followed by commit and a fresh SELECT",
+  "rental_catalog_unchanged": 9,
+  "mapped_places_added": 47,
+  "mapped_places_by_university": {"kmutt": 3, "ku": 44},
+  "all_mapped_places_rental_unconfirmed": 47,
+  "rls_enabled": true,
+  "anon_can_read": true,
+  "anon_can_insert": false,
+  "authenticated_can_insert": false,
+  "profiles": 0, "reviews": 0, "favorites": 0,
+  "browser_checks": ["anonymous page loads 18 of 47 mapped places", "load more reaches all 47 and hides the button", "search for Cosmo returns only Cosmo Place", "cards disclose unknown rent and unconfirmed rental status with straight-line distance and campus name"],
+  "data_freshness": "Used the last successful cached OSM snapshot. Two primary refresh attempts returned HTTP 502; one backup request timed out. No fresh API success claimed.",
+  "sql_import_saved": "https://supabase.com/dashboard/project/dlcjxzoogubtjjseynsr/sql/91f1d7c6-9746-44f9-a095-f15e10b4b090",
+  "sql_verification_saved": "https://supabase.com/dashboard/project/dlcjxzoogubtjjseynsr/sql/ab3d8fe7-5472-4d69-a6f0-562fc0f5f02b",
+  "screenshot": "outputs/catalog-bulk-20261118.jpg",
+  "automation": {"id": "automation", "status": "DELETED", "reason": "User explicitly cancelled daily 03:00 collection during this bulk import"},
+  "tests": {"passed": 120, "failed": 0},
+  "committed_to_git": false,
+  "pushed_to_git": false
+}

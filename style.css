@@ -19,7 +19,6 @@
   --space-8: 32px;
   --ease: cubic-bezier(.22, 1, .36, 1);
   --motion-feedback: 200ms;
-  --motion-enter: 400ms;
   --button-height: 52px;
   --button-height-primary: 56px;
   --button-font-size: 16px;
@@ -236,7 +235,6 @@ input:not([readonly]):focus, select:focus, textarea:focus {
   transition: color var(--motion-feedback) var(--ease), background-color var(--motion-feedback) var(--ease), border-color var(--motion-feedback) var(--ease), box-shadow var(--motion-feedback) var(--ease), transform var(--motion-feedback) var(--ease);
 }
 
-  main { animation: hornaidee-enter var(--motion-enter) var(--ease) backwards; }
   dialog[open] { animation: hornaidee-enter 240ms var(--ease) backwards; }
   dialog[open]::backdrop { animation: hornaidee-backdrop 200ms var(--ease) backwards; }
   .form-status:not([hidden]), .error:not([hidden]) { animation: hornaidee-feedback 240ms var(--ease) backwards; }
@@ -253,22 +251,15 @@ input:not([readonly]):focus, select:focus, textarea:focus {
 }
 
 
-/* Shared motion is enabled on every page. */
-.brand-intro { position: fixed; inset: 0; z-index: 10000; display: grid; place-items: center; touch-action: none; }
-.brand-intro-backdrop { position: absolute; inset: 0; background: #fff; }
-.brand-intro[hidden] { display: none; }
-.brand-intro-logo { position: relative; width: 160px; height: 160px; transform-origin: center; }
-.brand-intro-logo svg { display: block; width: 100%; height: 100%; }
-.brand-intro-logo :is(path, rect) { transform-box: fill-box; transform-origin: center; }
-html[data-brand-intro] .brand .brand-mark { visibility: hidden; }
+.brand-intro { position: fixed; inset: 0; z-index: 10000; display: grid; place-items: center; background: #fff; touch-action: none; }
 .header-avatar img { width: 100%; height: 100%; object-fit: cover; border-radius: inherit; }
-/* Keep the final page from flashing through the intro before its entrance starts. */
-html[data-brand-intro] [data-reveal]:not([data-reveal-state="running"]):not([data-reveal-state="done"]),
-html[data-motion="full"] [data-reveal-state="pending"] { opacity: 0; }
-html[data-brand-intro="assembling"] .headline-highlight::before,
-html[data-brand-intro="assembling"] .search-box .primary::after { animation-play-state: paused !important; }
-
-html[data-motion] main, html[data-motion] [data-reveal] { animation: none !important; }
+@media (prefers-reduced-motion: no-preference) {
+  html[data-motion="full"] [data-reveal-state="pending"] { opacity: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .brand-intro { display: none; }
+  dialog[open], dialog[open]::backdrop, .form-status:not([hidden]), .error:not([hidden]) { animation: none; }
+}
 html[data-motion=full] :is(.button, .btn, .btn-primary, .card, .header-avatar, .star-rating label) {
   transition: transform 240ms var(--ease), background-color 240ms var(--ease), border-color 240ms var(--ease), box-shadow 240ms var(--ease) !important;
 }

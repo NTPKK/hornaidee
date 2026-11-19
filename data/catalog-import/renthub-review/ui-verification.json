@@ -1,0 +1,20 @@
+{
+  "checked_at": "2026-11-18",
+  "all_cards": 109,
+  "missing_price_cards": 47,
+  "source_photo_elements": 53,
+  "condo_cards": 19,
+  "first_two_condo_photos_loaded": true,
+  "kave_range": [
+    11000,
+    12000
+  ],
+  "kave_source_prices": [
+    11000,
+    12000,
+    12000
+  ],
+  "gallery_preview_opened": true,
+  "tests_passed": 130,
+  "screenshot": "outputs/renthub-catalog-20261118.jpg"
+}

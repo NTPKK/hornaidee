@@ -26,6 +26,8 @@
       distance: typeof distance === 'number' && Number.isFinite(distance) && distance >= 0 ? distance : null,
       average, count,
       sample: dorm.isSample === true || (dorm.isSample === undefined && app.catalogConfig?.mode === 'mock'),
+      sourceYear: Number.isInteger(dorm.sourceMetadata?.price_source_year) ? dorm.sourceMetadata.price_source_year : null,
+      osm: dorm.sourceMetadata?.location_license === 'ODbL-1.0',
     }
   }
 
@@ -36,11 +38,21 @@
     title.textContent = (data.average === null ? '' : '★ ' + data.average.toFixed(1) + ' ') + data.name
     const detail = doc.createElement('span')
     const distance = data.distance === null ? '' : (data.distance < 1 ? Math.round(data.distance * 1000) + ' ม.' : data.distance + ' กม.')
-    detail.textContent = [distance, data.price === null ? 'ยังไม่มีราคา' : 'เริ่ม ฿' + data.price.toLocaleString('th-TH') + '/เดือน'].filter(Boolean).join(' · ')
+    detail.textContent = [distance, data.price === null ? 'ยังไม่มีข้อมูลราคา' : 'เริ่ม ฿' + data.price.toLocaleString('th-TH') + '/เดือน'].filter(Boolean).join(' · ')
     const rating = doc.createElement('small')
     rating.textContent = data.count === null ? 'ยังไม่เชื่อมรีวิว' : data.count ? data.count + ' รีวิว' : 'ยังไม่มีรีวิว'
     if (data.sample) rating.textContent += ' · ข้อมูลตัวอย่าง'
     card.append(title, detail, rating)
+    if (data.sourceYear) {
+      const source = doc.createElement('small')
+      source.textContent = 'ราคาอ้างอิงปี ' + (data.sourceYear + 543) + ' · ยืนยันกับผู้ให้เช่าอีกครั้ง'
+      card.append(source)
+    }
+    if (data.osm) {
+      const source = doc.createElement('small')
+      source.textContent = 'พิกัด © OpenStreetMap contributors · ODbL'
+      card.append(source)
+    }
     return card
   }
 

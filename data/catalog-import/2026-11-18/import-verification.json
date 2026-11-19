@@ -1,0 +1,21 @@
+{
+  "verified_at": "2026-11-18",
+  "project_ref": "dlcjxzoogubtjjseynsr",
+  "method": "Supabase dashboard SQL Editor using the signed-in browser session",
+  "dry_run": "set constraints all immediate; rollback; succeeded before actual commit",
+  "committed": true,
+  "before": {"dorms": 0, "universities": 0, "profiles": 0, "reviews": 0, "favorites": 0},
+  "after": {
+    "dorms": [
+      {"name": "Baan Sritara Apartment", "price_min": 5500, "price_max": 5500, "source_year": 2026, "has_coordinates": false, "university_links": 1},
+      {"name": "Cosmo Residence", "price_min": 7000, "price_max": 7000, "source_year": 2026, "has_coordinates": true, "university_links": 1},
+      {"name": "Grand Nivadee Apartment", "price_min": 5100, "price_max": 7000, "source_year": 2024, "has_coordinates": true, "university_links": 1}
+    ],
+    "profiles": 0, "reviews": 0, "favorites": 0,
+    "rls_checked_tables": ["dorms", "universities", "profiles", "reviews", "favorites"],
+    "rls_enabled_count": 5
+  },
+  "browser_checks": ["search shows three actual records and two university choices", "details show source year, source link, unconfirmed current rate, empty reviews and OSM credit"],
+  "sql_import_saved": "https://supabase.com/dashboard/project/dlcjxzoogubtjjseynsr/sql/18a6ca13-950b-445f-9aeb-c1e10f4a0b87",
+  "sql_verification_saved": "https://supabase.com/dashboard/project/dlcjxzoogubtjjseynsr/sql/ab3d8fe7-5472-4d69-a6f0-562fc0f5f02b"
+}

@@ -47,8 +47,9 @@ test('ทั้ง 6 หน้าอ้างไฟล์ที่มีอย�
     const scripts = Array.from(html.matchAll(/<script\b[^>]*src="([^"]+)"[^>]*>/g), match => match[1].split("?")[0])
     const styles = Array.from(html.matchAll(/<link\b[^>]*href="([^"]+\.css(?:\?[^"]*)?)"/g), match => match[1].split("?")[0])
     const catalogPage = ['index', 'search', 'dorm'].includes(page)
-    const pageScripts = catalogPage ? ['catalog-data.js', 'script.js', 'catalog-config.js', 'catalog-api.js', 'catalog-actions.js', ...(page === 'index' ? ['catalog-map.js', 'catalog-map-markers.js'] : []), 'catalog.js'] : ['catalog-data.js', 'script.js', 'auth.js']
-    assert.deepEqual(scripts, [...pageScripts, 'supabase-config.js', 'supabase-auth.js'], page)
+    const mapScripts = { index: ['catalog-map.js', 'catalog-map-markers.js'], dorm: ['catalog-map.js'] }
+    const pageScripts = catalogPage ? ['catalog-data.js', 'script.js', 'catalog-config.js', 'catalog-api.js', 'catalog-actions.js', ...(mapScripts[page] || []), 'catalog.js'] : ['catalog-data.js', 'script.js', 'auth.js']
+    assert.deepEqual(scripts, ['supabase-config.js', ...pageScripts, 'supabase-auth.js'], page)
     assert.deepEqual(styles, ['style.css', catalogPage ? 'catalog.css' : 'auth.css'], page)
     for (const file of [...scripts, ...styles]) assert.ok(fs.existsSync(path.join(root, file)), file)
     for (const match of html.matchAll(/href="([^"?#]+\.html)(?:[?#][^"]*)?"/g)) {

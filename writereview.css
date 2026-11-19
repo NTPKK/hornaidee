@@ -77,9 +77,10 @@
 .star-rating label { transition: color var(--motion-feedback) var(--ease), transform var(--motion-feedback) var(--ease); }
 .btn-primary { transition: background-color var(--motion-feedback) var(--ease), transform var(--motion-feedback) var(--ease); }
 
- .star-rating input:checked + label { animation: hornaidee-star 240ms var(--ease); }
  .btn-primary:not(:disabled):active { transform: translateY(2px); }
- .review-form > [role=status]:not(:empty) { animation: hornaidee-feedback 240ms var(--ease) backwards; }
+ @media (prefers-reduced-motion: no-preference) {
+  .star-rating input:checked + label { animation: hornaidee-star 240ms var(--ease); }
+ }
  @media (hover: hover) and (pointer: fine) {
   .star-rating label:hover { transform: translateY(-2px); }
  }

@@ -4,7 +4,7 @@ const fs = require('node:fs')
 const path = require('node:path')
 const vm = require('node:vm')
 function setup(extra = {}) {
-  const sandbox = { URL, URLSearchParams, ...extra }
+  const sandbox = { URL, URLSearchParams, SUPABASE_CONFIG: { url: 'https://example.supabase.co', publishableKey: 'sb_publishable_test' }, ...extra }
   vm.createContext(sandbox)
   for (const file of ['catalog-data.js', 'catalog-config.js', 'catalog-map-markers.js']) vm.runInContext(fs.readFileSync(path.join(__dirname, '..', file), 'utf8'), sandbox)
   return sandbox.Hornaidee
@@ -31,7 +31,7 @@ test('unavailable reviews never reuse mock rating, and invalid prices are not di
 test('card uses text nodes, actual calculated rating/price and sample disclosure', () => {
   const api = setup().mapMarkers
   const doc = { createElement: () => ({ children: [], append(...items) { this.children.push(...items) } }) }
-  const card = api.buildCard(api.markerData(item, 'ku'), doc)
+  const card = api.buildCard(api.markerData({ ...item, isSample: true }, 'ku'), doc)
   assert.equal(card.children[0].textContent, '★ 4.5 <Test>')
   assert.match(card.children[1].textContent, /500 ม.*4,200/)
   assert.match(card.children[2].textContent, /2 รีวิว.*ข้อมูลตัวอย่าง/)

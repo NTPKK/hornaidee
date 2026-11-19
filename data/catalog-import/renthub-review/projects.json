@@ -1,0 +1,495 @@
+{
+  "projects": [
+    {
+      "university_id": "kmutt",
+      "source_url": "https://propertyhub.in.th/projects/issi-condo-suksawat",
+      "id": "141",
+      "name": "อิซซี่ คอนโด สุขสวัสดิ์",
+      "nameEnglish": "ISSI Condo Suksawat",
+      "address": "ราษฎร์บูรณะ กรุงเทพมหานคร",
+      "location": {
+        "lat": 13.6816706,
+        "lng": 100.49316739999995
+      },
+      "coverPicture": "/pictures/202503/20250304/2Ew3yFL4V6Q2cKEE521H/be7210af.jpg",
+      "checked_at": "2026-11-18"
+    },
+    {
+      "university_id": "kmutt",
+      "source_url": "https://propertyhub.in.th/projects/the-key-rama-3",
+      "id": "4101",
+      "name": "เดอะ คีย์ พระราม 3",
+      "nameEnglish": "The Key Rama 3",
+      "address": "บางคอแหลม กรุงเทพมหานคร",
+      "location": {
+        "lat": 13.689968418873239,
+        "lng": 100.50457532147844
+      },
+      "coverPicture": "/pictures/202509/20250922/CJ3nuch6j1efrQ5kjyjV/be7210af.jpg",
+      "checked_at": "2026-11-18"
+    },
+    {
+      "university_id": "kmutt",
+      "source_url": "https://propertyhub.in.th/projects/u-delight-residence-riverfront-rama-3--2",
+      "id": "239",
+      "name": "ยู ดีไลท์ เรสซิเด้นซ์ ริเวอร์ฟร้อนท์ พระราม 3",
+      "nameEnglish": "U Delight Residence Riverfront Rama 3",
+      "address": "ยานนาวา กรุงเทพมหานคร",
+      "location": {
+        "lat": 13.67551503840479,
+        "lng": 100.5328452666261
+      },
+      "coverPicture": "/pictures/202606/20260611/JYLyGieaTtCm4BC463Dg/be7210af.jpg",
+      "checked_at": "2026-11-18"
+    },
+    {
+      "university_id": "kmutt",
+      "source_url": "https://propertyhub.in.th/projects/flexi-suksawat",
+      "id": "4492",
+      "name": "เฟล็กซี่ สุขสวัสดิ์",
+      "nameEnglish": "Flexi Suksawat",
+      "address": "ราษฎร์บูรณะ กรุงเทพมหานคร",
+      "location": {
+        "lat": 13.684451840691572,
+        "lng": 100.48931093449731
+      },
+      "coverPicture": "/pictures/202509/20250918/BeDvmF9bsYeUYPcbg7Vi/be7210af.jpg",
+      "checked_at": "2026-11-18"
+    },
+    {
+      "university_id": "kmutt",
+      "source_url": "https://propertyhub.in.th/projects/chapter-one-modern-dutch-rat-burana-33",
+      "id": "1459",
+      "name": "แชปเตอร์ วัน โมเดิร์น ดัชต์ ราษฎร์บูรณะ 33",
+      "nameEnglish": "Chapter One Modern Dutch Rat Burana 33",
+      "address": "ราษฎร์บูรณะ กรุงเทพมหานคร",
+      "location": {
+        "lat": 13.67537712387747,
+        "lng": 100.5171496460945
+      },
+      "coverPicture": "/pictures/202503/20250318/W1P37Psm7jtT9TVYpSMX/be7210af.jpg",
+      "checked_at": "2026-11-18"
+    },
+    {
+      "university_id": "kmutt",
+      "source_url": "https://propertyhub.in.th/projects/supalai-casa-riva",
+      "id": "213",
+      "name": "ศุภาลัย คาซ่า ริวา",
+      "nameEnglish": "Supalai Casa Riva",
+      "address": "บางคอแหลม กรุงเทพมหานคร",
+      "location": {
+        "lat": 13.695079423247346,
+        "lng": 100.49469463966503
+      },
+      "coverPicture": "/pictures/202509/20250922/ccZecqg5ovSmMUd28GXB/be7210af.jpg",
+      "checked_at": "2026-11-18"
+    },
+    {
+      "university_id": "kmutt",
+      "source_url": "https://propertyhub.in.th/projects/kave-luminous-bangmod",
+      "id": "11200",
+      "name": "เคฟ ลูมินัส บางมด",
+      "nameEnglish": "Kave Luminous Bangmod",
+      "address": "ทุ่งครุ กรุงเทพมหานคร",
+      "location": {
+        "lat": 13.651369059063102,
+        "lng": 100.48647421901437
+      },
+      "coverPicture": "/pictures/202605/20260521/XKfiVz8AUQ6FU8DMy43d/be7210af.jpg",
+      "checked_at": "2026-11-18"
+    },
+    {
+      "university_id": "kmutt",
+      "source_url": "https://propertyhub.in.th/projects/ivy-river",
+      "id": "1362",
+      "name": "ไอวี่ ริเวอร์",
+      "nameEnglish": "Ivy River",
+      "address": "ราษฎร์บูรณะ กรุงเทพมหานคร",
+      "location": {
+        "lat": 13.6876709,
+        "lng": 100.49209289999999
+      },
+      "coverPicture": "/pictures/202503/20250318/Zy8QrqUFTBg3NqXVccwr/be7210af.jpg",
+      "checked_at": "2026-11-18"
+    },
+    {
+      "university_id": "kmutt",
+      "source_url": "https://propertyhub.in.th/projects/star-view",
+      "id": "212",
+      "name": "สตาร์ วิว",
+      "nameEnglish": "Star View",
+      "address": "บางคอแหลม กรุงเทพมหานคร",
+      "location": {
+        "lat": 13.687360311198468,
+        "lng": 100.517946631773
+      },
+      "coverPicture": "/pictures/202509/20250922/725bub8pYc1HMAG4MhDL/be7210af.jpg",
+      "checked_at": "2026-11-18"
+    },
+    {
+      "university_id": "kmutt",
+      "source_url": "https://propertyhub.in.th/projects/canapaya-residences",
+      "id": "3800",
+      "name": "คณาพญา เรสซิเดนซ์",
+      "nameEnglish": "Canapaya Residences",
+      "address": "บางคอแหลม กรุงเทพมหานคร",
+      "location": {
+        "lat": 13.688524144905987,
+        "lng": 100.51406534204598
+      },
+      "coverPicture": "/pictures/202509/20250922/XqJSSbNwPZwbdEFemyPB/be7210af.jpg",
+      "checked_at": "2026-11-18"
+    },
+    {
+      "university_id": "kmutt",
+      "source_url": "https://propertyhub.in.th/projects/salintara",
+      "id": "832",
+      "name": "สลิลธารา",
+      "nameEnglish": "Salintara",
+      "address": "3828/14 บางคอแหลม กรุงเทพมหานคร",
+      "location": {
+        "lat": 13.68924,
+        "lng": 100.51052
+      },
+      "coverPicture": "/pictures/202509/20250922/CYRJ23QrbjACL5iKPDb7/be7210af.jpg",
+      "checked_at": "2026-11-18"
+    },
+    {
+      "university_id": "kmutt",
+      "source_url": "https://propertyhub.in.th/projects/lumpini-ville-ratburana-riverview",
+      "id": "755",
+      "name": "ลุมพินี วิลล์ ราษฎร์บูรณะ - ริเวอร์วิว",
+      "nameEnglish": "Lumpini Ville Ratburana - Riverview",
+      "address": "ราษฎร์บูรณะ กรุงเทพมหานคร",
+      "location": {
+        "lat": 13.687053514002956,
+        "lng": 100.49221835424635
+      },
+      "coverPicture": "/pictures/202503/20250304/XGCvRGnGo4iNkXqEWCSv/be7210af.jpg",
+      "checked_at": "2026-11-18"
+    },
+    {
+      "university_id": "kmutt",
+      "source_url": "https://propertyhub.in.th/projects/lumpini-ville-ratburana-riverview-2",
+      "id": "2944",
+      "name": "ลุมพินี วิลล์ ราษฎร์บูรณะ - ริเวอร์วิว 2",
+      "nameEnglish": "Lumpini Ville Ratburana - Riverview 2",
+      "address": "ราษฎร์บูรณะ กรุงเทพมหานคร",
+      "location": {
+        "lat": 13.690388185256326,
+        "lng": 100.48929429075045
+      },
+      "coverPicture": "/pictures/202503/20250318/67S3Y8JKXHqH8BaskDPz/be7210af.jpg",
+      "checked_at": "2026-11-18"
+    },
+    {
+      "university_id": "kmutt",
+      "source_url": "https://propertyhub.in.th/projects/lumpini-park-riverside-rama-3",
+      "id": "1036",
+      "name": "ลุมพินี พาร์ค ริเวอร์ไซด์ พระราม 3",
+      "nameEnglish": "Lumpini Park Riverside Rama 3",
+      "address": "ยานนาวา กรุงเทพมหานคร",
+      "location": {
+        "lat": 13.679185834121034,
+        "lng": 100.52775152245984
+      },
+      "coverPicture": "/pictures/202508/20250813/4qgHgseXdEr1Mhg4kH4V/be7210af.jpg",
+      "checked_at": "2026-11-18"
+    },
+    {
+      "university_id": "kmutt",
+      "source_url": "https://propertyhub.in.th/projects/the-niche-id-rama-2",
+      "id": "48",
+      "name": "เดอะ นิช ไอดี พระราม 2",
+      "nameEnglish": "The Niche id Rama 2",
+      "address": "50/18 จอมทอง กรุงเทพมหานคร",
+      "location": {
+        "lat": 13.677016653146582,
+        "lng": 100.46876449828463
+      },
+      "coverPicture": "/pictures/202503/20250318/7STd7xwwkJtctoni9Unz/be7210af.jpg",
+      "checked_at": "2026-11-18"
+    },
+    {
+      "university_id": "kmutt",
+      "source_url": "https://propertyhub.in.th/projects/lumpini-ville-suksawat-rama-2",
+      "id": "3513",
+      "name": "ลุมพินี วิลล์ สุขสวัสดิ์ - พระราม 2",
+      "nameEnglish": "Lumpini Ville Suksawat - Rama 2",
+      "address": "จอมทอง กรุงเทพมหานคร",
+      "location": {
+        "lat": 13.684185524025171,
+        "lng": 100.48822142077239
+      },
+      "coverPicture": "/pictures/202002/20200203/6pf5qEATmjmujjG8gFjz/be7210af.jpg",
+      "checked_at": "2026-11-18"
+    },
+    {
+      "university_id": "kmutt",
+      "source_url": "https://propertyhub.in.th/projects/origins-bangmod-rama-2--a4fc090b",
+      "id": "2909",
+      "name": "ออริจินส์ บางมด - พระราม 2",
+      "nameEnglish": "Origins Bangmod - Rama 2",
+      "address": "จอมทอง กรุงเทพมหานคร",
+      "location": {
+        "lat": 13.67425298261647,
+        "lng": 100.45837996237515
+      },
+      "coverPicture": "/pictures/202503/20250318/pQ8M28YpSxSjeTm6mVaQ/be7210af.jpg",
+      "checked_at": "2026-11-18"
+    },
+    {
+      "university_id": "ku",
+      "source_url": "https://propertyhub.in.th/projects/modiz-vault-kaset-sripatum",
+      "id": "4824",
+      "name": "โมดิซ วอลท์ เกษตร - ศรีปทุม",
+      "nameEnglish": "MODIZ VAULT Kaset - Sripatum",
+      "address": "จตุจักร กรุงเทพมหานคร",
+      "location": {
+        "lat": 13.857489432969835,
+        "lng": 100.58088765683264
+      },
+      "coverPicture": "/pictures/202405/20240529/C3C3YTqXXas2A2XVowuC/be7210af.jpg",
+      "checked_at": "2026-11-18"
+    },
+    {
+      "university_id": "ku",
+      "source_url": "https://propertyhub.in.th/projects/elio-del-moss-phaholyothin-34",
+      "id": "3250",
+      "name": "เอลลิโอ เดล มอสส์ พหลโยธิน 34",
+      "nameEnglish": "Elio Del Moss Phaholyothin 34",
+      "address": "จตุจักร กรุงเทพมหานคร",
+      "location": {
+        "lat": 13.839061201158653,
+        "lng": 100.58258725460313
+      },
+      "coverPicture": "/pictures/202301/20230118/wUe6pAzzSBT7dizKTwoj/be7210af.jpg",
+      "checked_at": "2026-11-18"
+    },
+    {
+      "university_id": "ku",
+      "source_url": "https://propertyhub.in.th/projects/so-origin-kaset-interchange",
+      "id": "4476",
+      "name": "โซ ออริจิ้น เกษตร อินเตอร์เชนจ์",
+      "nameEnglish": "SO ORIGIN KASET INTERCHANGE",
+      "address": "จตุจักร กรุงเทพมหานคร",
+      "location": {
+        "lat": 13.84041854520262,
+        "lng": 100.57629605434582
+      },
+      "coverPicture": "/pictures/202504/20250424/FJ9JwVJEqPxpg5PxpMEw/be7210af.jpg",
+      "checked_at": "2026-11-18"
+    },
+    {
+      "university_id": "ku",
+      "source_url": "https://propertyhub.in.th/projects/lumpini-park-phahon-32",
+      "id": "2753",
+      "name": "ลุมพินี พาร์ค พหล 32",
+      "nameEnglish": "Lumpini Park Phahon 32",
+      "address": "จตุจักร กรุงเทพมหานคร",
+      "location": {
+        "lat": 13.83302611406988,
+        "lng": 100.5717949700515
+      },
+      "coverPicture": "/pictures/202304/20230421/YzuRF8aXnW4fj38GGCjM/be7210af.jpg",
+      "checked_at": "2026-11-18"
+    },
+    {
+      "university_id": "ku",
+      "source_url": "https://propertyhub.in.th/projects/chewathai-kaset-nawamin",
+      "id": "3805",
+      "name": "ชีวาทัย เกษตร - นวมินทร์",
+      "nameEnglish": "Chewathai Kaset - Nawamin",
+      "address": "จตุจักร กรุงเทพมหานคร",
+      "location": {
+        "lat": 13.840848310382036,
+        "lng": 100.58729517179297
+      },
+      "coverPicture": "/pictures/202301/20230116/Y6h7zL7SGksbw4BC9j8s/be7210af.jpg",
+      "checked_at": "2026-11-18"
+    },
+    {
+      "university_id": "ku",
+      "source_url": "https://propertyhub.in.th/projects/chateau-in-town-ratchayothin",
+      "id": "4906",
+      "name": "ชาโตว์ อินทาวน์ รัชโยธิน",
+      "nameEnglish": "Chateau In Town Ratchayothin",
+      "address": "จตุจักร กรุงเทพมหานคร",
+      "location": {
+        "lat": 13.832277077085273,
+        "lng": 100.57899630665725
+      },
+      "coverPicture": "/pictures/202402/20240202/g51XrQoDFLmPj3okA7LA/be7210af.jpg",
+      "checked_at": "2026-11-18"
+    },
+    {
+      "university_id": "ku",
+      "source_url": "https://propertyhub.in.th/projects/cobe-kaset-sripatum",
+      "id": "4971",
+      "name": "โค้บบ์ เกษตร - ศรีปทุม",
+      "nameEnglish": "COBE Kaset - Sripatum",
+      "address": "จตุจักร กรุงเทพมหานคร",
+      "location": {
+        "lat": 13.855554218807246,
+        "lng": 100.5847569071262
+      },
+      "coverPicture": "/pictures/202602/20260219/mcejkShQBd7tS71wXH8s/be7210af.jpg",
+      "checked_at": "2026-11-18"
+    },
+    {
+      "university_id": "ku",
+      "source_url": "https://propertyhub.in.th/projects/mazarine-ratchayothin",
+      "id": "3703",
+      "name": "แมสซารีน รัชโยธิน",
+      "nameEnglish": "Mazarine Ratchayothin",
+      "address": "จตุจักร กรุงเทพมหานคร",
+      "location": {
+        "lat": 13.82895067575812,
+        "lng": 100.5693967335842
+      },
+      "coverPicture": "/pictures/202603/20260317/f5eL2N3G6hs9WCTXh74D/be7210af.jpg",
+      "checked_at": "2026-11-18"
+    },
+    {
+      "university_id": "ku",
+      "source_url": "https://propertyhub.in.th/projects/aspire-ratchayothin",
+      "id": "4563",
+      "name": "แอสปาย รัชโยธิน",
+      "nameEnglish": "Aspire Ratchayothin",
+      "address": "จตุจักร กรุงเทพมหานคร",
+      "location": {
+        "lat": 13.831295224964894,
+        "lng": 100.56884848727596
+      },
+      "coverPicture": "/pictures/202603/20260317/Gyk2AM7wz5NDBPojEZyR/be7210af.jpg",
+      "checked_at": "2026-11-18"
+    },
+    {
+      "university_id": "ku",
+      "source_url": "https://propertyhub.in.th/projects/knightsbridge-kaset-society",
+      "id": "3808",
+      "name": "ไนท์บริดจ์ เกษตร โซไซตี้",
+      "nameEnglish": "Knightsbridge kaset - society",
+      "address": "จตุจักร กรุงเทพมหานคร",
+      "location": {
+        "lat": 13.837488480937191,
+        "lng": 100.574354528207
+      },
+      "coverPicture": "/pictures/202304/20230421/4jBU5GDqXeHJMNMkH61E/be7210af.jpg",
+      "checked_at": "2026-11-18"
+    },
+    {
+      "university_id": "ku",
+      "source_url": "https://propertyhub.in.th/projects/centric-ratchayothin",
+      "id": "3514",
+      "name": "เซ็นทริค รัชโยธิน",
+      "nameEnglish": "Centric Ratchayothin",
+      "address": "จตุจักร กรุงเทพมหานคร",
+      "location": {
+        "lat": 13.83192630873512,
+        "lng": 100.5711122970182
+      },
+      "coverPicture": "/pictures/202503/20250325/anSDqNkWEcZNCW63MfsU/be7210af.jpg",
+      "checked_at": "2026-11-18"
+    },
+    {
+      "university_id": "ku",
+      "source_url": "https://propertyhub.in.th/projects/the-key-phahonyothin",
+      "id": "388",
+      "name": "เดอะ คีย์ พหลโยธิน",
+      "nameEnglish": "The Key Phahonyothin",
+      "address": "จตุจักร กรุงเทพมหานคร",
+      "location": {
+        "lat": 13.83678228255955,
+        "lng": 100.57970077885602
+      },
+      "coverPicture": "/pictures/202603/20260302/nxdAt8GraTAQttzDEvLs/be7210af.jpg",
+      "checked_at": "2026-11-18"
+    },
+    {
+      "university_id": "ku",
+      "source_url": "https://propertyhub.in.th/projects/supalai-park-kaset",
+      "id": "215",
+      "name": "ศุภาลัย ปาร์ค เกษตร",
+      "nameEnglish": "Supalai Park Kaset",
+      "address": "จตุจักร กรุงเทพมหานคร",
+      "location": {
+        "lat": 13.84034299902282,
+        "lng": 100.5796505261133
+      },
+      "coverPicture": "/pictures/202301/20230116/WjbP4rRtfRxMzwMuCzS8/be7210af.jpg",
+      "checked_at": "2026-11-18"
+    },
+    {
+      "university_id": "ku",
+      "source_url": "https://propertyhub.in.th/projects/ciela-sripatum",
+      "id": "3302",
+      "name": "เซียล่า ศรีปทุม",
+      "nameEnglish": "Ciela Sripatum",
+      "address": "จตุจักร กรุงเทพมหานคร",
+      "location": {
+        "lat": 13.856009116336521,
+        "lng": 100.58494735538528
+      },
+      "coverPicture": "/pictures/202212/20221213/Npecwa78BtvZdb3oKu4V/be7210af.jpg",
+      "checked_at": "2026-11-18"
+    },
+    {
+      "university_id": "ku",
+      "source_url": "https://propertyhub.in.th/projects/central-ratchayothin-park",
+      "id": "327",
+      "name": "เซ็นทรัล รัชโยธิน ปาร์ค",
+      "nameEnglish": "Central Ratchayothin Park",
+      "address": "จตุจักร กรุงเทพมหานคร",
+      "location": {
+        "lat": 13.828521,
+        "lng": 100.570341
+      },
+      "coverPicture": "/pictures/202402/20240202/U19AkRwUU5j8sYHoWdcg/be7210af.jpg",
+      "checked_at": "2026-11-18"
+    },
+    {
+      "university_id": "ku",
+      "source_url": "https://propertyhub.in.th/projects/you-3-condo-yak-kaset",
+      "id": "2899",
+      "name": "ยู ทรี คอนโด @ แยกเกษตร",
+      "nameEnglish": "You 3 Condo @ Yak Kaset",
+      "address": "จตุจักร กรุงเทพมหานคร",
+      "location": {
+        "lat": 13.83854801326569,
+        "lng": 100.5824583955776
+      },
+      "coverPicture": "/pictures/202504/20250423/9WMv7xC5pSc14rRu7JiF/be7210af.jpg",
+      "checked_at": "2026-11-18"
+    },
+    {
+      "university_id": "ku",
+      "source_url": "https://propertyhub.in.th/projects/kave-seed-kaset",
+      "id": "4277",
+      "name": "เคฟ ซี้ด เกษตร",
+      "nameEnglish": "Kave Seed Kaset",
+      "address": "จตุจักร กรุงเทพมหานคร",
+      "location": {
+        "lat": 13.839288780885868,
+        "lng": 100.58432327763049
+      },
+      "coverPicture": "/pictures/202405/20240527/MmciPDHunQkzGu3JEmKV/be7210af.jpg",
+      "checked_at": "2026-11-18"
+    },
+    {
+      "university_id": "ku",
+      "source_url": "https://propertyhub.in.th/projects/hi-kaset-senanikhom-station",
+      "id": "4618",
+      "name": "ไฮ เกษตร - เสนานิคม สเตชั่น",
+      "nameEnglish": "HI Kaset - Senanikhom Station",
+      "address": "จตุจักร กรุงเทพมหานคร",
+      "location": {
+        "lat": 13.837367765373793,
+        "lng": 100.5858182382022
+      },
+      "coverPicture": "/pictures/202506/20250624/ZmhVMUu3vyvgYPvZANvM/be7210af.jpg",
+      "checked_at": "2026-11-18"
+    }
+  ],
+  "failures": []
+}

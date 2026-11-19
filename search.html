@@ -6,34 +6,32 @@
   <meta name="description" content="ค้นหาหอพัก กรองตามมหาวิทยาลัย งบประมาณ ประเภท ระยะทาง และสิ่งอำนวยความสะดวก">
   <meta name="theme-color" content="#2367D1">
   <title>ค้นหาหอพัก — หอไหนดี</title>
-  <link rel="stylesheet" href="style.css?v=20261116-intro-handoff">
-  <link rel="stylesheet" href="catalog.css?v=20261116-room-v2">
+  <link rel="stylesheet" href="style.css?v=20261119-calm-loading">
+  <link rel="stylesheet" href="catalog.css?v=20261119-calm-loading">
+  <script src="supabase-config.js" defer></script>
   <script src="catalog-data.js" defer></script>
-  <script src="script.js?v=20261116-intro-handoff" defer></script>
+  <script src="script.js?v=20261119-calm-loading" defer></script>
   <script src="catalog-config.js" defer></script>
   <script src="catalog-api.js" defer></script>
   <script src="catalog-actions.js" defer></script>
-  <script src="catalog.js?v=20261116-motion4" defer></script>
-  <script src="supabase-config.js" defer></script>
+  <script src="catalog.js?v=20261119-range-steps" defer></script>
   <script type="module" src="supabase-auth.js"></script>
 </head>
 <body data-page="search">
   <a class="skip-link" href="#main-content">ข้ามไปยังเนื้อหา</a>
   <header id="header"></header>
   <main id="main-content" class="search-page">
-    <section class="search-heading" aria-labelledby="search-title">
-      <div class="container search-heading-copy">
-        <nav class="breadcrumb" aria-label="เส้นทางหน้า"><a href="index.html">หน้าแรก</a><span aria-hidden="true">›</span><span aria-current="page">ค้นหาหอพัก</span></nav>
-        <h1 class="page-title" id="search-title" data-reveal="up">ค้นหาหอพัก <span class="search-heading-emphasis">ใกล้มหาวิทยาลัย</span></h1>
-        <p class="page-description" data-reveal="up" data-reveal-delay="100">กรองตัวเลือกจากทำเล ราคา ประเภท และสิ่งอำนวยความสะดวก</p>
-      </div>
-    </section>
     <div class="container search-content">
     <button type="button" id="filter-toggle" class="button mobile-filter-toggle" aria-controls="filter-panel" aria-expanded="false">ปรับตัวกรอง <span aria-hidden="true">☷</span></button>
+    <button type="button" id="filter-backdrop" class="filter-backdrop" aria-label="ปิดตัวกรอง" tabindex="-1" hidden></button>
 
     <form id="filters" class="search-layout filters-closed" novalidate>
-      <aside class="filter-panel" id="filter-panel" aria-label="ตัวกรองหอพัก" data-reveal="up">
-        <h2>ตัวกรอง</h2>
+      <aside class="filter-panel" id="filter-panel" aria-label="ตัวกรองหอพัก">
+        <div class="filter-header">
+          <h2 id="filter-title">ตัวกรอง</h2>
+          <button type="button" id="filter-close" class="button text-button filter-close">ปิด</button>
+        </div>
+        <div class="filter-scroll" tabindex="0" role="region" aria-label="เงื่อนไขการค้นหา">
         <div class="filter-group">
           <label for="filter-university">มหาวิทยาลัย</label>
           <select id="filter-university" name="university">
@@ -42,11 +40,13 @@
             <option value="ku">ม.เกษตรศาสตร์ (บางเขน)</option>
           </select>
         </div>
-        <fieldset class="filter-group">
+        <fieldset class="filter-group" id="price-options" disabled>
           <legend>ช่วงราคา / เดือน</legend>
-          <div class="two-columns">
-            <input name="min" type="number" min="0" step="any" placeholder="ต่ำสุด" aria-label="ราคาต่ำสุด" aria-describedby="price-hint filter-error">
-            <input name="max" type="number" min="0" step="any" placeholder="สูงสุด" aria-label="ราคาสูงสุด" aria-describedby="price-hint filter-error">
+          <div class="range-values"><span>ต่ำสุด <strong>—</strong></span><span>สูงสุด <strong>—</strong></span></div>
+          <div class="range-slider">
+            <div class="range-track" aria-hidden="true"></div>
+            <input type="range" step="10" aria-label="ราคาต่ำสุด" aria-describedby="price-hint filter-error">
+            <input type="range" step="10" aria-label="ราคาสูงสุด" aria-describedby="price-hint filter-error">
           </div>
           <small id="price-hint" class="muted field-hint">หอที่มีราคาในช่วงงบ</small>
         </fieldset>
@@ -55,12 +55,15 @@
           <label class="choice"><input type="checkbox" name="type" value="dorm">หอพัก</label>
           <label class="choice"><input type="checkbox" name="type" value="condo">คอนโด</label>
         </fieldset>
-        <fieldset class="filter-group" id="distance-options" aria-describedby="distance-hint">
+        <fieldset class="filter-group" id="distance-options" disabled>
           <legend>ระยะทางจากมหาวิทยาลัย</legend>
-          <label class="choice"><input type="radio" name="distance" value="" checked>ทุกระยะ</label>
-          <label class="choice"><input type="radio" name="distance" value="1">ไม่เกิน 1 กม.</label>
-          <label class="choice"><input type="radio" name="distance" value="2">ไม่เกิน 2 กม.</label>
-          <small id="distance-hint" class="muted field-hint"></small>
+          <div class="range-values"><span>ใกล้สุด <strong>—</strong></span><span>ไกลสุด <strong>—</strong></span></div>
+          <div class="range-slider">
+            <div class="range-track" aria-hidden="true"></div>
+            <input type="range" step="0.01" aria-label="ระยะทางต่ำสุด" aria-describedby="distance-hint filter-error">
+            <input type="range" step="0.01" aria-label="ระยะทางสูงสุด" aria-describedby="distance-hint filter-error">
+          </div>
+          <small id="distance-hint" class="muted field-hint">เลือกมหาวิทยาลัยเพื่อใช้ตัวกรองนี้</small>
         </fieldset>
         <fieldset class="filter-group amenities-filter">
           <legend>สิ่งอำนวยความสะดวก</legend>
@@ -73,13 +76,23 @@
           <label class="choice"><input type="checkbox" name="amenity" value="gym">ฟิตเนส</label>
           <label class="choice"><input type="checkbox" name="amenity" value="keycard">คีย์การ์ด</label>
         </fieldset>
-        <p id="filter-error" class="error" role="alert" hidden></p>
+        </div>
+        <div class="filter-actions">
+        <p id="filter-error" class="error" role="alert" tabindex="-1" hidden></p>
         <button class="button primary full" type="submit">ใช้ตัวกรอง</button>
-        <a class="button text-button full reset-link" href="search.html">↺ ล้างตัวกรองทั้งหมด</a>
+        <button class="button text-button full reset-link" type="button" data-reset-filters>↺ ล้างตัวกรองทั้งหมด</button>
+        </div>
       </aside>
 
-      <section class="results-section" aria-label="ผลการค้นหา">
-        <div class="results-toolbar" data-reveal="up" data-reveal-delay="100">
+      <section class="results-section" aria-label="ผลการค้นหา" tabindex="0">
+        <section class="search-heading" aria-labelledby="search-title">
+          <div class="search-heading-copy">
+            <nav class="breadcrumb" aria-label="เส้นทางหน้า"><a href="index.html">หน้าแรก</a><span aria-hidden="true">›</span><span aria-current="page">ค้นหาหอพัก</span></nav>
+            <h1 class="page-title" id="search-title">ค้นหาหอพัก <span class="search-heading-emphasis">ใกล้มหาวิทยาลัย</span></h1>
+            <p class="page-description">กรองตัวเลือกจากทำเล ราคา ประเภท และสิ่งอำนวยความสะดวก</p>
+          </div>
+        </section>
+        <div class="results-toolbar">
           <div><h2 id="result-count" aria-live="polite">กำลังเตรียมรายการ</h2><p class="muted field-hint" id="result-context">ข้อมูลตัวอย่าง</p></div>
           <div class="results-controls">
             <label class="sr-only" for="search-query">ค้นหาชื่อหอพัก</label>
@@ -95,7 +108,7 @@
             </select>
           </div>
         </div>
-        <div id="results" class="result-list"></div>
+        <div id="results" class="result-list" data-catalog-loading></div>
       </section>
     </form>
     </div>

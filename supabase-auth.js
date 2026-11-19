@@ -1,7 +1,11 @@
 import { createClient } from 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm'
+import './member-data.js'
 
 const config = window.SUPABASE_CONFIG
 if (!config?.url || !config?.publishableKey) throw new Error('ไม่พบการตั้งค่า Supabase ใน supabase-config.js')
+
+// Keep the callback URL before the SDK consumes the OAuth response.
+const oauthCallback = new URLSearchParams(location.search).get('oauth') === '1' ? new URL(location.href) : null
 
 export const supabase = createClient(config.url, config.publishableKey, {
   auth: { persistSession: true, autoRefreshToken: true, detectSessionInUrl: true }
@@ -11,9 +15,11 @@ const $ = (selector, parent = document) => parent.querySelector(selector)
 const safeReturnPath = (value) => {
   if (!value) return 'index.html'
   try {
-    const url = new URL(value, location.origin)
+    const url = new URL(value, location.href || location.origin + location.pathname)
     if (url.origin !== location.origin) return 'index.html'
-    return url.pathname.replace(/^\//, '') + url.search + url.hash
+    const page = url.pathname.split('/').pop()
+    if (!['index.html', 'search.html', 'dorm.html', 'dormReview.html', 'writereview.html', 'profile.html', 'edit-profile.html'].includes(page)) return 'index.html'
+    return page + url.search + url.hash
   } catch { return 'index.html' }
 }
 const getReturnTo = () => safeReturnPath(new URLSearchParams(location.search).get('returnTo'))
@@ -81,17 +87,15 @@ export async function updateProfile(values) {
   const user = await requireAuth()
   if (!user) return null
   const payload = {
-    id: user.id,
     display_name: String(values.display_name || '').trim(),
     username: String(values.username || '').trim().toLowerCase(),
-    university: values.university || null,
-    status: values.status || 'student',
-    updated_at: new Date().toISOString()
+    university_id: values.university || null,
+    status: values.status || 'student'
   }
   if (!payload.display_name || payload.display_name.length > 80) throw new Error('ชื่อที่แสดงต้องมี 1–80 ตัวอักษร')
   if (!/^[a-z0-9_]{3,30}$/.test(payload.username)) throw new Error('ชื่อผู้ใช้ต้องเป็น a-z, 0-9 หรือ _ จำนวน 3–30 ตัว')
   if (!['student', 'general'].includes(payload.status)) throw new Error('กรุณาเลือกสถานะที่ถูกต้อง')
-  const { data, error } = await supabase.from('profiles').upsert(payload).select().single()
+  const { data, error } = await supabase.from('profiles').update(payload).eq('id', user.id).select().single()
   if (error) throw error
   return data
 }
@@ -107,12 +111,16 @@ export async function uploadAvatar(file) {
   const { error: uploadError } = await supabase.storage.from('avatars').upload(path, file, { upsert: true, contentType: file.type })
   if (uploadError) throw uploadError
   const { data } = supabase.storage.from('avatars').getPublicUrl(path)
-  const { error: updateError } = await supabase.from('profiles').update({ avatar_url: data.publicUrl, updated_at: new Date().toISOString() }).eq('id', user.id)
+  const { error: updateError } = await supabase.from('profiles').update({ avatar_url: data.publicUrl }).eq('id', user.id)
   if (updateError) throw updateError
   return data.publicUrl
 }
 
 window.HornaideeAuth = Object.freeze({ supabase, getCurrentUser, requireAuth, signOut, getProfile, updateProfile, uploadAvatar })
+const app = window.Hornaidee ||= {}
+Object.assign(app.integrations ||= {}, app.createMemberData(supabase, getCurrentUser))
+app.resolveAuthReady?.(window.HornaideeAuth)
+document.dispatchEvent(new Event('hornaidee:auth-ready'))
 
 async function renderHeaderAuth() {
   const actions = $('.header-actions')
@@ -144,9 +152,9 @@ async function renderHeaderAuth() {
     login.textContent = 'เข้าสู่ระบบ'
     const avatar = $('.header-avatar', actions)
     if (avatar) {
-      avatar.setAttribute('aria-label', 'โปรไฟล์ตัวอย่าง')
-      avatar.title = 'ดูโปรไฟล์ตัวอย่าง'
-      avatar.innerHTML = '<span aria-hidden="true">อพ</span>'
+      avatar.setAttribute('aria-label', 'เข้าสู่ระบบเพื่อดูโปรไฟล์')
+      avatar.title = 'เข้าสู่ระบบเพื่อดูโปรไฟล์'
+      avatar.innerHTML = '<span aria-hidden="true">คุณ</span>'
     }
   }
 }
@@ -169,7 +177,7 @@ async function handleRegister(form) {
     email: values.email.trim(), password: values.password,
     options: { emailRedirectTo: `${location.origin}/login.html?returnTo=${encodeURIComponent(getReturnTo())}`, data: {
       username: values.username.trim().toLowerCase(), display_name: values.username.trim(),
-      university: values.university || null, status: values.status || 'student'
+      university_id: values.university || null, status: values.status || 'student'
     } }
   })
   if (error) throw error
@@ -178,7 +186,7 @@ async function handleRegister(form) {
 }
 async function handleProfile(form) {
   const values = Object.fromEntries(new FormData(form))
-  await updateProfile({ ...values, display_name: values.display })
+  if (!await updateProfile({ ...values, display_name: values.display })) return
   showStatus(form, 'บันทึกข้อมูลโปรไฟล์เรียบร้อยแล้ว', 'success')
 }
 
@@ -190,6 +198,70 @@ function preserveReturnToLinks() {
   const loginLink = $('a[href="login.html"]')
   if (registerLink) registerLink.href = `register.html?${target}`
   if (loginLink) loginLink.href = `login.html?${target}`
+}
+
+async function completeOAuthLogin(group) {
+  const returnTo = getReturnTo()
+  const query = oauthCallback.searchParams
+  const fragment = new URLSearchParams(oauthCallback.hash.slice(1))
+  const failed = [query, fragment].some(params => params.has('error') || params.has('error_code'))
+  if (!failed && (fragment.has('access_token') || query.has('code'))) {
+    try {
+      const { data, error } = await supabase.auth.getSession()
+      if (data.session && !error) {
+        location.replace(returnTo)
+        return
+      }
+    } catch {
+      // Show the same retry message when the SDK cannot restore the session.
+    }
+  }
+  const loginUrl = new URL('login.html', location.href)
+  loginUrl.searchParams.set('returnTo', returnTo)
+  history.replaceState(history.state, '', loginUrl)
+  showStatus(group, 'เข้าสู่ระบบผ่านบัญชีอื่นไม่สำเร็จหรือถูกยกเลิก กรุณาลองอีกครั้งหรือใช้อีเมล', 'error')
+}
+
+function initOAuthButtons() {
+  const group = $('[data-auth-social]')
+  if (!group) return
+  const form = group.closest('form')
+  const buttons = [...group.querySelectorAll('[data-oauth-provider]')]
+  for (const button of buttons) {
+    button.addEventListener('click', async () => {
+      if (form.dataset.authBusy === 'true') return
+      const provider = button.dataset.oauthProvider
+      const name = button.textContent
+      $('.form-status', group).hidden = true
+      for (const option of buttons) option.disabled = true
+      button.textContent = 'กำลังเชื่อมต่อ…'
+      try {
+        const response = await fetch(new URL('/auth/v1/settings', config.url), {
+          headers: { apikey: config.publishableKey },
+          signal: AbortSignal.timeout(8000)
+        })
+        if (!response.ok) throw new Error('โหลดการตั้งค่าการเข้าสู่ระบบไม่สำเร็จ')
+        const { external } = await response.json()
+        if (external?.[provider] !== true) {
+          showStatus(group, `ยังไม่เปิดใช้งานการเข้าสู่ระบบด้วย ${name} กรุณาใช้อีเมล`)
+          return
+        }
+        if (form.dataset.authBusy === 'true') return
+        const redirectTo = new URL('login.html', location.href)
+        redirectTo.searchParams.set('oauth', '1')
+        redirectTo.searchParams.set('returnTo', getReturnTo())
+        const { error } = await supabase.auth.signInWithOAuth({ provider, options: { redirectTo: redirectTo.href } })
+        if (error) throw error
+      } catch {
+        showStatus(group, `เริ่มเข้าสู่ระบบด้วย ${name} ไม่สำเร็จ กรุณาลองอีกครั้งหรือใช้อีเมล`, 'error')
+      } finally {
+        button.textContent = name
+        for (const option of buttons) option.disabled = false
+      }
+    })
+    button.disabled = false
+  }
+  if (oauthCallback && form.dataset.auth === 'login') void completeOAuthLogin(group)
 }
 
 function bindAuthForms() {
@@ -225,27 +297,44 @@ async function initProfilePage() {
   const user = await requireAuth()
   if (!user) return
   const form = $('form[data-auth="profile"]')
+  const avatar = $('#profile-avatar')
   try {
     const profile = await getProfile(user.id)
+    if (!profile) throw new Error('ไม่พบข้อมูลสมาชิก กรุณาลองเข้าสู่ระบบอีกครั้ง')
     if (profile) {
-      for (const [name, value] of Object.entries({ display: profile.display_name, username: profile.username, university: profile.university || '', status: profile.status || 'student' })) {
+      for (const [name, value] of Object.entries({ display: profile.display_name, username: profile.username, university: profile.university_id || '', status: profile.status || 'student' })) {
         const field = $(`[name="${name}"]`, form)
         if (field && value != null) field.value = value
       }
     }
     const email = $('[name="email"]', form)
     if (email) email.value = user.email || ''
-    const avatar = $('#profile-avatar')
-    if (avatar && profile?.avatar_url) avatar.innerHTML = `<img src="${escapeHtml(profile.avatar_url)}" alt="รูปโปรไฟล์" class="profile-avatar-image">`
-  } catch (error) { showStatus(form, thaiError(error), 'error') }
+    if (avatar) {
+      avatar.textContent = profile.display_name?.slice(0, 2) || '—'
+      if (profile.avatar_url) avatar.innerHTML = `<img src="${escapeHtml(profile.avatar_url)}" alt="รูปโปรไฟล์" class="profile-avatar-image">`
+    }
+  } catch (error) { showStatus(form, thaiError(error), 'error'); throw error }
   const upload = $('#avatar-file')
-  upload?.addEventListener('change', async () => {
-    if (!upload.files?.[0]) return
+  const uploadButton = $('[data-upload-avatar]')
+  const photo = $('#edit-profile-photo')
+  if (!uploadButton || !upload || !photo || !avatar) return
+  uploadButton.disabled = false
+  uploadButton.addEventListener('click', () => upload.click())
+  upload.addEventListener('change', async () => {
+    const file = upload.files?.[0]
+    if (!file || uploadButton.disabled) return
+    uploadButton.disabled = true
+    showStatus(photo, 'กำลังอัปโหลดรูปโปรไฟล์…')
     try {
-      const url = await uploadAvatar(upload.files[0])
-      $('#profile-avatar').innerHTML = `<img src="${escapeHtml(url)}" alt="รูปโปรไฟล์" class="profile-avatar-image">`
-      showStatus(form, 'อัปโหลดรูปโปรไฟล์เรียบร้อยแล้ว', 'success')
-    } catch (error) { showStatus(form, thaiError(error), 'error') }
+      const url = await uploadAvatar(file)
+      if (!url) return
+      avatar.innerHTML = `<img src="${escapeHtml(url)}" alt="รูปโปรไฟล์" class="profile-avatar-image">`
+      showStatus(photo, 'อัปโหลดรูปโปรไฟล์เรียบร้อยแล้ว', 'success')
+    } catch (error) { showStatus(photo, thaiError(error), 'error') }
+    finally {
+      uploadButton.disabled = false
+      upload.value = ''
+    }
   })
 }
 
@@ -256,8 +345,29 @@ document.addEventListener('click', async event => {
   try { await signOut() } catch (error) { button.disabled = false; alert(thaiError(error)) }
 })
 
-bindAuthForms()
+async function initAuthForms() {
+  const forms = [...document.querySelectorAll('form[data-auth]')]
+  for (const form of forms) setBusy(form, true, 'กำลังโหลด…')
+  const selects = [...document.querySelectorAll('form[data-auth] select[name="university"]')]
+  if (selects.length) {
+    const { data, error } = await supabase.from('universities').select('id,name').order('name')
+    if (error) {
+      for (const select of selects) {
+        select.innerHTML = '<option value="">ไม่ระบุ</option>'
+        showStatus(select.closest('form'), 'โหลดรายชื่อมหาวิทยาลัยไม่สำเร็จ กรุณาโหลดหน้าอีกครั้ง', 'error')
+      }
+      return
+    }
+    app.universities = data
+    for (const select of selects) select.innerHTML = '<option value="">ไม่ระบุ</option>' + data.map(u => `<option value="${escapeHtml(u.id)}">${escapeHtml(u.name)}</option>`).join('')
+  }
+  bindAuthForms()
+  await initProfilePage()
+  for (const form of forms) setBusy(form, false)
+}
+initAuthForms().catch(console.error)
 preserveReturnToLinks()
+initOAuthButtons()
 renderHeaderAuth().catch(console.error)
-initProfilePage().catch(error => console.error(error))
-supabase.auth.onAuthStateChange(() => renderHeaderAuth().catch(console.error))
+// Avoid SDK calls while the auth-state callback holds the session lock.
+supabase.auth.onAuthStateChange(() => setTimeout(() => renderHeaderAuth().catch(console.error), 0))

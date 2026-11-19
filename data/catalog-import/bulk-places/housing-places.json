@@ -1,0 +1,2531 @@
+{
+  "snapshot": "C:\\Users\\User\\Documents\\ChatGPT\\WebPro\\data\\catalog-import\\collected\\2026-11-18\\osm-candidates.json",
+  "input": 267,
+  "places": 47,
+  "by_university": {
+    "kmutt": 3,
+    "ku": 44
+  },
+  "merged_objects": 19,
+  "rejected": 198,
+  "note": "Prepared SQL; not proof of database import. No prices, photos or rental availability are inferred.",
+  "license": "https://www.openstreetmap.org/copyright",
+  "listings": [
+    {
+      "id": "osm-node-891268834",
+      "name": "บ้านชูวิเชียร",
+      "name_key": "บ้านชูวิเชียร",
+      "university_id": "ku",
+      "latitude": 13.8393937,
+      "longitude": 100.5696712,
+      "distance_km": 0.886,
+      "address": null,
+      "source_url": "https://www.openstreetmap.org/node/891268834",
+      "observed_at": "2026-11-17T17:31:23.400Z",
+      "source_metadata": {
+        "objects": [
+          {
+            "id": "osm-node-891268834",
+            "name": "บ้านชูวิเชียร",
+            "url": "https://www.openstreetmap.org/node/891268834",
+            "already_in_catalog": false
+          }
+        ],
+        "location_kind": "mapped_node",
+        "source_timestamp": "2026-11-17T17:30:03Z",
+        "attribution": "© OpenStreetMap contributors",
+        "license": "ODbL-1.0",
+        "distance_basis": "straight_line_to_campus_reference",
+        "rental_confirmed": false,
+        "price_known": false,
+        "note": "สถานที่จากแผนที่ ยังไม่ยืนยันการให้เช่า ค่าเช่า หรือห้องว่าง ระยะทางเป็นเส้นตรงถึงจุดอ้างอิงมหาวิทยาลัย ไม่ใช่เส้นทางเดินทาง"
+      }
+    },
+    {
+      "id": "osm-node-1374621701",
+      "name": "ตึกพักชายที่ ๑๒ มหาวิทยาลัยเกษตรศาสตร์",
+      "name_key": "ตึกพักชายที่ ๑๒ มหาวิทยาลัยเกษตรศาสตร์",
+      "university_id": "ku",
+      "latitude": 13.847647,
+      "longitude": 100.5680738,
+      "distance_km": 0.423,
+      "address": null,
+      "source_url": "https://www.openstreetmap.org/node/1374621701",
+      "observed_at": "2026-11-17T17:31:23.400Z",
+      "source_metadata": {
+        "objects": [
+          {
+            "id": "osm-node-1374621701",
+            "name": "ตึกพักชายที่ ๑๒ มหาวิทยาลัยเกษตรศาสตร์",
+            "url": "https://www.openstreetmap.org/node/1374621701",
+            "already_in_catalog": false
+          }
+        ],
+        "location_kind": "mapped_node",
+        "source_timestamp": "2026-11-17T17:30:03Z",
+        "attribution": "© OpenStreetMap contributors",
+        "license": "ODbL-1.0",
+        "distance_basis": "straight_line_to_campus_reference",
+        "rental_confirmed": false,
+        "price_known": false,
+        "note": "สถานที่จากแผนที่ ยังไม่ยืนยันการให้เช่า ค่าเช่า หรือห้องว่าง ระยะทางเป็นเส้นตรงถึงจุดอ้างอิงมหาวิทยาลัย ไม่ใช่เส้นทางเดินทาง"
+      }
+    },
+    {
+      "id": "osm-node-1379003946",
+      "name": "หอพักหญิงมหาหงส์",
+      "name_key": "หอพักหญิงมหาหงส์",
+      "university_id": "ku",
+      "latitude": 13.8486816,
+      "longitude": 100.5646805,
+      "distance_km": 0.805,
+      "address": null,
+      "source_url": "https://www.openstreetmap.org/node/1379003946",
+      "observed_at": "2026-11-17T17:31:23.400Z",
+      "source_metadata": {
+        "objects": [
+          {
+            "id": "osm-node-1379003946",
+            "name": "หอพักหญิงมหาหงส์",
+            "url": "https://www.openstreetmap.org/node/1379003946",
+            "already_in_catalog": false
+          }
+        ],
+        "location_kind": "mapped_node",
+        "source_timestamp": "2026-11-17T17:30:03Z",
+        "attribution": "© OpenStreetMap contributors",
+        "license": "ODbL-1.0",
+        "distance_basis": "straight_line_to_campus_reference",
+        "rental_confirmed": false,
+        "price_known": false,
+        "note": "สถานที่จากแผนที่ ยังไม่ยืนยันการให้เช่า ค่าเช่า หรือห้องว่าง ระยะทางเป็นเส้นตรงถึงจุดอ้างอิงมหาวิทยาลัย ไม่ใช่เส้นทางเดินทาง"
+      }
+    },
+    {
+      "id": "osm-node-1597519189",
+      "name": "พอพักหญิงพุทธรักษา",
+      "name_key": "พอพักหญิงพุทธรักษา",
+      "university_id": "ku",
+      "latitude": 13.8483006,
+      "longitude": 100.5651756,
+      "distance_km": 0.744,
+      "address": null,
+      "source_url": "https://www.openstreetmap.org/node/1597519189",
+      "observed_at": "2026-11-17T17:31:23.400Z",
+      "source_metadata": {
+        "objects": [
+          {
+            "id": "osm-node-1597519189",
+            "name": "พอพักหญิงพุทธรักษา",
+            "url": "https://www.openstreetmap.org/node/1597519189",
+            "already_in_catalog": false
+          }
+        ],
+        "location_kind": "mapped_node",
+        "source_timestamp": "2026-11-17T17:30:03Z",
+        "attribution": "© OpenStreetMap contributors",
+        "license": "ODbL-1.0",
+        "distance_basis": "straight_line_to_campus_reference",
+        "rental_confirmed": false,
+        "price_known": false,
+        "note": "สถานที่จากแผนที่ ยังไม่ยืนยันการให้เช่า ค่าเช่า หรือห้องว่าง ระยะทางเป็นเส้นตรงถึงจุดอ้างอิงมหาวิทยาลัย ไม่ใช่เส้นทางเดินทาง"
+      }
+    },
+    {
+      "id": "osm-node-1597521376",
+      "name": "หอพักหญิงราชาวดี",
+      "name_key": "หอพักหญิงราชาวดี",
+      "university_id": "ku",
+      "latitude": 13.8480142,
+      "longitude": 100.5649932,
+      "distance_km": 0.758,
+      "address": null,
+      "source_url": "https://www.openstreetmap.org/node/1597521376",
+      "observed_at": "2026-11-17T17:31:23.400Z",
+      "source_metadata": {
+        "objects": [
+          {
+            "id": "osm-node-1597521376",
+            "name": "หอพักหญิงราชาวดี",
+            "url": "https://www.openstreetmap.org/node/1597521376",
+            "already_in_catalog": false
+          }
+        ],
+        "location_kind": "mapped_node",
+        "source_timestamp": "2026-11-17T17:30:03Z",
+        "attribution": "© OpenStreetMap contributors",
+        "license": "ODbL-1.0",
+        "distance_basis": "straight_line_to_campus_reference",
+        "rental_confirmed": false,
+        "price_known": false,
+        "note": "สถานที่จากแผนที่ ยังไม่ยืนยันการให้เช่า ค่าเช่า หรือห้องว่าง ระยะทางเป็นเส้นตรงถึงจุดอ้างอิงมหาวิทยาลัย ไม่ใช่เส้นทางเดินทาง"
+      }
+    },
+    {
+      "id": "osm-node-1597521875",
+      "name": "หอพักหญิงคัทลียา",
+      "name_key": "หอพักหญิงคัทลียา",
+      "university_id": "ku",
+      "latitude": 13.848686,
+      "longitude": 100.5644836,
+      "distance_km": 0.826,
+      "address": null,
+      "source_url": "https://www.openstreetmap.org/node/1597521875",
+      "observed_at": "2026-11-17T17:31:23.400Z",
+      "source_metadata": {
+        "objects": [
+          {
+            "id": "osm-node-1597521875",
+            "name": "หอพักหญิงคัทลียา",
+            "url": "https://www.openstreetmap.org/node/1597521875",
+            "already_in_catalog": false
+          }
+        ],
+        "location_kind": "mapped_node",
+        "source_timestamp": "2026-11-17T17:30:03Z",
+        "attribution": "© OpenStreetMap contributors",
+        "license": "ODbL-1.0",
+        "distance_basis": "straight_line_to_campus_reference",
+        "rental_confirmed": false,
+        "price_known": false,
+        "note": "สถานที่จากแผนที่ ยังไม่ยืนยันการให้เช่า ค่าเช่า หรือห้องว่าง ระยะทางเป็นเส้นตรงถึงจุดอ้างอิงมหาวิทยาลัย ไม่ใช่เส้นทางเดินทาง"
+      }
+    },
+    {
+      "id": "osm-node-1597522188",
+      "name": "หอพักหญิงขจรรัตน์",
+      "name_key": "หอพักหญิงขจรรัตน์",
+      "university_id": "ku",
+      "latitude": 13.8483787,
+      "longitude": 100.5643173,
+      "distance_km": 0.836,
+      "address": null,
+      "source_url": "https://www.openstreetmap.org/node/1597522188",
+      "observed_at": "2026-11-17T17:31:23.400Z",
+      "source_metadata": {
+        "objects": [
+          {
+            "id": "osm-node-1597522188",
+            "name": "หอพักหญิงขจรรัตน์",
+            "url": "https://www.openstreetmap.org/node/1597522188",
+            "already_in_catalog": false
+          }
+        ],
+        "location_kind": "mapped_node",
+        "source_timestamp": "2026-11-17T17:30:03Z",
+        "attribution": "© OpenStreetMap contributors",
+        "license": "ODbL-1.0",
+        "distance_basis": "straight_line_to_campus_reference",
+        "rental_confirmed": false,
+        "price_known": false,
+        "note": "สถานที่จากแผนที่ ยังไม่ยืนยันการให้เช่า ค่าเช่า หรือห้องว่าง ระยะทางเป็นเส้นตรงถึงจุดอ้างอิงมหาวิทยาลัย ไม่ใช่เส้นทางเดินทาง"
+      }
+    },
+    {
+      "id": "osm-node-7085423845",
+      "name": "อาคารเสรีไตรรัตน์",
+      "name_key": "อาคารเสรีไตรรัตน์",
+      "university_id": "ku",
+      "latitude": 13.8501722,
+      "longitude": 100.5654508,
+      "distance_km": 0.782,
+      "address": null,
+      "source_url": "https://www.openstreetmap.org/node/7085423845",
+      "observed_at": "2026-11-17T17:31:23.400Z",
+      "source_metadata": {
+        "objects": [
+          {
+            "id": "osm-node-7085423845",
+            "name": "อาคารเสรีไตรรัตน์",
+            "url": "https://www.openstreetmap.org/node/7085423845",
+            "already_in_catalog": false
+          }
+        ],
+        "location_kind": "mapped_node",
+        "source_timestamp": "2026-11-17T17:30:03Z",
+        "attribution": "© OpenStreetMap contributors",
+        "license": "ODbL-1.0",
+        "distance_basis": "straight_line_to_campus_reference",
+        "rental_confirmed": false,
+        "price_known": false,
+        "note": "สถานที่จากแผนที่ ยังไม่ยืนยันการให้เช่า ค่าเช่า หรือห้องว่าง ระยะทางเป็นเส้นตรงถึงจุดอ้างอิงมหาวิทยาลัย ไม่ใช่เส้นทางเดินทาง"
+      }
+    },
+    {
+      "id": "osm-node-7085423846",
+      "name": "อาคารอวบเหมะรัชตะ",
+      "name_key": "อาคารอวบเหมะรัชตะ",
+      "university_id": "ku",
+      "latitude": 13.8496727,
+      "longitude": 100.5652374,
+      "distance_km": 0.78,
+      "address": null,
+      "source_url": "https://www.openstreetmap.org/node/7085423846",
+      "observed_at": "2026-11-17T17:31:23.400Z",
+      "source_metadata": {
+        "objects": [
+          {
+            "id": "osm-node-7085423846",
+            "name": "อาคารอวบเหมะรัชตะ",
+            "url": "https://www.openstreetmap.org/node/7085423846",
+            "already_in_catalog": false
+          }
+        ],
+        "location_kind": "mapped_node",
+        "source_timestamp": "2026-11-17T17:30:03Z",
+        "attribution": "© OpenStreetMap contributors",
+        "license": "ODbL-1.0",
+        "distance_basis": "straight_line_to_campus_reference",
+        "rental_confirmed": false,
+        "price_known": false,
+        "note": "สถานที่จากแผนที่ ยังไม่ยืนยันการให้เช่า ค่าเช่า หรือห้องว่าง ระยะทางเป็นเส้นตรงถึงจุดอ้างอิงมหาวิทยาลัย ไม่ใช่เส้นทางเดินทาง"
+      }
+    },
+    {
+      "id": "osm-node-7085928737",
+      "name": "หอพักนิสิตหญิง",
+      "name_key": "หอพักนิสิตหญิง",
+      "university_id": "ku",
+      "latitude": 13.8490019,
+      "longitude": 100.5641266,
+      "distance_km": 0.871,
+      "address": null,
+      "source_url": "https://www.openstreetmap.org/node/7085928737",
+      "observed_at": "2026-11-17T17:31:23.400Z",
+      "source_metadata": {
+        "objects": [
+          {
+            "id": "osm-node-7085928737",
+            "name": "หอพักนิสิตหญิง",
+            "url": "https://www.openstreetmap.org/node/7085928737",
+            "already_in_catalog": false
+          }
+        ],
+        "location_kind": "mapped_node",
+        "source_timestamp": "2026-11-17T17:30:03Z",
+        "attribution": "© OpenStreetMap contributors",
+        "license": "ODbL-1.0",
+        "distance_basis": "straight_line_to_campus_reference",
+        "rental_confirmed": false,
+        "price_known": false,
+        "note": "สถานที่จากแผนที่ ยังไม่ยืนยันการให้เช่า ค่าเช่า หรือห้องว่าง ระยะทางเป็นเส้นตรงถึงจุดอ้างอิงมหาวิทยาลัย ไม่ใช่เส้นทางเดินทาง"
+      }
+    },
+    {
+      "id": "osm-way-75498135",
+      "name": "เกษตรวิลล่า",
+      "name_key": "เกษตรวิลล่า",
+      "university_id": "ku",
+      "latitude": 13.8412581,
+      "longitude": 100.5714495,
+      "distance_km": 0.646,
+      "address": null,
+      "source_url": "https://www.openstreetmap.org/way/75498135",
+      "observed_at": "2026-11-17T17:31:23.400Z",
+      "source_metadata": {
+        "objects": [
+          {
+            "id": "osm-way-75498135",
+            "name": "เกษตรวิลล่า",
+            "url": "https://www.openstreetmap.org/way/75498135",
+            "already_in_catalog": false
+          }
+        ],
+        "location_kind": "geometry_bbox_center",
+        "source_timestamp": "2026-11-17T17:30:03Z",
+        "attribution": "© OpenStreetMap contributors",
+        "license": "ODbL-1.0",
+        "distance_basis": "straight_line_to_campus_reference",
+        "rental_confirmed": false,
+        "price_known": false,
+        "note": "สถานที่จากแผนที่ ยังไม่ยืนยันการให้เช่า ค่าเช่า หรือห้องว่าง ระยะทางเป็นเส้นตรงถึงจุดอ้างอิงมหาวิทยาลัย ไม่ใช่เส้นทางเดินทาง"
+      }
+    },
+    {
+      "id": "osm-way-123190664",
+      "name": "ตึกพักหญิงชวนชม",
+      "name_key": "ตึกพักหญิงชวนชม",
+      "university_id": "ku",
+      "latitude": 13.8491322,
+      "longitude": 100.5637154,
+      "distance_km": 0.918,
+      "address": null,
+      "source_url": "https://www.openstreetmap.org/way/123190664",
+      "observed_at": "2026-11-17T17:31:23.400Z",
+      "source_metadata": {
+        "objects": [
+          {
+            "id": "osm-way-123190664",
+            "name": "ตึกพักหญิงชวนชม",
+            "url": "https://www.openstreetmap.org/way/123190664",
+            "already_in_catalog": false
+          }
+        ],
+        "location_kind": "geometry_bbox_center",
+        "source_timestamp": "2026-11-17T17:30:03Z",
+        "attribution": "© OpenStreetMap contributors",
+        "license": "ODbL-1.0",
+        "distance_basis": "straight_line_to_campus_reference",
+        "rental_confirmed": false,
+        "price_known": false,
+        "note": "สถานที่จากแผนที่ ยังไม่ยืนยันการให้เช่า ค่าเช่า หรือห้องว่าง ระยะทางเป็นเส้นตรงถึงจุดอ้างอิงมหาวิทยาลัย ไม่ใช่เส้นทางเดินทาง"
+      }
+    },
+    {
+      "id": "osm-way-123190665",
+      "name": "ตึกพักหญิงชงโค",
+      "name_key": "ตึกพักหญิงชงโค",
+      "university_id": "ku",
+      "latitude": 13.8486662,
+      "longitude": 100.5634304,
+      "distance_km": 0.936,
+      "address": null,
+      "source_url": "https://www.openstreetmap.org/way/123190665",
+      "observed_at": "2026-11-17T17:31:23.400Z",
+      "source_metadata": {
+        "objects": [
+          {
+            "id": "osm-way-123190665",
+            "name": "ตึกพักหญิงชงโค",
+            "url": "https://www.openstreetmap.org/way/123190665",
+            "already_in_catalog": false
+          }
+        ],
+        "location_kind": "geometry_bbox_center",
+        "source_timestamp": "2026-11-17T17:30:03Z",
+        "attribution": "© OpenStreetMap contributors",
+        "license": "ODbL-1.0",
+        "distance_basis": "straight_line_to_campus_reference",
+        "rental_confirmed": false,
+        "price_known": false,
+        "note": "สถานที่จากแผนที่ ยังไม่ยืนยันการให้เช่า ค่าเช่า หรือห้องว่าง ระยะทางเป็นเส้นตรงถึงจุดอ้างอิงมหาวิทยาลัย ไม่ใช่เส้นทางเดินทาง"
+      }
+    },
+    {
+      "id": "osm-way-146461575",
+      "name": "44 Places Apartment",
+      "name_key": "44 places apartment",
+      "university_id": "ku",
+      "latitude": 13.8474173,
+      "longitude": 100.5850629,
+      "distance_km": 1.417,
+      "address": null,
+      "source_url": "https://www.openstreetmap.org/way/146461575",
+      "observed_at": "2026-11-17T17:31:23.400Z",
+      "source_metadata": {
+        "objects": [
+          {
+            "id": "osm-way-146461575",
+            "name": "44 Places Apartment",
+            "url": "https://www.openstreetmap.org/way/146461575",
+            "already_in_catalog": false
+          }
+        ],
+        "location_kind": "geometry_bbox_center",
+        "source_timestamp": "2026-11-17T17:30:03Z",
+        "attribution": "© OpenStreetMap contributors",
+        "license": "ODbL-1.0",
+        "distance_basis": "straight_line_to_campus_reference",
+        "rental_confirmed": false,
+        "price_known": false,
+        "note": "สถานที่จากแผนที่ ยังไม่ยืนยันการให้เช่า ค่าเช่า หรือห้องว่าง ระยะทางเป็นเส้นตรงถึงจุดอ้างอิงมหาวิทยาลัย ไม่ใช่เส้นทางเดินทาง"
+      }
+    },
+    {
+      "id": "osm-way-157213435",
+      "name": "Bridge Phaholyothin 37",
+      "name_key": "bridge phaholyothin 37",
+      "university_id": "ku",
+      "latitude": 13.8329573,
+      "longitude": 100.5701581,
+      "distance_km": 1.579,
+      "address": null,
+      "source_url": "https://www.openstreetmap.org/way/157213435",
+      "observed_at": "2026-11-17T17:31:23.400Z",
+      "source_metadata": {
+        "objects": [
+          {
+            "id": "osm-way-157213435",
+            "name": "Bridge Phaholyothin 37",
+            "url": "https://www.openstreetmap.org/way/157213435",
+            "already_in_catalog": false
+          },
+          {
+            "id": "osm-way-157213476",
+            "name": "Bridge Phaholyothin 37",
+            "url": "https://www.openstreetmap.org/way/157213476",
+            "already_in_catalog": false
+          }
+        ],
+        "location_kind": "geometry_bbox_center",
+        "source_timestamp": "2026-11-17T17:30:03Z",
+        "attribution": "© OpenStreetMap contributors",
+        "license": "ODbL-1.0",
+        "distance_basis": "straight_line_to_campus_reference",
+        "rental_confirmed": false,
+        "price_known": false,
+        "note": "สถานที่จากแผนที่ ยังไม่ยืนยันการให้เช่า ค่าเช่า หรือห้องว่าง ระยะทางเป็นเส้นตรงถึงจุดอ้างอิงมหาวิทยาลัย ไม่ใช่เส้นทางเดินทาง"
+      }
+    },
+    {
+      "id": "osm-way-194327363",
+      "name": "North Park Place",
+      "name_key": "north park place",
+      "university_id": "ku",
+      "latitude": 13.8738219,
+      "longitude": 100.5644059,
+      "distance_km": 3.086,
+      "address": null,
+      "source_url": "https://www.openstreetmap.org/way/194327363",
+      "observed_at": "2026-11-17T17:31:23.400Z",
+      "source_metadata": {
+        "objects": [
+          {
+            "id": "osm-way-194327363",
+            "name": "North Park Place",
+            "url": "https://www.openstreetmap.org/way/194327363",
+            "already_in_catalog": false
+          }
+        ],
+        "location_kind": "geometry_bbox_center",
+        "source_timestamp": "2026-11-17T17:30:03Z",
+        "attribution": "© OpenStreetMap contributors",
+        "license": "ODbL-1.0",
+        "distance_basis": "straight_line_to_campus_reference",
+        "rental_confirmed": false,
+        "price_known": false,
+        "note": "สถานที่จากแผนที่ ยังไม่ยืนยันการให้เช่า ค่าเช่า หรือห้องว่าง ระยะทางเป็นเส้นตรงถึงจุดอ้างอิงมหาวิทยาลัย ไม่ใช่เส้นทางเดินทาง"
+      }
+    },
+    {
+      "id": "osm-way-259378886",
+      "name": "ผึ้งหลวงอพาร์ทเม้นท์",
+      "name_key": "ผึ้งหลวงอพาร์ทเม้นท์",
+      "university_id": "ku",
+      "latitude": 13.8379657,
+      "longitude": 100.5759029,
+      "distance_km": 1.097,
+      "address": null,
+      "source_url": "https://www.openstreetmap.org/way/259378886",
+      "observed_at": "2026-11-17T17:31:23.400Z",
+      "source_metadata": {
+        "objects": [
+          {
+            "id": "osm-way-259378886",
+            "name": "ผึ้งหลวงอพาร์ทเม้นท์",
+            "url": "https://www.openstreetmap.org/way/259378886",
+            "already_in_catalog": false
+          }
+        ],
+        "location_kind": "geometry_bbox_center",
+        "source_timestamp": "2026-11-17T17:30:03Z",
+        "attribution": "© OpenStreetMap contributors",
+        "license": "ODbL-1.0",
+        "distance_basis": "straight_line_to_campus_reference",
+        "rental_confirmed": false,
+        "price_known": false,
+        "note": "สถานที่จากแผนที่ ยังไม่ยืนยันการให้เช่า ค่าเช่า หรือห้องว่าง ระยะทางเป็นเส้นตรงถึงจุดอ้างอิงมหาวิทยาลัย ไม่ใช่เส้นทางเดินทาง"
+      }
+    },
+    {
+      "id": "osm-way-397531170",
+      "name": "Twintown Mansion 1",
+      "name_key": "twintown mansion 1",
+      "university_id": "ku",
+      "latitude": 13.8472451,
+      "longitude": 100.5790853,
+      "distance_km": 0.772,
+      "address": null,
+      "source_url": "https://www.openstreetmap.org/way/397531170",
+      "observed_at": "2026-11-17T17:31:23.400Z",
+      "source_metadata": {
+        "objects": [
+          {
+            "id": "osm-way-397531170",
+            "name": "Twintown Mansion 1",
+            "url": "https://www.openstreetmap.org/way/397531170",
+            "already_in_catalog": false
+          }
+        ],
+        "location_kind": "geometry_bbox_center",
+        "source_timestamp": "2026-11-17T17:30:03Z",
+        "attribution": "© OpenStreetMap contributors",
+        "license": "ODbL-1.0",
+        "distance_basis": "straight_line_to_campus_reference",
+        "rental_confirmed": false,
+        "price_known": false,
+        "note": "สถานที่จากแผนที่ ยังไม่ยืนยันการให้เช่า ค่าเช่า หรือห้องว่าง ระยะทางเป็นเส้นตรงถึงจุดอ้างอิงมหาวิทยาลัย ไม่ใช่เส้นทางเดินทาง"
+      }
+    },
+    {
+      "id": "osm-way-397531171",
+      "name": "Twintown Mansion 2",
+      "name_key": "twintown mansion 2",
+      "university_id": "ku",
+      "latitude": 13.8472018,
+      "longitude": 100.5788763,
+      "distance_km": 0.749,
+      "address": null,
+      "source_url": "https://www.openstreetmap.org/way/397531171",
+      "observed_at": "2026-11-17T17:31:23.400Z",
+      "source_metadata": {
+        "objects": [
+          {
+            "id": "osm-way-397531171",
+            "name": "Twintown Mansion 2",
+            "url": "https://www.openstreetmap.org/way/397531171",
+            "already_in_catalog": false
+          }
+        ],
+        "location_kind": "geometry_bbox_center",
+        "source_timestamp": "2026-11-17T17:30:03Z",
+        "attribution": "© OpenStreetMap contributors",
+        "license": "ODbL-1.0",
+        "distance_basis": "straight_line_to_campus_reference",
+        "rental_confirmed": false,
+        "price_known": false,
+        "note": "สถานที่จากแผนที่ ยังไม่ยืนยันการให้เช่า ค่าเช่า หรือห้องว่าง ระยะทางเป็นเส้นตรงถึงจุดอ้างอิงมหาวิทยาลัย ไม่ใช่เส้นทางเดินทาง"
+      }
+    },
+    {
+      "id": "osm-way-403104546",
+      "name": "VRS Apartment",
+      "name_key": "vrs apartment",
+      "university_id": "ku",
+      "latitude": 13.8444074,
+      "longitude": 100.5640998,
+      "distance_km": 0.896,
+      "address": "ซอยงามวงศ์วาน 46",
+      "source_url": "https://www.openstreetmap.org/way/403104546",
+      "observed_at": "2026-11-17T17:31:23.400Z",
+      "source_metadata": {
+        "objects": [
+          {
+            "id": "osm-way-403104546",
+            "name": "VRS Apartment",
+            "url": "https://www.openstreetmap.org/way/403104546",
+            "already_in_catalog": false
+          }
+        ],
+        "location_kind": "geometry_bbox_center",
+        "source_timestamp": "2026-11-17T17:30:03Z",
+        "attribution": "© OpenStreetMap contributors",
+        "license": "ODbL-1.0",
+        "distance_basis": "straight_line_to_campus_reference",
+        "rental_confirmed": false,
+        "price_known": false,
+        "note": "สถานที่จากแผนที่ ยังไม่ยืนยันการให้เช่า ค่าเช่า หรือห้องว่าง ระยะทางเป็นเส้นตรงถึงจุดอ้างอิงมหาวิทยาลัย ไม่ใช่เส้นทางเดินทาง"
+      }
+    },
+    {
+      "id": "osm-way-544281331",
+      "name": "หอพักนิสิตหญิง ลีลาวดี",
+      "name_key": "หอพักนิสิตหญิง ลีลาวดี",
+      "university_id": "ku",
+      "latitude": 13.8518454,
+      "longitude": 100.581127,
+      "distance_km": 1.126,
+      "address": null,
+      "source_url": "https://www.openstreetmap.org/way/544281331",
+      "observed_at": "2026-11-17T17:31:23.400Z",
+      "source_metadata": {
+        "objects": [
+          {
+            "id": "osm-way-544281331",
+            "name": "หอพักนิสิตหญิง ลีลาวดี",
+            "url": "https://www.openstreetmap.org/way/544281331",
+            "already_in_catalog": false
+          }
+        ],
+        "location_kind": "geometry_bbox_center",
+        "source_timestamp": "2026-11-17T17:30:03Z",
+        "attribution": "© OpenStreetMap contributors",
+        "license": "ODbL-1.0",
+        "distance_basis": "straight_line_to_campus_reference",
+        "rental_confirmed": false,
+        "price_known": false,
+        "note": "สถานที่จากแผนที่ ยังไม่ยืนยันการให้เช่า ค่าเช่า หรือห้องว่าง ระยะทางเป็นเส้นตรงถึงจุดอ้างอิงมหาวิทยาลัย ไม่ใช่เส้นทางเดินทาง"
+      }
+    },
+    {
+      "id": "osm-way-544281339",
+      "name": "Krissana International Dormitory",
+      "name_key": "krissana international dormitory",
+      "university_id": "ku",
+      "latitude": 13.8531923,
+      "longitude": 100.5809747,
+      "distance_km": 1.191,
+      "address": null,
+      "source_url": "https://www.openstreetmap.org/way/544281339",
+      "observed_at": "2026-11-17T17:31:23.400Z",
+      "source_metadata": {
+        "objects": [
+          {
+            "id": "osm-way-544281339",
+            "name": "Krissana International Dormitory",
+            "url": "https://www.openstreetmap.org/way/544281339",
+            "already_in_catalog": false
+          }
+        ],
+        "location_kind": "geometry_bbox_center",
+        "source_timestamp": "2026-11-17T17:30:03Z",
+        "attribution": "© OpenStreetMap contributors",
+        "license": "ODbL-1.0",
+        "distance_basis": "straight_line_to_campus_reference",
+        "rental_confirmed": false,
+        "price_known": false,
+        "note": "สถานที่จากแผนที่ ยังไม่ยืนยันการให้เช่า ค่าเช่า หรือห้องว่าง ระยะทางเป็นเส้นตรงถึงจุดอ้างอิงมหาวิทยาลัย ไม่ใช่เส้นทางเดินทาง"
+      }
+    },
+    {
+      "id": "osm-way-589549286",
+      "name": "VA Ngamwongwan",
+      "name_key": "va ngamwongwan",
+      "university_id": "ku",
+      "latitude": 13.8591517,
+      "longitude": 100.5427017,
+      "distance_km": 3.432,
+      "address": "11000",
+      "source_url": "https://www.openstreetmap.org/way/589549286",
+      "observed_at": "2026-11-17T17:31:23.400Z",
+      "source_metadata": {
+        "objects": [
+          {
+            "id": "osm-way-589549286",
+            "name": "VA Ngamwongwan",
+            "url": "https://www.openstreetmap.org/way/589549286",
+            "already_in_catalog": false
+          }
+        ],
+        "location_kind": "geometry_bbox_center",
+        "source_timestamp": "2026-11-17T17:30:03Z",
+        "attribution": "© OpenStreetMap contributors",
+        "license": "ODbL-1.0",
+        "distance_basis": "straight_line_to_campus_reference",
+        "rental_confirmed": false,
+        "price_known": false,
+        "note": "สถานที่จากแผนที่ ยังไม่ยืนยันการให้เช่า ค่าเช่า หรือห้องว่าง ระยะทางเป็นเส้นตรงถึงจุดอ้างอิงมหาวิทยาลัย ไม่ใช่เส้นทางเดินทาง"
+      }
+    },
+    {
+      "id": "osm-way-589551997",
+      "name": "สมบูรณ์สุข อพาร์ตเมนท์",
+      "name_key": "สมบูรณ์สุข อพาร์ตเมนท์",
+      "university_id": "ku",
+      "latitude": 13.8578503,
+      "longitude": 100.5418214,
+      "distance_km": 3.467,
+      "address": "21/333 11000 ซอยสมบูรณ์สุข",
+      "source_url": "https://www.openstreetmap.org/way/589551997",
+      "observed_at": "2026-11-17T17:31:23.400Z",
+      "source_metadata": {
+        "objects": [
+          {
+            "id": "osm-way-589551997",
+            "name": "สมบูรณ์สุข อพาร์ตเมนท์",
+            "url": "https://www.openstreetmap.org/way/589551997",
+            "already_in_catalog": false
+          }
+        ],
+        "location_kind": "geometry_bbox_center",
+        "source_timestamp": "2026-11-17T17:30:03Z",
+        "attribution": "© OpenStreetMap contributors",
+        "license": "ODbL-1.0",
+        "distance_basis": "straight_line_to_campus_reference",
+        "rental_confirmed": false,
+        "price_known": false,
+        "note": "สถานที่จากแผนที่ ยังไม่ยืนยันการให้เช่า ค่าเช่า หรือห้องว่าง ระยะทางเป็นเส้นตรงถึงจุดอ้างอิงมหาวิทยาลัย ไม่ใช่เส้นทางเดินทาง"
+      }
+    },
+    {
+      "id": "osm-way-599175589",
+      "name": "ภูชาญเพลส",
+      "name_key": "ภูชาญเพลส",
+      "university_id": "ku",
+      "latitude": 13.8641217,
+      "longitude": 100.5801653,
+      "distance_km": 2.096,
+      "address": "หลักสี่ 19/325 ภูชาญเพลส 10210 กรุงเทพมหานคร ซอยวิภาวดีรังสิต 60 ตลาดบางเขน",
+      "source_url": "https://www.openstreetmap.org/way/599175589",
+      "observed_at": "2026-11-17T17:31:23.400Z",
+      "source_metadata": {
+        "objects": [
+          {
+            "id": "osm-way-599175589",
+            "name": "ภูชาญเพลส",
+            "url": "https://www.openstreetmap.org/way/599175589",
+            "already_in_catalog": false
+          }
+        ],
+        "location_kind": "geometry_bbox_center",
+        "source_timestamp": "2026-11-17T17:30:03Z",
+        "attribution": "© OpenStreetMap contributors",
+        "license": "ODbL-1.0",
+        "distance_basis": "straight_line_to_campus_reference",
+        "rental_confirmed": false,
+        "price_known": false,
+        "note": "สถานที่จากแผนที่ ยังไม่ยืนยันการให้เช่า ค่าเช่า หรือห้องว่าง ระยะทางเป็นเส้นตรงถึงจุดอ้างอิงมหาวิทยาลัย ไม่ใช่เส้นทางเดินทาง"
+      }
+    },
+    {
+      "id": "osm-way-605773015",
+      "name": "อาคาร สราญสุข สุพรีม",
+      "name_key": "อาคาร สราญสุข สุพรีม",
+      "university_id": "kmutt",
+      "latitude": 13.6829458,
+      "longitude": 100.4934651,
+      "distance_km": 3.466,
+      "address": null,
+      "source_url": "https://www.openstreetmap.org/way/605773015",
+      "observed_at": "2026-11-17T17:31:23.400Z",
+      "source_metadata": {
+        "objects": [
+          {
+            "id": "osm-way-605773015",
+            "name": "อาคาร สราญสุข สุพรีม",
+            "url": "https://www.openstreetmap.org/way/605773015",
+            "already_in_catalog": false
+          }
+        ],
+        "location_kind": "geometry_bbox_center",
+        "source_timestamp": "2026-11-17T17:30:03Z",
+        "attribution": "© OpenStreetMap contributors",
+        "license": "ODbL-1.0",
+        "distance_basis": "straight_line_to_campus_reference",
+        "rental_confirmed": false,
+        "price_known": false,
+        "note": "สถานที่จากแผนที่ ยังไม่ยืนยันการให้เช่า ค่าเช่า หรือห้องว่าง ระยะทางเป็นเส้นตรงถึงจุดอ้างอิงมหาวิทยาลัย ไม่ใช่เส้นทางเดินทาง"
+      }
+    },
+    {
+      "id": "osm-way-605773422",
+      "name": "ศุภาลัย ซิตี้ รีสอร์ท รัชโยธิน - พหลโยธิน 32",
+      "name_key": "ศุภาลัย ซิตี้ รีสอร์ท รัชโยธิน - พหลโยธิน 32",
+      "university_id": "ku",
+      "latitude": 13.8342782,
+      "longitude": 100.5785166,
+      "distance_km": 1.588,
+      "address": "จตุจักร 288 10900 กรุงเทพมหานคร ถนนเสนานิคม 1 จันทรเกษม",
+      "source_url": "https://www.openstreetmap.org/way/605773422",
+      "observed_at": "2026-11-17T17:31:23.400Z",
+      "source_metadata": {
+        "objects": [
+          {
+            "id": "osm-way-605773422",
+            "name": "ศุภาลัย ซิตี้ รีสอร์ท รัชโยธิน - พหลโยธิน 32",
+            "url": "https://www.openstreetmap.org/way/605773422",
+            "already_in_catalog": false
+          },
+          {
+            "id": "osm-way-1429698975",
+            "name": "ศุภาลัย ซิตี้ รีสอร์ท รัชโยธิน - พหลโยธิน 32",
+            "url": "https://www.openstreetmap.org/way/1429698975",
+            "already_in_catalog": false
+          }
+        ],
+        "location_kind": "geometry_bbox_center",
+        "source_timestamp": "2026-11-17T17:30:03Z",
+        "attribution": "© OpenStreetMap contributors",
+        "license": "ODbL-1.0",
+        "distance_basis": "straight_line_to_campus_reference",
+        "rental_confirmed": false,
+        "price_known": false,
+        "note": "สถานที่จากแผนที่ ยังไม่ยืนยันการให้เช่า ค่าเช่า หรือห้องว่าง ระยะทางเป็นเส้นตรงถึงจุดอ้างอิงมหาวิทยาลัย ไม่ใช่เส้นทางเดินทาง"
+      }
+    },
+    {
+      "id": "osm-way-653516787",
+      "name": "ธนวินท์ เพลส",
+      "name_key": "ธนวินท์ เพลส",
+      "university_id": "ku",
+      "latitude": 13.8542853,
+      "longitude": 100.5779795,
+      "distance_km": 1.035,
+      "address": "5/31 10900 กรุงเทพมหานคร",
+      "source_url": "https://www.openstreetmap.org/way/653516787",
+      "observed_at": "2026-11-17T17:31:23.400Z",
+      "source_metadata": {
+        "objects": [
+          {
+            "id": "osm-way-653516787",
+            "name": "ธนวินท์ เพลส",
+            "url": "https://www.openstreetmap.org/way/653516787",
+            "already_in_catalog": false
+          }
+        ],
+        "location_kind": "geometry_bbox_center",
+        "source_timestamp": "2026-11-17T17:30:03Z",
+        "attribution": "© OpenStreetMap contributors",
+        "license": "ODbL-1.0",
+        "distance_basis": "straight_line_to_campus_reference",
+        "rental_confirmed": false,
+        "price_known": false,
+        "note": "สถานที่จากแผนที่ ยังไม่ยืนยันการให้เช่า ค่าเช่า หรือห้องว่าง ระยะทางเป็นเส้นตรงถึงจุดอ้างอิงมหาวิทยาลัย ไม่ใช่เส้นทางเดินทาง"
+      }
+    },
+    {
+      "id": "osm-way-727060497",
+      "name": "M&M Apartment",
+      "name_key": "m&m apartment",
+      "university_id": "ku",
+      "latitude": 13.844686,
+      "longitude": 100.5648369,
+      "distance_km": 0.811,
+      "address": "ซอยงามวงศ์วาน 46",
+      "source_url": "https://www.openstreetmap.org/way/727060497",
+      "observed_at": "2026-11-17T17:31:23.400Z",
+      "source_metadata": {
+        "objects": [
+          {
+            "id": "osm-way-727060497",
+            "name": "M&M Apartment",
+            "url": "https://www.openstreetmap.org/way/727060497",
+            "already_in_catalog": false
+          }
+        ],
+        "location_kind": "geometry_bbox_center",
+        "source_timestamp": "2026-11-17T17:30:03Z",
+        "attribution": "© OpenStreetMap contributors",
+        "license": "ODbL-1.0",
+        "distance_basis": "straight_line_to_campus_reference",
+        "rental_confirmed": false,
+        "price_known": false,
+        "note": "สถานที่จากแผนที่ ยังไม่ยืนยันการให้เช่า ค่าเช่า หรือห้องว่าง ระยะทางเป็นเส้นตรงถึงจุดอ้างอิงมหาวิทยาลัย ไม่ใช่เส้นทางเดินทาง"
+      }
+    },
+    {
+      "id": "osm-way-727060498",
+      "name": "N.S. Apartment",
+      "name_key": "n.s. apartment",
+      "university_id": "ku",
+      "latitude": 13.8443308,
+      "longitude": 100.5646505,
+      "distance_km": 0.843,
+      "address": "ซอยงามวงศ์วาน 46",
+      "source_url": "https://www.openstreetmap.org/way/727060498",
+      "observed_at": "2026-11-17T17:31:23.400Z",
+      "source_metadata": {
+        "objects": [
+          {
+            "id": "osm-way-727060498",
+            "name": "N.S. Apartment",
+            "url": "https://www.openstreetmap.org/way/727060498",
+            "already_in_catalog": false
+          }
+        ],
+        "location_kind": "geometry_bbox_center",
+        "source_timestamp": "2026-11-17T17:30:03Z",
+        "attribution": "© OpenStreetMap contributors",
+        "license": "ODbL-1.0",
+        "distance_basis": "straight_line_to_campus_reference",
+        "rental_confirmed": false,
+        "price_known": false,
+        "note": "สถานที่จากแผนที่ ยังไม่ยืนยันการให้เช่า ค่าเช่า หรือห้องว่าง ระยะทางเป็นเส้นตรงถึงจุดอ้างอิงมหาวิทยาลัย ไม่ใช่เส้นทางเดินทาง"
+      }
+    },
+    {
+      "id": "osm-way-817837879",
+      "name": "Regent Home 10",
+      "name_key": "regent home 10",
+      "university_id": "ku",
+      "latitude": 13.8770538,
+      "longitude": 100.5954345,
+      "distance_km": 4.191,
+      "address": "100 10220 กรุงเทพมหานคร ถนนแจ้งวัฒนะ",
+      "source_url": "https://www.openstreetmap.org/way/817837879",
+      "observed_at": "2026-11-17T17:31:23.400Z",
+      "source_metadata": {
+        "objects": [
+          {
+            "id": "osm-way-817837879",
+            "name": "Regent Home 10",
+            "url": "https://www.openstreetmap.org/way/817837879",
+            "already_in_catalog": false
+          }
+        ],
+        "location_kind": "geometry_bbox_center",
+        "source_timestamp": "2026-11-17T17:30:03Z",
+        "attribution": "© OpenStreetMap contributors",
+        "license": "ODbL-1.0",
+        "distance_basis": "straight_line_to_campus_reference",
+        "rental_confirmed": false,
+        "price_known": false,
+        "note": "สถานที่จากแผนที่ ยังไม่ยืนยันการให้เช่า ค่าเช่า หรือห้องว่าง ระยะทางเป็นเส้นตรงถึงจุดอ้างอิงมหาวิทยาลัย ไม่ใช่เส้นทางเดินทาง"
+      }
+    },
+    {
+      "id": "osm-way-825392337",
+      "name": "N.S. Apartment 2",
+      "name_key": "n.s. apartment 2",
+      "university_id": "ku",
+      "latitude": 13.8443969,
+      "longitude": 100.5642737,
+      "distance_km": 0.879,
+      "address": "งามวงศ์วาน 46 แยก 1",
+      "source_url": "https://www.openstreetmap.org/way/825392337",
+      "observed_at": "2026-11-17T17:31:23.400Z",
+      "source_metadata": {
+        "objects": [
+          {
+            "id": "osm-way-825392337",
+            "name": "N.S. Apartment 2",
+            "url": "https://www.openstreetmap.org/way/825392337",
+            "already_in_catalog": false
+          }
+        ],
+        "location_kind": "geometry_bbox_center",
+        "source_timestamp": "2026-11-17T17:30:03Z",
+        "attribution": "© OpenStreetMap contributors",
+        "license": "ODbL-1.0",
+        "distance_basis": "straight_line_to_campus_reference",
+        "rental_confirmed": false,
+        "price_known": false,
+        "note": "สถานที่จากแผนที่ ยังไม่ยืนยันการให้เช่า ค่าเช่า หรือห้องว่าง ระยะทางเป็นเส้นตรงถึงจุดอ้างอิงมหาวิทยาลัย ไม่ใช่เส้นทางเดินทาง"
+      }
+    },
+    {
+      "id": "osm-way-975655862",
+      "name": "หอพักไลค์แอดเกษตร",
+      "name_key": "หอพักไลค์แอดเกษตร",
+      "university_id": "ku",
+      "latitude": 13.8385773,
+      "longitude": 100.5685179,
+      "distance_km": 1.012,
+      "address": "แขวงลาดยาว 8/98 10900 งามวงศ์วาน 54",
+      "source_url": "https://www.openstreetmap.org/way/975655862",
+      "observed_at": "2026-11-17T17:31:23.400Z",
+      "source_metadata": {
+        "objects": [
+          {
+            "id": "osm-way-975655862",
+            "name": "หอพักไลค์แอดเกษตร",
+            "url": "https://www.openstreetmap.org/way/975655862",
+            "already_in_catalog": false
+          }
+        ],
+        "location_kind": "geometry_bbox_center",
+        "source_timestamp": "2026-11-17T17:30:03Z",
+        "attribution": "© OpenStreetMap contributors",
+        "license": "ODbL-1.0",
+        "distance_basis": "straight_line_to_campus_reference",
+        "rental_confirmed": false,
+        "price_known": false,
+        "note": "สถานที่จากแผนที่ ยังไม่ยืนยันการให้เช่า ค่าเช่า หรือห้องว่าง ระยะทางเป็นเส้นตรงถึงจุดอ้างอิงมหาวิทยาลัย ไม่ใช่เส้นทางเดินทาง"
+      }
+    },
+    {
+      "id": "osm-way-975655863",
+      "name": "พลชนะเพลส2",
+      "name_key": "พลชนะเพลส2",
+      "university_id": "ku",
+      "latitude": 13.8391647,
+      "longitude": 100.568652,
+      "distance_km": 0.946,
+      "address": null,
+      "source_url": "https://www.openstreetmap.org/way/975655863",
+      "observed_at": "2026-11-17T17:31:23.400Z",
+      "source_metadata": {
+        "objects": [
+          {
+            "id": "osm-way-975655863",
+            "name": "พลชนะเพลส2",
+            "url": "https://www.openstreetmap.org/way/975655863",
+            "already_in_catalog": false
+          }
+        ],
+        "location_kind": "geometry_bbox_center",
+        "source_timestamp": "2026-11-17T17:30:03Z",
+        "attribution": "© OpenStreetMap contributors",
+        "license": "ODbL-1.0",
+        "distance_basis": "straight_line_to_campus_reference",
+        "rental_confirmed": false,
+        "price_known": false,
+        "note": "สถานที่จากแผนที่ ยังไม่ยืนยันการให้เช่า ค่าเช่า หรือห้องว่าง ระยะทางเป็นเส้นตรงถึงจุดอ้างอิงมหาวิทยาลัย ไม่ใช่เส้นทางเดินทาง"
+      }
+    },
+    {
+      "id": "osm-way-975754581",
+      "name": "หอพีพี",
+      "name_key": "หอพีพี",
+      "university_id": "ku",
+      "latitude": 13.8409934,
+      "longitude": 100.581721,
+      "distance_km": 1.252,
+      "address": null,
+      "source_url": "https://www.openstreetmap.org/way/975754581",
+      "observed_at": "2026-11-17T17:31:23.400Z",
+      "source_metadata": {
+        "objects": [
+          {
+            "id": "osm-way-975754581",
+            "name": "หอพีพี",
+            "url": "https://www.openstreetmap.org/way/975754581",
+            "already_in_catalog": false
+          }
+        ],
+        "location_kind": "geometry_bbox_center",
+        "source_timestamp": "2026-11-17T17:30:03Z",
+        "attribution": "© OpenStreetMap contributors",
+        "license": "ODbL-1.0",
+        "distance_basis": "straight_line_to_campus_reference",
+        "rental_confirmed": false,
+        "price_known": false,
+        "note": "สถานที่จากแผนที่ ยังไม่ยืนยันการให้เช่า ค่าเช่า หรือห้องว่าง ระยะทางเป็นเส้นตรงถึงจุดอ้างอิงมหาวิทยาลัย ไม่ใช่เส้นทางเดินทาง"
+      }
+    },
+    {
+      "id": "osm-way-975754582",
+      "name": "S.V",
+      "name_key": "s.v",
+      "university_id": "ku",
+      "latitude": 13.8413441,
+      "longitude": 100.5819611,
+      "distance_km": 1.254,
+      "address": null,
+      "source_url": "https://www.openstreetmap.org/way/975754582",
+      "observed_at": "2026-11-17T17:31:23.400Z",
+      "source_metadata": {
+        "objects": [
+          {
+            "id": "osm-way-975754582",
+            "name": "S.V",
+            "url": "https://www.openstreetmap.org/way/975754582",
+            "already_in_catalog": false
+          }
+        ],
+        "location_kind": "geometry_bbox_center",
+        "source_timestamp": "2026-11-17T17:30:03Z",
+        "attribution": "© OpenStreetMap contributors",
+        "license": "ODbL-1.0",
+        "distance_basis": "straight_line_to_campus_reference",
+        "rental_confirmed": false,
+        "price_known": false,
+        "note": "สถานที่จากแผนที่ ยังไม่ยืนยันการให้เช่า ค่าเช่า หรือห้องว่าง ระยะทางเป็นเส้นตรงถึงจุดอ้างอิงมหาวิทยาลัย ไม่ใช่เส้นทางเดินทาง"
+      }
+    },
+    {
+      "id": "osm-way-975754584",
+      "name": "ทองปาน",
+      "name_key": "ทองปาน",
+      "university_id": "ku",
+      "latitude": 13.8416686,
+      "longitude": 100.5822077,
+      "distance_km": 1.26,
+      "address": null,
+      "source_url": "https://www.openstreetmap.org/way/975754584",
+      "observed_at": "2026-11-17T17:31:23.400Z",
+      "source_metadata": {
+        "objects": [
+          {
+            "id": "osm-way-975754584",
+            "name": "ทองปาน",
+            "url": "https://www.openstreetmap.org/way/975754584",
+            "already_in_catalog": false
+          }
+        ],
+        "location_kind": "geometry_bbox_center",
+        "source_timestamp": "2026-11-17T17:30:03Z",
+        "attribution": "© OpenStreetMap contributors",
+        "license": "ODbL-1.0",
+        "distance_basis": "straight_line_to_campus_reference",
+        "rental_confirmed": false,
+        "price_known": false,
+        "note": "สถานที่จากแผนที่ ยังไม่ยืนยันการให้เช่า ค่าเช่า หรือห้องว่าง ระยะทางเป็นเส้นตรงถึงจุดอ้างอิงมหาวิทยาลัย ไม่ใช่เส้นทางเดินทาง"
+      }
+    },
+    {
+      "id": "osm-way-1011730535",
+      "name": "หอป้านุช",
+      "name_key": "หอป้านุช",
+      "university_id": "ku",
+      "latitude": 13.8395836,
+      "longitude": 100.572706,
+      "distance_km": 0.834,
+      "address": "กรุงเทพมหานคร 199 งามวงศ์วาน 58",
+      "source_url": "https://www.openstreetmap.org/way/1011730535",
+      "observed_at": "2026-11-17T17:31:23.400Z",
+      "source_metadata": {
+        "objects": [
+          {
+            "id": "osm-way-1011730535",
+            "name": "หอป้านุช",
+            "url": "https://www.openstreetmap.org/way/1011730535",
+            "already_in_catalog": false
+          }
+        ],
+        "location_kind": "geometry_bbox_center",
+        "source_timestamp": "2026-11-17T17:30:03Z",
+        "attribution": "© OpenStreetMap contributors",
+        "license": "ODbL-1.0",
+        "distance_basis": "straight_line_to_campus_reference",
+        "rental_confirmed": false,
+        "price_known": false,
+        "note": "สถานที่จากแผนที่ ยังไม่ยืนยันการให้เช่า ค่าเช่า หรือห้องว่าง ระยะทางเป็นเส้นตรงถึงจุดอ้างอิงมหาวิทยาลัย ไม่ใช่เส้นทางเดินทาง"
+      }
+    },
+    {
+      "id": "osm-way-1011730536",
+      "name": "ถาวรเรซิเดนท์",
+      "name_key": "ถาวรเรซิเดนท์",
+      "university_id": "ku",
+      "latitude": 13.8395662,
+      "longitude": 100.5725224,
+      "distance_km": 0.835,
+      "address": null,
+      "source_url": "https://www.openstreetmap.org/way/1011730536",
+      "observed_at": "2026-11-17T17:31:23.400Z",
+      "source_metadata": {
+        "objects": [
+          {
+            "id": "osm-way-1011730536",
+            "name": "ถาวรเรซิเดนท์",
+            "url": "https://www.openstreetmap.org/way/1011730536",
+            "already_in_catalog": false
+          }
+        ],
+        "location_kind": "geometry_bbox_center",
+        "source_timestamp": "2026-11-17T17:30:03Z",
+        "attribution": "© OpenStreetMap contributors",
+        "license": "ODbL-1.0",
+        "distance_basis": "straight_line_to_campus_reference",
+        "rental_confirmed": false,
+        "price_known": false,
+        "note": "สถานที่จากแผนที่ ยังไม่ยืนยันการให้เช่า ค่าเช่า หรือห้องว่าง ระยะทางเป็นเส้นตรงถึงจุดอ้างอิงมหาวิทยาลัย ไม่ใช่เส้นทางเดินทาง"
+      }
+    },
+    {
+      "id": "osm-way-1011730539",
+      "name": "บ้านเกษตร",
+      "name_key": "บ้านเกษตร",
+      "university_id": "ku",
+      "latitude": 13.8393854,
+      "longitude": 100.572767,
+      "distance_km": 0.857,
+      "address": null,
+      "source_url": "https://www.openstreetmap.org/way/1011730539",
+      "observed_at": "2026-11-17T17:31:23.400Z",
+      "source_metadata": {
+        "objects": [
+          {
+            "id": "osm-way-1011730539",
+            "name": "บ้านเกษตร",
+            "url": "https://www.openstreetmap.org/way/1011730539",
+            "already_in_catalog": false
+          }
+        ],
+        "location_kind": "geometry_bbox_center",
+        "source_timestamp": "2026-11-17T17:30:03Z",
+        "attribution": "© OpenStreetMap contributors",
+        "license": "ODbL-1.0",
+        "distance_basis": "straight_line_to_campus_reference",
+        "rental_confirmed": false,
+        "price_known": false,
+        "note": "สถานที่จากแผนที่ ยังไม่ยืนยันการให้เช่า ค่าเช่า หรือห้องว่าง ระยะทางเป็นเส้นตรงถึงจุดอ้างอิงมหาวิทยาลัย ไม่ใช่เส้นทางเดินทาง"
+      }
+    },
+    {
+      "id": "osm-way-1041422050",
+      "name": "Premio Vetro",
+      "name_key": "premio vetro",
+      "university_id": "ku",
+      "latitude": 13.8410554,
+      "longitude": 100.572065,
+      "distance_km": 0.667,
+      "address": null,
+      "source_url": "https://www.openstreetmap.org/way/1041422050",
+      "observed_at": "2026-11-17T17:31:23.400Z",
+      "source_metadata": {
+        "objects": [
+          {
+            "id": "osm-way-1041422050",
+            "name": "Premio Vetro",
+            "url": "https://www.openstreetmap.org/way/1041422050",
+            "already_in_catalog": false
+          }
+        ],
+        "location_kind": "geometry_bbox_center",
+        "source_timestamp": "2026-11-17T17:30:03Z",
+        "attribution": "© OpenStreetMap contributors",
+        "license": "ODbL-1.0",
+        "distance_basis": "straight_line_to_campus_reference",
+        "rental_confirmed": false,
+        "price_known": false,
+        "note": "สถานที่จากแผนที่ ยังไม่ยืนยันการให้เช่า ค่าเช่า หรือห้องว่าง ระยะทางเป็นเส้นตรงถึงจุดอ้างอิงมหาวิทยาลัย ไม่ใช่เส้นทางเดินทาง"
+      }
+    },
+    {
+      "id": "osm-way-1158612772",
+      "name": "พลัมคอนโดมิกซ์แจ้งวัฒนะ ตึก A",
+      "name_key": "พลัมคอนโดมิกซ์แจ้งวัฒนะ",
+      "university_id": "ku",
+      "latitude": 13.8807882,
+      "longitude": 100.5868049,
+      "distance_km": 4.08,
+      "address": "แขวงตลาดบางเขน 10210 แจ้งวัฒนะ 1",
+      "source_url": "https://www.openstreetmap.org/way/1158612772",
+      "observed_at": "2026-11-17T17:31:23.400Z",
+      "source_metadata": {
+        "objects": [
+          {
+            "id": "osm-way-1158612772",
+            "name": "พลัมคอนโดมิกซ์แจ้งวัฒนะ ตึก A",
+            "url": "https://www.openstreetmap.org/way/1158612772",
+            "already_in_catalog": false
+          },
+          {
+            "id": "osm-way-1158612773",
+            "name": "พลัมคอนโดมิกซ์แจ้งวัฒนะ ตึก B",
+            "url": "https://www.openstreetmap.org/way/1158612773",
+            "already_in_catalog": false
+          },
+          {
+            "id": "osm-way-1158612774",
+            "name": "พลัมคอนโดมิกซ์แจ้งวัฒนะ ตึก D",
+            "url": "https://www.openstreetmap.org/way/1158612774",
+            "already_in_catalog": false
+          },
+          {
+            "id": "osm-way-1158612775",
+            "name": "พลัมคอนโดมิกซ์แจ้งวัฒนะ ตึก E",
+            "url": "https://www.openstreetmap.org/way/1158612775",
+            "already_in_catalog": false
+          }
+        ],
+        "location_kind": "geometry_bbox_center",
+        "source_timestamp": "2026-11-17T17:30:03Z",
+        "attribution": "© OpenStreetMap contributors",
+        "license": "ODbL-1.0",
+        "distance_basis": "straight_line_to_campus_reference",
+        "rental_confirmed": false,
+        "price_known": false,
+        "note": "สถานที่จากแผนที่ ยังไม่ยืนยันการให้เช่า ค่าเช่า หรือห้องว่าง ระยะทางเป็นเส้นตรงถึงจุดอ้างอิงมหาวิทยาลัย ไม่ใช่เส้นทางเดินทาง"
+      }
+    },
+    {
+      "id": "osm-way-1158612776",
+      "name": "พลัมคอนโดมิกซ์ ตึก C",
+      "name_key": "พลัมคอนโดมิกซ์",
+      "university_id": "ku",
+      "latitude": 13.8801282,
+      "longitude": 100.5867703,
+      "distance_km": 4.011,
+      "address": "แขวงตลาดบางเขน 10210 แจ้งวัฒนะ 1",
+      "source_url": "https://www.openstreetmap.org/way/1158612776",
+      "observed_at": "2026-11-17T17:31:23.400Z",
+      "source_metadata": {
+        "objects": [
+          {
+            "id": "osm-way-1158612776",
+            "name": "พลัมคอนโดมิกซ์ ตึก C",
+            "url": "https://www.openstreetmap.org/way/1158612776",
+            "already_in_catalog": false
+          }
+        ],
+        "location_kind": "geometry_bbox_center",
+        "source_timestamp": "2026-11-17T17:30:03Z",
+        "attribution": "© OpenStreetMap contributors",
+        "license": "ODbL-1.0",
+        "distance_basis": "straight_line_to_campus_reference",
+        "rental_confirmed": false,
+        "price_known": false,
+        "note": "สถานที่จากแผนที่ ยังไม่ยืนยันการให้เช่า ค่าเช่า หรือห้องว่าง ระยะทางเป็นเส้นตรงถึงจุดอ้างอิงมหาวิทยาลัย ไม่ใช่เส้นทางเดินทาง"
+      }
+    },
+    {
+      "id": "osm-way-1158621974",
+      "name": "พลัมคอนโดแจ้งวัฒนะเฟส 1 ตึก A",
+      "name_key": "พลัมคอนโดแจ้งวัฒนะ",
+      "university_id": "ku",
+      "latitude": 13.8792886,
+      "longitude": 100.5860301,
+      "distance_km": 3.894,
+      "address": "แขวงตลาดบางเขน 10210 แจ้งวัฒนะ 1",
+      "source_url": "https://www.openstreetmap.org/way/1158621974",
+      "observed_at": "2026-11-17T17:31:23.400Z",
+      "source_metadata": {
+        "objects": [
+          {
+            "id": "osm-way-1158621974",
+            "name": "พลัมคอนโดแจ้งวัฒนะเฟส 1 ตึก A",
+            "url": "https://www.openstreetmap.org/way/1158621974",
+            "already_in_catalog": false
+          },
+          {
+            "id": "osm-way-1158621975",
+            "name": "พลัมคอนโดแจ้งวัฒนะเฟส 1 ตึก B",
+            "url": "https://www.openstreetmap.org/way/1158621975",
+            "already_in_catalog": false
+          },
+          {
+            "id": "osm-way-1158621976",
+            "name": "พลัมคอนโดแจ้งวัฒนะเฟส 1 ตึก C",
+            "url": "https://www.openstreetmap.org/way/1158621976",
+            "already_in_catalog": false
+          },
+          {
+            "id": "osm-way-1158621977",
+            "name": "พลัมคอนโดแจ้งวัฒนะเฟส 3 ตึก A",
+            "url": "https://www.openstreetmap.org/way/1158621977",
+            "already_in_catalog": false
+          },
+          {
+            "id": "osm-way-1158621978",
+            "name": "พลัมคอนโดแจ้งวัฒนะเฟส 3 ตึก B",
+            "url": "https://www.openstreetmap.org/way/1158621978",
+            "already_in_catalog": false
+          },
+          {
+            "id": "osm-way-1158621979",
+            "name": "พลัมคอนโดแจ้งวัฒนะเฟส 3 ตึก C",
+            "url": "https://www.openstreetmap.org/way/1158621979",
+            "already_in_catalog": false
+          },
+          {
+            "id": "osm-way-1158621980",
+            "name": "พลัมคอนโดแจ้งวัฒนะเฟส 3 ตึก D",
+            "url": "https://www.openstreetmap.org/way/1158621980",
+            "already_in_catalog": false
+          },
+          {
+            "id": "osm-way-1158621981",
+            "name": "พลัมคอนโดแจ้งวัฒนะเฟส 3 ตึก E",
+            "url": "https://www.openstreetmap.org/way/1158621981",
+            "already_in_catalog": false
+          },
+          {
+            "id": "osm-way-1158621982",
+            "name": "พลัมคอนโดแจ้งวัฒนะเฟส 2 ตึก A",
+            "url": "https://www.openstreetmap.org/way/1158621982",
+            "already_in_catalog": false
+          },
+          {
+            "id": "osm-way-1158621983",
+            "name": "พลัมคอนโดแจ้งวัฒนะเฟส 2 ตึก B",
+            "url": "https://www.openstreetmap.org/way/1158621983",
+            "already_in_catalog": false
+          },
+          {
+            "id": "osm-way-1158621984",
+            "name": "พลัมคอนโดแจ้งวัฒนะเฟส 2 ตึก C",
+            "url": "https://www.openstreetmap.org/way/1158621984",
+            "already_in_catalog": false
+          },
+          {
+            "id": "osm-way-1158621985",
+            "name": "พลัมคอนโดแจ้งวัฒนะเฟส 2",
+            "url": "https://www.openstreetmap.org/way/1158621985",
+            "already_in_catalog": false
+          },
+          {
+            "id": "osm-way-1158621986",
+            "name": "พลัมคอนโดแจ้งวัฒนะเฟส 2",
+            "url": "https://www.openstreetmap.org/way/1158621986",
+            "already_in_catalog": false
+          },
+          {
+            "id": "osm-way-1158621987",
+            "name": "พลัมคอนโดแจ้งวัฒนะเฟส 2",
+            "url": "https://www.openstreetmap.org/way/1158621987",
+            "already_in_catalog": false
+          },
+          {
+            "id": "osm-way-1158621988",
+            "name": "พลัมคอนโดแจ้งวัฒนะเฟส 2",
+            "url": "https://www.openstreetmap.org/way/1158621988",
+            "already_in_catalog": false
+          }
+        ],
+        "location_kind": "geometry_bbox_center",
+        "source_timestamp": "2026-11-17T17:30:03Z",
+        "attribution": "© OpenStreetMap contributors",
+        "license": "ODbL-1.0",
+        "distance_basis": "straight_line_to_campus_reference",
+        "rental_confirmed": false,
+        "price_known": false,
+        "note": "สถานที่จากแผนที่ ยังไม่ยืนยันการให้เช่า ค่าเช่า หรือห้องว่าง ระยะทางเป็นเส้นตรงถึงจุดอ้างอิงมหาวิทยาลัย ไม่ใช่เส้นทางเดินทาง"
+      }
+    },
+    {
+      "id": "osm-way-1334181347",
+      "name": "Cosmo Place",
+      "name_key": "cosmo place",
+      "university_id": "kmutt",
+      "latitude": 13.6534168,
+      "longitude": 100.4965352,
+      "distance_km": 0.344,
+      "address": "ทุ่งครุ 10140 กรุงเทพมหานคร",
+      "source_url": "https://www.openstreetmap.org/way/1334181347",
+      "observed_at": "2026-11-17T17:31:23.400Z",
+      "source_metadata": {
+        "objects": [
+          {
+            "id": "osm-way-1334181347",
+            "name": "Cosmo Place",
+            "url": "https://www.openstreetmap.org/way/1334181347",
+            "already_in_catalog": false
+          }
+        ],
+        "location_kind": "geometry_bbox_center",
+        "source_timestamp": "2026-11-17T17:30:03Z",
+        "attribution": "© OpenStreetMap contributors",
+        "license": "ODbL-1.0",
+        "distance_basis": "straight_line_to_campus_reference",
+        "rental_confirmed": false,
+        "price_known": false,
+        "note": "สถานที่จากแผนที่ ยังไม่ยืนยันการให้เช่า ค่าเช่า หรือห้องว่าง ระยะทางเป็นเส้นตรงถึงจุดอ้างอิงมหาวิทยาลัย ไม่ใช่เส้นทางเดินทาง"
+      }
+    },
+    {
+      "id": "osm-way-1334181348",
+      "name": "เรือนทรัพย์ คอนโด",
+      "name_key": "เรือนทรัพย์ คอนโด",
+      "university_id": "kmutt",
+      "latitude": 13.6536907,
+      "longitude": 100.4962332,
+      "distance_km": 0.335,
+      "address": "ทุ่งครุ 10140 กรุงเทพมหานคร",
+      "source_url": "https://www.openstreetmap.org/way/1334181348",
+      "observed_at": "2026-11-17T17:31:23.400Z",
+      "source_metadata": {
+        "objects": [
+          {
+            "id": "osm-way-1334181348",
+            "name": "เรือนทรัพย์ คอนโด",
+            "url": "https://www.openstreetmap.org/way/1334181348",
+            "already_in_catalog": false
+          }
+        ],
+        "location_kind": "geometry_bbox_center",
+        "source_timestamp": "2026-11-17T17:30:03Z",
+        "attribution": "© OpenStreetMap contributors",
+        "license": "ODbL-1.0",
+        "distance_basis": "straight_line_to_campus_reference",
+        "rental_confirmed": false,
+        "price_known": false,
+        "note": "สถานที่จากแผนที่ ยังไม่ยืนยันการให้เช่า ค่าเช่า หรือห้องว่าง ระยะทางเป็นเส้นตรงถึงจุดอ้างอิงมหาวิทยาลัย ไม่ใช่เส้นทางเดินทาง"
+      }
+    },
+    {
+      "id": "osm-way-1447361849",
+      "name": "บ้านมะพร้าวอพาร์ทเม้น",
+      "name_key": "บ้านมะพร้าวอพาร์ทเม้น",
+      "university_id": "ku",
+      "latitude": 13.8427932,
+      "longitude": 100.5810962,
+      "distance_km": 1.096,
+      "address": "18",
+      "source_url": "https://www.openstreetmap.org/way/1447361849",
+      "observed_at": "2026-11-17T17:31:23.400Z",
+      "source_metadata": {
+        "objects": [
+          {
+            "id": "osm-way-1447361849",
+            "name": "บ้านมะพร้าวอพาร์ทเม้น",
+            "url": "https://www.openstreetmap.org/way/1447361849",
+            "already_in_catalog": false
+          }
+        ],
+        "location_kind": "geometry_bbox_center",
+        "source_timestamp": "2026-11-17T17:30:03Z",
+        "attribution": "© OpenStreetMap contributors",
+        "license": "ODbL-1.0",
+        "distance_basis": "straight_line_to_campus_reference",
+        "rental_confirmed": false,
+        "price_known": false,
+        "note": "สถานที่จากแผนที่ ยังไม่ยืนยันการให้เช่า ค่าเช่า หรือห้องว่าง ระยะทางเป็นเส้นตรงถึงจุดอ้างอิงมหาวิทยาลัย ไม่ใช่เส้นทางเดินทาง"
+      }
+    }
+  ],
+  "rejections": [
+    {
+      "id": "osm-node-1374641597",
+      "name": "คณะเศรษฐศาสตร์",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-node-7085928736",
+      "name": "สวนกล้วยไม้ระพี สาคริก",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-38001215",
+      "name": "มหาวิทยาลัยเกษตรศาสตร์",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-75719557",
+      "name": "คณะวิศวกรรมศาสตร์",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-173271563",
+      "name": "ศูนย์เรียนรวม 1",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-191960055",
+      "name": "สถาบันบัณฑิตศึกษาจุฬาภรณ์",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-194327370",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-194327371",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-194327372",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-194327373",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-194327374",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-194327375",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-194327376",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-194327377",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-194327378",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-194327379",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-194327380",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-194327381",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-194327382",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-194327383",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-194327384",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-194327385",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-194327386",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-194327387",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-194327388",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-194327389",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-194327390",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-194327391",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-194327392",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-258879478",
+      "name": "ตึก ...",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-259496906",
+      "name": "สวน 60 ปี มหาวิทยาลัยเกษตรศาสตร์",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-334736777",
+      "name": "มหาวิทยาลัยราชภัฏพระนคร",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-386891617",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-393403620",
+      "name": "ตึก1",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-399183010",
+      "name": "แฟลต7",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-420312611",
+      "name": "มหาวิทยาลัยเทคโนโลยีพระจอมเกล้าธนบุรี",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-544281329",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-544281333",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-544281335",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-544281337",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-544281342",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-589767172",
+      "name": "สมาคมนิสิตเก่ามหาวิทยาลัยเกษตรศาสตร์ ในพระบรมราชูปถัมภ์",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-599174093",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-947010425",
+      "name": "อาคาร B",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-947010426",
+      "name": "อาคาร C2",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-947010427",
+      "name": "อาคาร C1",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-947010428",
+      "name": "อาคาร A2",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-947010429",
+      "name": "อาคาร A1",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1039395095",
+      "name": "Tower A",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1039395096",
+      "name": "Tower D",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1039395097",
+      "name": "Tower C",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1039395098",
+      "name": "Tower B",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1110773116",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1308095813",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1332823759",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1333179978",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1333425817",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1333425818",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1333425819",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1333425820",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1333425821",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1333425822",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1333425823",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1333425824",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1333425825",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1333425826",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1333425831",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1333425832",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1333425833",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1333425834",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1333425835",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1333425836",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1333425837",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1333425838",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1333425839",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1333425840",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1333425841",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1333425842",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1333425843",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1333425844",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1333425845",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1333425846",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1333425847",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1333425848",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1333425849",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1333425850",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1333425851",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1333425852",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1333425853",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1333425854",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1333425855",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1333425856",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1333425857",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1333425858",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1333425859",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1333425860",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1333425861",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1333425862",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1333425863",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1333425864",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1333425865",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1333425866",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1333425867",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1333425868",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1333425869",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1333425870",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1333425871",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1333425872",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1333425873",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1333425874",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1333425875",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1333425876",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1333425877",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1333425878",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1333425879",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1333425880",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1333425881",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1333425882",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1333425883",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1333425884",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1333425885",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1333425886",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1333425887",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1333425888",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1334181355",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1334181356",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1335682819",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1335682820",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1335682823",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1335682825",
+      "name": "A",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1335682826",
+      "name": "B",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1335682839",
+      "name": "A",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1335682840",
+      "name": "B",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1350722612",
+      "name": "มหาวิทยาลัยราชภัฏจันทรเกษม",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1414440505",
+      "name": "มหาวิทยาลัยเกริก",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1445360135",
+      "name": "อาคาร A",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1445360137",
+      "name": "อาคาร E",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1445360138",
+      "name": "อาคาร D",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1445360139",
+      "name": "อาคาร F",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1445360140",
+      "name": "อาคาร G",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1445360141",
+      "name": "อาคาร C",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1445360142",
+      "name": "อาคาร B",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1447615482",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1447615483",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1447615484",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1447615485",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1447615486",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1447615487",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1447615488",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1471743140",
+      "name": "อาคาร 1",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1471743149",
+      "name": "อาคาร 2",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1471743150",
+      "name": "อาคาร 3",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1471743153",
+      "name": "อาคาร 4",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1471743156",
+      "name": "อาคาร 5",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1471743159",
+      "name": "อาคาร 6",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1471743162",
+      "name": "อาคาร 7",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1471743163",
+      "name": "อาคาร 8",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1471743164",
+      "name": "อาคาร 9",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1471743165",
+      "name": "อาคาร 10",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1471743167",
+      "name": "อาคาร 11",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1471743169",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1471743170",
+      "name": "อาคาร 13",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1471743171",
+      "name": "อาคาร 12",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1494287043",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1494287049",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1509466408",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1546667792",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1546667793",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1546667794",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1546667795",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1546667796",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1546667797",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1546667798",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1546667802",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1546667803",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1546667804",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1546667805",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1546667806",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1546667807",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1546667808",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1546667809",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1546667810",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1546667811",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1546667812",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1546667813",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1546667814",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1546667815",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1546667817",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1546667818",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1546667819",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1546667820",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1546667827",
+      "name": "",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1562195823",
+      "name": "มหาวิทยาลัยศรีปทุม",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1580176167",
+      "name": "อาคาร A",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1580176168",
+      "name": "อาคาร C",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-way-1580176169",
+      "name": "อาคาร B",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-relation-2840322",
+      "name": "มหาวิทยาลัยธุรกิจบัณฑิตย์",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    },
+    {
+      "id": "osm-relation-20052804",
+      "name": "ราชวิทยาลัยจุฬาภรณ์",
+      "reason": "Not a clearly named mapped residential place with usable coordinates"
+    }
+  ]
+}

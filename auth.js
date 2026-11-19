@@ -1,5 +1,5 @@
 // ฟลุ๊ค: ฟอร์ม Login / Register / Edit Profile
-// ตรวจฟอร์มต้นแบบเท่านั้น ยังไม่มี Auth API และไม่เก็บรหัสผ่านหรือบัญชีจำลอง
+// Shared validation; supabase-auth.js owns connected account/session operations.
 (function (root) {
   'use strict'
   const app = root.Hornaidee ||= {}
@@ -37,6 +37,17 @@
   for (const form of document.querySelectorAll('form[data-auth]')) {
     const feedback = form.querySelector('.form-status')
     const submit = form.querySelector('[type="submit"]')
+
+    for (const toggle of form.querySelectorAll('[data-password-toggle]')) {
+      const password = document.getElementById(toggle.getAttribute('aria-controls'))
+      toggle.addEventListener('click', () => {
+        const reveal = password.type === 'password'
+        password.type = reveal ? 'text' : 'password'
+        toggle.textContent = reveal ? 'ซ่อน' : 'แสดง'
+        toggle.setAttribute('aria-label', toggle.textContent + toggle.dataset.passwordToggle)
+      })
+      toggle.hidden = false
+    }
 
     function clearErrors() {
       for (const field of form.querySelectorAll('[aria-invalid="true"]')) field.removeAttribute('aria-invalid')

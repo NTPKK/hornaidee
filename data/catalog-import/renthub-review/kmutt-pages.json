@@ -1,0 +1,2409 @@
+{
+  "collected_at": "2026-11-18T05:00:17.365Z",
+  "pages": [
+    {
+      "url": "https://www.renthub.in.th/อพาร์ทเม้นท์-ห้องพัก-หอพัก/ม-เทคโนโลยีพระจอมเกล้าธนบุรี",
+      "page": 1,
+      "pagination": {
+        "__typename": "PaginationType",
+        "page": 1,
+        "perPage": 40,
+        "totalCount": 281,
+        "totalPages": 8
+      },
+      "zone": {
+        "id": "298",
+        "name": "ม.เทคโนโลยีพระจอมเกล้าธนบุรี",
+        "location": {
+          "__typename": "LocationCoordinatesType",
+          "lat": 13.6514489999999,
+          "lng": 100.49504599999898
+        }
+      },
+      "listings": [
+        {
+          "id": "30303",
+          "name": "best place (ใกล้พระจอมเกล้าธนบุรี)",
+          "slug": "best-place-ใกล้พระจอมเกล้าธนบุรี",
+          "propertyType": "APARTMENT",
+          "houseNumber": "18",
+          "street": "38",
+          "road": "ประชาอุทิศ",
+          "subdistrict": "บางมด",
+          "district": "ทุ่งครุ",
+          "province": "กรุงเทพมหานคร",
+          "distance": 303,
+          "price": {
+            "__typename": "SearchListingPriceType",
+            "monthly": {
+              "__typename": "MonthlyPriceType",
+              "minPrice": 3500,
+              "maxPrice": 3800,
+              "type": "AMOUNT"
+            },
+            "daily": {
+              "__typename": "DailyPriceType",
+              "minPrice": 0,
+              "maxPrice": 0,
+              "type": "NO_DAILY_RENTAL"
+            },
+            "shortTerm": {
+              "__typename": "ShortTermPriceType",
+              "shortContract": false,
+              "minPrice": null,
+              "maxPrice": null,
+              "oneMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "threeMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "sixMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              }
+            }
+          },
+          "coverPicture": "/listing_picture/202212/20221206/LkWTDpREFvF2Kg5XtkkH.jpg",
+          "modifiedAt": "2026-10-31T12:50:00.268Z",
+          "updatedAt": "2026-11-02T12:45:22.104Z"
+        },
+        {
+          "id": "68168",
+          "name": "Zense Residence | ที่พักใกล้มหาวิทยาลัยพระจอมเกล้าธนบุรี (มจธ.) ย่าน ประชาอุทิศ สุขสวัสดิ์",
+          "slug": "zense-residence-ที่พักใกล้มหาวิทยาลัยพระจอมเกล้าธนบุรี-มจธ-ย่าน-ประชาอุทิศ-สุขสวัสดิ์",
+          "propertyType": "APARTMENT",
+          "houseNumber": "62",
+          "street": "ประชาอุทิศ 24",
+          "road": "ประชาอุทิศ",
+          "subdistrict": "ราษฎร์บูรณะ",
+          "district": "ราษฎร์บูรณะ",
+          "province": "กรุงเทพมหานคร",
+          "distance": 1138,
+          "price": {
+            "__typename": "SearchListingPriceType",
+            "monthly": {
+              "__typename": "MonthlyPriceType",
+              "minPrice": 7900,
+              "maxPrice": 11500,
+              "type": "AMOUNT"
+            },
+            "daily": {
+              "__typename": "DailyPriceType",
+              "minPrice": 950,
+              "maxPrice": 1290,
+              "type": "AMOUNT"
+            },
+            "shortTerm": {
+              "__typename": "ShortTermPriceType",
+              "shortContract": true,
+              "minPrice": 8700,
+              "maxPrice": 13900,
+              "oneMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": true,
+                "minPrice": 9900,
+                "maxPrice": 13900
+              },
+              "threeMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "sixMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": true,
+                "minPrice": 8700,
+                "maxPrice": 12300
+              }
+            }
+          },
+          "coverPicture": "/listing_picture/202602/20260210/r1gLpbM3dhEmwemihNXM.jpg",
+          "modifiedAt": "2026-08-31T03:56:32.827Z",
+          "updatedAt": "2026-11-03T07:20:29.983Z"
+        },
+        {
+          "id": "1523",
+          "name": "พระราม 3 แมนชั่น อพาร์ทเม้นท์ ติดถนนใหญ่จริงๆ  ติด BRT สถานีวัดดอกไม้ เพียง 10 นาทีถึง BTS ช่องนนทรี",
+          "slug": "พระราม-3-แมนชั่น-อพาร์ทเม้นท์-ติดถนนใหญ่จริงๆ-ติด-brt-สถานีวัดดอกไม้-เพียง-10-นาทีถึง-bts-ช่องนนทรี",
+          "propertyType": "APARTMENT",
+          "houseNumber": "587/1-2",
+          "street": "ซ.พระราม 3 35 ",
+          "road": "พระราม 3",
+          "subdistrict": "บางโพงพาง",
+          "district": "ยานนาวา",
+          "province": "กรุงเทพมหานคร",
+          "distance": 4838,
+          "price": {
+            "__typename": "SearchListingPriceType",
+            "monthly": {
+              "__typename": "MonthlyPriceType",
+              "minPrice": 5900,
+              "maxPrice": 5900,
+              "type": "AMOUNT"
+            },
+            "daily": {
+              "__typename": "DailyPriceType",
+              "minPrice": 0,
+              "maxPrice": 0,
+              "type": "NO_DAILY_RENTAL"
+            },
+            "shortTerm": {
+              "__typename": "ShortTermPriceType",
+              "shortContract": false,
+              "minPrice": null,
+              "maxPrice": null,
+              "oneMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "threeMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "sixMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              }
+            }
+          },
+          "coverPicture": "/listing_picture/202105/20210515/PoFwj8KzEFmDSTq4CFq7.jpg",
+          "modifiedAt": "2021-09-30T09:58:39.990Z",
+          "updatedAt": "2023-04-11T10:17:06.350Z"
+        },
+        {
+          "id": "34295",
+          "name": "The Living Sathupradit 57",
+          "slug": "the-living-sathupradit-57",
+          "propertyType": "APARTMENT",
+          "houseNumber": "1161",
+          "street": "สาธุประดิษฐ์ 57",
+          "road": "สาธุประดิษฐ์",
+          "subdistrict": "บางโพงพาง",
+          "district": "ยานนาวา",
+          "province": "กรุงเทพมหานคร",
+          "distance": 5061,
+          "price": {
+            "__typename": "SearchListingPriceType",
+            "monthly": {
+              "__typename": "MonthlyPriceType",
+              "minPrice": 0,
+              "maxPrice": 0,
+              "type": "CALL"
+            },
+            "daily": {
+              "__typename": "DailyPriceType",
+              "minPrice": 0,
+              "maxPrice": 0,
+              "type": "NO_DAILY_RENTAL"
+            },
+            "shortTerm": {
+              "__typename": "ShortTermPriceType",
+              "shortContract": false,
+              "minPrice": null,
+              "maxPrice": null,
+              "oneMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "threeMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "sixMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              }
+            }
+          },
+          "coverPicture": "/listing_picture/201702/20170228/JDFvbHrNsjmmVyaNEuEQ.jpg",
+          "modifiedAt": "2021-10-15T04:39:08.030Z",
+          "updatedAt": "2024-09-16T04:54:46.021Z"
+        },
+        {
+          "id": "29183",
+          "name": "ธนพิชญ์ อพาร์ตเมนต์ พระราม 2",
+          "slug": "ธนพิชญ์-อพาร์ตเมนต์-พระราม-2",
+          "propertyType": "APARTMENT",
+          "houseNumber": "23/1",
+          "street": "ซอย 3",
+          "road": "พระราม 2",
+          "subdistrict": "บางมด",
+          "district": "จอมทอง",
+          "province": "กรุงเทพมหานคร",
+          "distance": 3575,
+          "price": {
+            "__typename": "SearchListingPriceType",
+            "monthly": {
+              "__typename": "MonthlyPriceType",
+              "minPrice": 3400,
+              "maxPrice": 4600,
+              "type": "AMOUNT"
+            },
+            "daily": {
+              "__typename": "DailyPriceType",
+              "minPrice": 450,
+              "maxPrice": 450,
+              "type": "AMOUNT"
+            },
+            "shortTerm": {
+              "__typename": "ShortTermPriceType",
+              "shortContract": false,
+              "minPrice": null,
+              "maxPrice": null,
+              "oneMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "threeMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "sixMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              }
+            }
+          },
+          "coverPicture": "/listing_picture/201609/20160908/i8q5WnHpAdaZ4eeTX9Ez.jpg",
+          "modifiedAt": "2021-06-14T03:52:54.349Z",
+          "updatedAt": "2023-01-31T11:29:11.497Z"
+        },
+        {
+          "id": "71633",
+          "name": "แก้วพัฒนา แมนชั่น",
+          "slug": "แก้วพัฒนา-แมนชั่น",
+          "propertyType": "APARTMENT",
+          "houseNumber": "355,359",
+          "street": "แก้วพัฒนา แมนชั่น",
+          "road": "ราษฎร์บูรณะ",
+          "subdistrict": "ราษฎร์บูรณะ",
+          "district": "ราษฎร์บูรณะ",
+          "province": "กรุงเทพมหานคร",
+          "distance": 3604,
+          "price": {
+            "__typename": "SearchListingPriceType",
+            "monthly": {
+              "__typename": "MonthlyPriceType",
+              "minPrice": 4500,
+              "maxPrice": 4500,
+              "type": "AMOUNT"
+            },
+            "daily": {
+              "__typename": "DailyPriceType",
+              "minPrice": 0,
+              "maxPrice": 0,
+              "type": "NO_DAILY_RENTAL"
+            },
+            "shortTerm": {
+              "__typename": "ShortTermPriceType",
+              "shortContract": false,
+              "minPrice": null,
+              "maxPrice": null,
+              "oneMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "threeMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "sixMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              }
+            }
+          },
+          "coverPicture": "/listing_picture/202609/20260930/93RRYPR2vqr865xJUd17.jpg",
+          "modifiedAt": "2026-09-30T04:56:31.373Z",
+          "updatedAt": "2026-09-30T04:56:31.374Z"
+        },
+        {
+          "id": "52312",
+          "name": "พี.อาร์.เค. แมนชั่น",
+          "slug": "พี-อาร์-เค-แมนชั่น",
+          "propertyType": "APARTMENT",
+          "houseNumber": "555",
+          "street": "",
+          "road": "สุขสวัสดิ์",
+          "subdistrict": "บางปะกอก",
+          "district": "ราษฎร์บูรณะ",
+          "province": "กรุงเทพมหานคร",
+          "distance": 3454,
+          "price": {
+            "__typename": "SearchListingPriceType",
+            "monthly": {
+              "__typename": "MonthlyPriceType",
+              "minPrice": 4500,
+              "maxPrice": 4500,
+              "type": "AMOUNT"
+            },
+            "daily": {
+              "__typename": "DailyPriceType",
+              "minPrice": 0,
+              "maxPrice": 0,
+              "type": "NO_DAILY_RENTAL"
+            },
+            "shortTerm": {
+              "__typename": "ShortTermPriceType",
+              "shortContract": false,
+              "minPrice": null,
+              "maxPrice": null,
+              "oneMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "threeMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "sixMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              }
+            }
+          },
+          "coverPicture": "/listing_picture/201912/20191224/kmkptAPZcNE4SjLaKHDZ.jpg",
+          "modifiedAt": "2021-07-23T08:02:58.251Z",
+          "updatedAt": "2021-07-23T08:02:58.253Z"
+        },
+        {
+          "id": "69538",
+          "name": "ห้องพร้อมเฟอร์นิเจอร์และเครื่องใช้ไฟฟ้า ย่านสุขสวัสดิ์ ใกล้MRTบางปะกอก เดินทางสะดวกเข้าออกได้หลายทาง",
+          "slug": "ห้องพร้อมเฟอร์นิเจอร์และเครื่องใช้ไฟฟ้า-ย่านสุขสวัสดิ์-ใกล้mrtบางปะกอก-เดินทางสะดวกเข้าออกได้หลายทาง",
+          "propertyType": "APARTMENT",
+          "houseNumber": "-",
+          "street": "",
+          "road": "สุขสวัสดิ์",
+          "subdistrict": "บางปะกอก",
+          "district": "ราษฎร์บูรณะ",
+          "province": "กรุงเทพมหานคร",
+          "distance": 3909,
+          "price": {
+            "__typename": "SearchListingPriceType",
+            "monthly": {
+              "__typename": "MonthlyPriceType",
+              "minPrice": 7500,
+              "maxPrice": 13000,
+              "type": "AMOUNT"
+            },
+            "daily": {
+              "__typename": "DailyPriceType",
+              "minPrice": 0,
+              "maxPrice": 0,
+              "type": "NO_DAILY_RENTAL"
+            },
+            "shortTerm": {
+              "__typename": "ShortTermPriceType",
+              "shortContract": true,
+              "minPrice": 9800,
+              "maxPrice": 13000,
+              "oneMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "threeMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "sixMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": true,
+                "minPrice": 9800,
+                "maxPrice": 13000
+              }
+            }
+          },
+          "coverPicture": "/listing_picture/202507/20250703/zHu6CsgfbCBaN3ThkjDx.jpg",
+          "modifiedAt": "2026-11-11T05:04:17.885Z",
+          "updatedAt": "2026-11-11T05:04:17.885Z"
+        },
+        {
+          "id": "39292",
+          "name": "กานรินทร์อพาร์ทเม้นท์",
+          "slug": "กานรินทร์อพาร์ทเม้นท์",
+          "propertyType": "APARTMENT",
+          "houseNumber": "658/1",
+          "street": "ตรงข้ามประชาอุทิศ 37",
+          "road": "ประชาอุทิศ",
+          "subdistrict": "บางมด",
+          "district": "ทุ่งครุ",
+          "province": "กรุงเทพมหานคร",
+          "distance": 548,
+          "price": {
+            "__typename": "SearchListingPriceType",
+            "monthly": {
+              "__typename": "MonthlyPriceType",
+              "minPrice": 3000,
+              "maxPrice": 3600,
+              "type": "AMOUNT"
+            },
+            "daily": {
+              "__typename": "DailyPriceType",
+              "minPrice": 0,
+              "maxPrice": 0,
+              "type": "NO_DAILY_RENTAL"
+            },
+            "shortTerm": {
+              "__typename": "ShortTermPriceType",
+              "shortContract": false,
+              "minPrice": null,
+              "maxPrice": null,
+              "oneMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "threeMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "sixMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              }
+            }
+          },
+          "coverPicture": "/listing_picture/201708/20170802/Si1N7P6BxTLnaj6gcYgW.jpg",
+          "modifiedAt": "2026-02-26T07:13:56.356Z",
+          "updatedAt": "2026-02-26T07:13:56.356Z"
+        },
+        {
+          "id": "57704",
+          "name": "เดอะเลียง เรสซิเด้นซ์  (อพาร์ทเมนท์สุขสวัสดิ์23)",
+          "slug": "เดอะเลียง-เรสซิเด้นซ์-อพาร์ทเมนท์สุขสวัสดิ์23",
+          "propertyType": "APARTMENT",
+          "houseNumber": "37",
+          "street": "สุขสวัสดิ์ 23",
+          "road": "สุขสวัสดิ์",
+          "subdistrict": "บางปะกอก",
+          "district": "ราษฎร์บูรณะ",
+          "province": "กรุงเทพมหานคร",
+          "distance": 3365,
+          "price": {
+            "__typename": "SearchListingPriceType",
+            "monthly": {
+              "__typename": "MonthlyPriceType",
+              "minPrice": 4200,
+              "maxPrice": 5500,
+              "type": "AMOUNT"
+            },
+            "daily": {
+              "__typename": "DailyPriceType",
+              "minPrice": 0,
+              "maxPrice": 0,
+              "type": "NO_DAILY_RENTAL"
+            },
+            "shortTerm": {
+              "__typename": "ShortTermPriceType",
+              "shortContract": false,
+              "minPrice": null,
+              "maxPrice": null,
+              "oneMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "threeMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "sixMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              }
+            }
+          },
+          "coverPicture": "/listing_picture/202111/20211101/Woenca5EsHMH1vGrjVBA.jpg",
+          "modifiedAt": "2022-07-14T05:04:37.293Z",
+          "updatedAt": "2026-02-07T06:36:38.641Z"
+        },
+        {
+          "id": "69421",
+          "name": "บ้านมด อพาร์ทเม้น",
+          "slug": "บ้านมด-อพาร์ทเม้น",
+          "propertyType": "APARTMENT",
+          "houseNumber": "84",
+          "street": "60/1",
+          "road": "ประชาอุทิศ ",
+          "subdistrict": "ทุ่งครุ",
+          "district": "ทุ่งครุ",
+          "province": "กรุงเทพมหานคร",
+          "distance": 1858,
+          "price": {
+            "__typename": "SearchListingPriceType",
+            "monthly": {
+              "__typename": "MonthlyPriceType",
+              "minPrice": 6500,
+              "maxPrice": 8000,
+              "type": "AMOUNT"
+            },
+            "daily": {
+              "__typename": "DailyPriceType",
+              "minPrice": 0,
+              "maxPrice": 0,
+              "type": "NO_DAILY_RENTAL"
+            },
+            "shortTerm": {
+              "__typename": "ShortTermPriceType",
+              "shortContract": true,
+              "minPrice": 7000,
+              "maxPrice": 8000,
+              "oneMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": true,
+                "minPrice": 8000,
+                "maxPrice": 8000
+              },
+              "threeMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": true,
+                "minPrice": 7000,
+                "maxPrice": 7000
+              },
+              "sixMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": true,
+                "minPrice": 7000,
+                "maxPrice": 7000
+              }
+            }
+          },
+          "coverPicture": "/listing_picture/202506/20250604/G5bTc1T7t8sbypbrEbHs.jpg",
+          "modifiedAt": "2025-08-21T07:19:31.361Z",
+          "updatedAt": "2025-08-21T07:19:31.362Z"
+        },
+        {
+          "id": "65989",
+          "name": "ซีรี่วัน ลีฟวิ่ง  ",
+          "slug": "ซีรี่วัน-ลีฟวิ่ง",
+          "propertyType": "APARTMENT",
+          "houseNumber": "1/12",
+          "street": "สุขสวัสดิ์39",
+          "road": " สุขสวัสดิ์",
+          "subdistrict": "บางพึ่ง",
+          "district": "พระประแดง",
+          "province": "สมุทรปราการ",
+          "distance": 3275,
+          "price": {
+            "__typename": "SearchListingPriceType",
+            "monthly": {
+              "__typename": "MonthlyPriceType",
+              "minPrice": 4900,
+              "maxPrice": 5500,
+              "type": "AMOUNT"
+            },
+            "daily": {
+              "__typename": "DailyPriceType",
+              "minPrice": 590,
+              "maxPrice": 690,
+              "type": "AMOUNT"
+            },
+            "shortTerm": {
+              "__typename": "ShortTermPriceType",
+              "shortContract": false,
+              "minPrice": null,
+              "maxPrice": null,
+              "oneMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "threeMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "sixMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              }
+            }
+          },
+          "coverPicture": "/listing_picture/202306/20230613/3os8qbKKieKvW3U9YYUD.jpg",
+          "modifiedAt": "2025-07-15T04:31:14.245Z",
+          "updatedAt": "2025-07-15T04:31:14.246Z"
+        },
+        {
+          "id": "62664",
+          "name": "อะริ45",
+          "slug": "อะริ45",
+          "propertyType": "APARTMENT",
+          "houseNumber": "105/737",
+          "street": "ประชาอุทิศ45",
+          "road": "ประชาอุทิศ",
+          "subdistrict": "บางมด",
+          "district": "ทุ่งครุ",
+          "province": "กรุงเทพมหานคร",
+          "distance": 648,
+          "price": {
+            "__typename": "SearchListingPriceType",
+            "monthly": {
+              "__typename": "MonthlyPriceType",
+              "minPrice": 3900,
+              "maxPrice": 4200,
+              "type": "AMOUNT"
+            },
+            "daily": {
+              "__typename": "DailyPriceType",
+              "minPrice": 600,
+              "maxPrice": 650,
+              "type": "AMOUNT"
+            },
+            "shortTerm": {
+              "__typename": "ShortTermPriceType",
+              "shortContract": false,
+              "minPrice": null,
+              "maxPrice": null,
+              "oneMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "threeMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "sixMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              }
+            }
+          },
+          "coverPicture": "/listing_picture/202504/20250413/ZzCqtE166nSc5E98sF6g.jpg",
+          "modifiedAt": "2026-10-01T10:19:08.207Z",
+          "updatedAt": "2026-11-18T04:55:47.040Z"
+        },
+        {
+          "id": "39390",
+          "name": "สบาย 45 เรสซิเดนท์",
+          "slug": "สบาย-45-เรสซิเดนท์",
+          "propertyType": "APARTMENT",
+          "houseNumber": "105/15",
+          "street": "ประชาอุทิศ45",
+          "road": "ประชาอุทิศ",
+          "subdistrict": "บางมด",
+          "district": "ทุ่งครุ",
+          "province": "กรุงเทพมหานคร",
+          "distance": 642,
+          "price": {
+            "__typename": "SearchListingPriceType",
+            "monthly": {
+              "__typename": "MonthlyPriceType",
+              "minPrice": 4000,
+              "maxPrice": 4000,
+              "type": "AMOUNT"
+            },
+            "daily": {
+              "__typename": "DailyPriceType",
+              "minPrice": 500,
+              "maxPrice": 550,
+              "type": "AMOUNT"
+            },
+            "shortTerm": {
+              "__typename": "ShortTermPriceType",
+              "shortContract": false,
+              "minPrice": null,
+              "maxPrice": null,
+              "oneMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "threeMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "sixMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              }
+            }
+          },
+          "coverPicture": "/listing_picture/202310/20231021/eCbLCH1sdZATR7iqosiH.jpg",
+          "modifiedAt": "2026-09-22T03:35:45.553Z",
+          "updatedAt": "2026-11-18T04:55:45.794Z"
+        },
+        {
+          "id": "70334",
+          "name": "พระราม 3 ซันไรส์ โฮสเทล",
+          "slug": "พระราม-3-ซันไรส์-โฮสเทล",
+          "propertyType": "APARTMENT",
+          "houseNumber": "860",
+          "street": "",
+          "road": "พระราม 3",
+          "subdistrict": "บางโคล่",
+          "district": "บางคอแหลม",
+          "province": "กรุงเทพมหานคร",
+          "distance": 4562,
+          "price": {
+            "__typename": "SearchListingPriceType",
+            "monthly": {
+              "__typename": "MonthlyPriceType",
+              "minPrice": 0,
+              "maxPrice": 0,
+              "type": "CALL"
+            },
+            "daily": {
+              "__typename": "DailyPriceType",
+              "minPrice": 550,
+              "maxPrice": 750,
+              "type": "AMOUNT"
+            },
+            "shortTerm": {
+              "__typename": "ShortTermPriceType",
+              "shortContract": false,
+              "minPrice": null,
+              "maxPrice": null,
+              "oneMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "threeMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "sixMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              }
+            }
+          },
+          "coverPicture": "/listing_picture/202511/20251114/29mhxyd4QdZTQtP9H7EU.jpg",
+          "modifiedAt": "2026-08-14T04:17:28.266Z",
+          "updatedAt": "2026-11-18T02:00:07.657Z"
+        },
+        {
+          "id": "52105",
+          "name": "พาริช เซอร์วิส อพาร์ทเม้นท์",
+          "slug": "พาริช-เซอร์วิส-อพาร์ทเม้นท์",
+          "propertyType": "APARTMENT",
+          "houseNumber": "209/1",
+          "street": "พระราม 2 ซอย 33",
+          "road": "พระราม2",
+          "subdistrict": "บางมด",
+          "district": "จอมทอง",
+          "province": "กรุงเทพมหานคร",
+          "distance": 3453,
+          "price": {
+            "__typename": "SearchListingPriceType",
+            "monthly": {
+              "__typename": "MonthlyPriceType",
+              "minPrice": 12000,
+              "maxPrice": 22000,
+              "type": "AMOUNT"
+            },
+            "daily": {
+              "__typename": "DailyPriceType",
+              "minPrice": 0,
+              "maxPrice": 0,
+              "type": "NO_DAILY_RENTAL"
+            },
+            "shortTerm": {
+              "__typename": "ShortTermPriceType",
+              "shortContract": false,
+              "minPrice": null,
+              "maxPrice": null,
+              "oneMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "threeMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "sixMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              }
+            }
+          },
+          "coverPicture": "/listing_picture/202001/20200116/P5PuRrJRQW1E8fxsmmcY.jpg",
+          "modifiedAt": "2026-06-05T07:52:15.063Z",
+          "updatedAt": "2026-11-18T01:23:12.487Z"
+        },
+        {
+          "id": "62363",
+          "name": "สุขสวัสดิ์ 11 แมนชั่น",
+          "slug": "สุขสวัสดิ์-11-แมนชั่น",
+          "propertyType": "APARTMENT",
+          "houseNumber": "217",
+          "street": "สุขสวัสดิ์11",
+          "road": "สุขสวัสดิ์",
+          "subdistrict": "บางปะกอก",
+          "district": "ราษฎร์บูรณะ",
+          "province": "กรุงเทพมหานคร",
+          "distance": 3977,
+          "price": {
+            "__typename": "SearchListingPriceType",
+            "monthly": {
+              "__typename": "MonthlyPriceType",
+              "minPrice": 2700,
+              "maxPrice": 4500,
+              "type": "AMOUNT"
+            },
+            "daily": {
+              "__typename": "DailyPriceType",
+              "minPrice": 300,
+              "maxPrice": 500,
+              "type": "AMOUNT"
+            },
+            "shortTerm": {
+              "__typename": "ShortTermPriceType",
+              "shortContract": true,
+              "minPrice": 2700,
+              "maxPrice": 6000,
+              "oneMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": true,
+                "minPrice": 6000,
+                "maxPrice": 6000
+              },
+              "threeMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": true,
+                "minPrice": 4500,
+                "maxPrice": 4500
+              },
+              "sixMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": true,
+                "minPrice": 2700,
+                "maxPrice": 3400
+              }
+            }
+          },
+          "coverPicture": "/listing_picture/202311/20231121/uC34vd88HzpgT91gczvN.jpg",
+          "modifiedAt": "2025-01-22T06:24:33.905Z",
+          "updatedAt": "2026-11-17T14:12:30.452Z"
+        },
+        {
+          "id": "7871",
+          "name": "THE R00M 61",
+          "slug": "the-r00m-61",
+          "propertyType": "APARTMENT",
+          "houseNumber": "144",
+          "street": "ประชาอุทิศ61แยก2",
+          "road": "ประชาอุทิศ61",
+          "subdistrict": "บางมด",
+          "district": "ทุ่งครุ",
+          "province": "กรุงเทพมหานคร",
+          "distance": 1140,
+          "price": {
+            "__typename": "SearchListingPriceType",
+            "monthly": {
+              "__typename": "MonthlyPriceType",
+              "minPrice": 5500,
+              "maxPrice": 5500,
+              "type": "AMOUNT"
+            },
+            "daily": {
+              "__typename": "DailyPriceType",
+              "minPrice": 500,
+              "maxPrice": 700,
+              "type": "AMOUNT"
+            },
+            "shortTerm": {
+              "__typename": "ShortTermPriceType",
+              "shortContract": false,
+              "minPrice": null,
+              "maxPrice": null,
+              "oneMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "threeMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "sixMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              }
+            }
+          },
+          "coverPicture": "/listing_picture/202308/20230829/53yZZKWt9x6H3LG322kQ.jpg",
+          "modifiedAt": "2025-09-22T10:10:54.914Z",
+          "updatedAt": "2026-11-17T13:15:51.331Z"
+        },
+        {
+          "id": "70008",
+          "name": "2 ห้องสุดท้าย ห้องพักติดถนนพระราม 2 โทร 0859776876เลย!",
+          "slug": "2-ห้องสุดท้าย-ห้องพักติดถนนพระราม-2-โทร-0859776876เลย",
+          "propertyType": "APARTMENT",
+          "houseNumber": "440",
+          "street": "",
+          "road": "ืิ พระรามที่ 2 ",
+          "subdistrict": "บางมด",
+          "district": "จอมทอง",
+          "province": "กรุงเทพมหานคร",
+          "distance": 4120,
+          "price": {
+            "__typename": "SearchListingPriceType",
+            "monthly": {
+              "__typename": "MonthlyPriceType",
+              "minPrice": 2500,
+              "maxPrice": 2700,
+              "type": "AMOUNT"
+            },
+            "daily": {
+              "__typename": "DailyPriceType",
+              "minPrice": 0,
+              "maxPrice": 0,
+              "type": "NO_DAILY_RENTAL"
+            },
+            "shortTerm": {
+              "__typename": "ShortTermPriceType",
+              "shortContract": false,
+              "minPrice": null,
+              "maxPrice": null,
+              "oneMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "threeMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "sixMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              }
+            }
+          },
+          "coverPicture": "/listing_picture/202509/20250916/abPe9i8q14namxJuHseG.jpg",
+          "modifiedAt": "2026-11-18T00:42:59.207Z",
+          "updatedAt": "2026-11-18T00:42:59.208Z"
+        },
+        {
+          "id": "63756",
+          "name": "หอพักหญิงพรนิษฐา",
+          "slug": "หอพักหญิงพรนิษฐา",
+          "propertyType": "APARTMENT",
+          "houseNumber": "12",
+          "street": "ประชาอุทิศ 4",
+          "road": "ประชาอุทิศ",
+          "subdistrict": "ราษฎร์บูรณะ",
+          "district": "ราษฎร์บูรณะ",
+          "province": "กรุงเทพมหานคร",
+          "distance": 2100,
+          "price": {
+            "__typename": "SearchListingPriceType",
+            "monthly": {
+              "__typename": "MonthlyPriceType",
+              "minPrice": 1650,
+              "maxPrice": 2300,
+              "type": "AMOUNT"
+            },
+            "daily": {
+              "__typename": "DailyPriceType",
+              "minPrice": 0,
+              "maxPrice": 0,
+              "type": "NO_DAILY_RENTAL"
+            },
+            "shortTerm": {
+              "__typename": "ShortTermPriceType",
+              "shortContract": true,
+              "minPrice": 1000,
+              "maxPrice": 1000,
+              "oneMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "threeMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": true,
+                "minPrice": 1000,
+                "maxPrice": 1000
+              },
+              "sixMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              }
+            }
+          },
+          "coverPicture": "/listing_picture/202207/20220717/SWiRqHz9RvmgR8GX1i3L.jpg",
+          "modifiedAt": "2026-08-19T01:49:28.569Z",
+          "updatedAt": "2026-11-17T06:14:55.751Z"
+        },
+        {
+          "id": "63019",
+          "name": "R-living",
+          "slug": "r-living",
+          "propertyType": "APARTMENT",
+          "houseNumber": "19",
+          "street": "",
+          "road": "พุทธบูชา",
+          "subdistrict": "บางมด",
+          "district": "ทุ่งครุ",
+          "province": "กรุงเทพมหานคร",
+          "distance": 1325,
+          "price": {
+            "__typename": "SearchListingPriceType",
+            "monthly": {
+              "__typename": "MonthlyPriceType",
+              "minPrice": 4500,
+              "maxPrice": 4500,
+              "type": "AMOUNT"
+            },
+            "daily": {
+              "__typename": "DailyPriceType",
+              "minPrice": 0,
+              "maxPrice": 0,
+              "type": "NO_DAILY_RENTAL"
+            },
+            "shortTerm": {
+              "__typename": "ShortTermPriceType",
+              "shortContract": false,
+              "minPrice": null,
+              "maxPrice": null,
+              "oneMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "threeMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "sixMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              }
+            }
+          },
+          "coverPicture": "/listing_picture/202504/20250424/sb7nzViyG26xoLBx9vUn.jpg",
+          "modifiedAt": "2026-07-20T07:18:02.721Z",
+          "updatedAt": "2026-11-17T00:05:38.869Z"
+        },
+        {
+          "id": "57717",
+          "name": "เมตตาแมนชั่น",
+          "slug": "เมตตาแมนชั่น--2",
+          "propertyType": "APARTMENT",
+          "houseNumber": "23",
+          "street": "สุขสวัสดิ์ 66",
+          "road": "สุขสวัสดิ์",
+          "subdistrict": "บางครุ",
+          "district": "พระประแดง",
+          "province": "สมุทรปราการ",
+          "distance": 2970,
+          "price": {
+            "__typename": "SearchListingPriceType",
+            "monthly": {
+              "__typename": "MonthlyPriceType",
+              "minPrice": 2500,
+              "maxPrice": 4000,
+              "type": "AMOUNT"
+            },
+            "daily": {
+              "__typename": "DailyPriceType",
+              "minPrice": 450,
+              "maxPrice": 450,
+              "type": "AMOUNT"
+            },
+            "shortTerm": {
+              "__typename": "ShortTermPriceType",
+              "shortContract": false,
+              "minPrice": null,
+              "maxPrice": null,
+              "oneMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "threeMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "sixMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              }
+            }
+          },
+          "coverPicture": "/listing_picture/202103/20210302/9QaCPHTthHq2keFKZMVL.jpg",
+          "modifiedAt": "2025-02-16T03:09:31.246Z",
+          "updatedAt": "2026-11-16T03:15:58.456Z"
+        },
+        {
+          "id": "33674",
+          "name": "จี จี สุขสวัสดิ์58",
+          "slug": "จี-จี-สุขสวัสดิ์58",
+          "propertyType": "APARTMENT",
+          "houseNumber": "147/2",
+          "street": "สุขสวัสดิ์58",
+          "road": "สุุขสวัสดิ์",
+          "subdistrict": "ราษฎร์บูรณะ",
+          "district": "ราษฎร์บูรณะ",
+          "province": "กรุงเทพมหานคร",
+          "distance": 2181,
+          "price": {
+            "__typename": "SearchListingPriceType",
+            "monthly": {
+              "__typename": "MonthlyPriceType",
+              "minPrice": 1900,
+              "maxPrice": 2000,
+              "type": "AMOUNT"
+            },
+            "daily": {
+              "__typename": "DailyPriceType",
+              "minPrice": 0,
+              "maxPrice": 0,
+              "type": "NO_DAILY_RENTAL"
+            },
+            "shortTerm": {
+              "__typename": "ShortTermPriceType",
+              "shortContract": false,
+              "minPrice": null,
+              "maxPrice": null,
+              "oneMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "threeMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "sixMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              }
+            }
+          },
+          "coverPicture": "/listing_picture/201902/20190207/6PL2B4jJmKA1eyfN7mBx.jpg",
+          "modifiedAt": "2026-01-23T06:32:34.764Z",
+          "updatedAt": "2026-11-15T09:05:36.995Z"
+        },
+        {
+          "id": "71369",
+          "name": "ประชาอุทิศเพลส",
+          "slug": "ประชาอุทิศเพลส",
+          "propertyType": "APARTMENT",
+          "houseNumber": "2/1",
+          "street": "ประชาอุทิศ72/1",
+          "road": "ประชาอุทิศ",
+          "subdistrict": "ทุ่งครุ",
+          "district": "ทุ่งครุ",
+          "province": "กรุงเทพมหานคร",
+          "distance": 2580,
+          "price": {
+            "__typename": "SearchListingPriceType",
+            "monthly": {
+              "__typename": "MonthlyPriceType",
+              "minPrice": 4200,
+              "maxPrice": 4600,
+              "type": "AMOUNT"
+            },
+            "daily": {
+              "__typename": "DailyPriceType",
+              "minPrice": 0,
+              "maxPrice": 0,
+              "type": "NO_DAILY_RENTAL"
+            },
+            "shortTerm": {
+              "__typename": "ShortTermPriceType",
+              "shortContract": true,
+              "minPrice": 4200,
+              "maxPrice": 4600,
+              "oneMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": true,
+                "minPrice": 4200,
+                "maxPrice": 4600
+              },
+              "threeMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": true,
+                "minPrice": 4200,
+                "maxPrice": 4600
+              },
+              "sixMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": true,
+                "minPrice": 4200,
+                "maxPrice": 4600
+              }
+            }
+          },
+          "coverPicture": "/listing_picture/202608/20260823/L628XLkXe74kXr8omZXs.jpg",
+          "modifiedAt": "2026-10-26T03:13:49.000Z",
+          "updatedAt": "2026-11-14T04:03:01.557Z"
+        },
+        {
+          "id": "57782",
+          "name": "ห้องพักพระราม2-พุทธบูชา",
+          "slug": "ห้องพักพระราม2-พุทธบูชา",
+          "propertyType": "APARTMENT",
+          "houseNumber": "5/1",
+          "street": "พุทธบูชา 7",
+          "road": "พุทธบูชา",
+          "subdistrict": "บางมด",
+          "district": "จอมทอง",
+          "province": "กรุงเทพมหานคร",
+          "distance": 3402,
+          "price": {
+            "__typename": "SearchListingPriceType",
+            "monthly": {
+              "__typename": "MonthlyPriceType",
+              "minPrice": 2000,
+              "maxPrice": 3500,
+              "type": "AMOUNT"
+            },
+            "daily": {
+              "__typename": "DailyPriceType",
+              "minPrice": 0,
+              "maxPrice": 0,
+              "type": "NO_DAILY_RENTAL"
+            },
+            "shortTerm": {
+              "__typename": "ShortTermPriceType",
+              "shortContract": false,
+              "minPrice": null,
+              "maxPrice": null,
+              "oneMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "threeMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "sixMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              }
+            }
+          },
+          "coverPicture": "/listing_picture/202011/20201128/erw9yWcFLYbii89KcJef.jpg",
+          "modifiedAt": "2026-03-03T08:16:04.125Z",
+          "updatedAt": "2026-11-13T04:02:21.007Z"
+        },
+        {
+          "id": "1437",
+          "name": "แมนชั่น179",
+          "slug": "แมนชั่น179",
+          "propertyType": "APARTMENT",
+          "houseNumber": "403 ม.1",
+          "street": "ซ.ทรัพย์บุญชัย3 ",
+          "road": "ถ.ประชาอุทิศ79 แยก9",
+          "subdistrict": "ทุ่งครุ",
+          "district": "ทุ่งครุ",
+          "province": "กรุงเทพมหานคร",
+          "distance": 2458,
+          "price": {
+            "__typename": "SearchListingPriceType",
+            "monthly": {
+              "__typename": "MonthlyPriceType",
+              "minPrice": 2300,
+              "maxPrice": 3500,
+              "type": "AMOUNT"
+            },
+            "daily": {
+              "__typename": "DailyPriceType",
+              "minPrice": 0,
+              "maxPrice": 0,
+              "type": "NO_DAILY_RENTAL"
+            },
+            "shortTerm": {
+              "__typename": "ShortTermPriceType",
+              "shortContract": false,
+              "minPrice": null,
+              "maxPrice": null,
+              "oneMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "threeMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "sixMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              }
+            }
+          },
+          "coverPicture": "/listing_picture/201209/20120925/s7JvDMwpp5a7wyGLRUwZ.jpg",
+          "modifiedAt": "2016-04-01T14:25:33.899Z",
+          "updatedAt": "2026-11-13T03:46:05.048Z"
+        },
+        {
+          "id": "66678",
+          "name": "หอพัก กรีนไลฟ์เพลส greenlifeplace บางมด ใกล้ มจธ เดินไปเรียนได้",
+          "slug": "หอพัก-กรีนไลฟ์เพลส-greenlifeplace-บางมด-ใกล้-มจธ-เดินไปเรียนได้",
+          "propertyType": "APARTMENT",
+          "houseNumber": "11/1",
+          "street": "ประชาอุทิศ42",
+          "road": "ประชาอุทิศ",
+          "subdistrict": "บางมด",
+          "district": "ทุ่งครุ",
+          "province": "กรุงเทพมหานคร",
+          "distance": 338,
+          "price": {
+            "__typename": "SearchListingPriceType",
+            "monthly": {
+              "__typename": "MonthlyPriceType",
+              "minPrice": 4400,
+              "maxPrice": 5500,
+              "type": "AMOUNT"
+            },
+            "daily": {
+              "__typename": "DailyPriceType",
+              "minPrice": 0,
+              "maxPrice": 0,
+              "type": "NO_DAILY_RENTAL"
+            },
+            "shortTerm": {
+              "__typename": "ShortTermPriceType",
+              "shortContract": false,
+              "minPrice": null,
+              "maxPrice": null,
+              "oneMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "threeMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "sixMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              }
+            }
+          },
+          "coverPicture": "/listing_picture/202411/20241103/BbCnGAtcVPbQTFXKcPss.jpg",
+          "modifiedAt": "2026-03-28T07:11:18.734Z",
+          "updatedAt": "2026-11-12T11:03:05.817Z"
+        },
+        {
+          "id": "71841",
+          "name": "ศรีไทยคอนโด",
+          "slug": "ศรีไทยคอนโด--3d1e0514",
+          "propertyType": "APARTMENT",
+          "houseNumber": "402",
+          "street": "ประชาอุทิศ33",
+          "road": "ประชาอุทิศ",
+          "subdistrict": "บางมด",
+          "district": "ทุ่งครุ",
+          "province": "กรุงเทพมหานคร",
+          "distance": 1457,
+          "price": {
+            "__typename": "SearchListingPriceType",
+            "monthly": {
+              "__typename": "MonthlyPriceType",
+              "minPrice": 1500,
+              "maxPrice": 1500,
+              "type": "AMOUNT"
+            },
+            "daily": {
+              "__typename": "DailyPriceType",
+              "minPrice": 0,
+              "maxPrice": 0,
+              "type": "NO_DAILY_RENTAL"
+            },
+            "shortTerm": {
+              "__typename": "ShortTermPriceType",
+              "shortContract": false,
+              "minPrice": null,
+              "maxPrice": null,
+              "oneMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "threeMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "sixMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              }
+            }
+          },
+          "coverPicture": "/listing_picture/202611/20261109/PpU1ZjnAV9n8tx5SsvZW.jpg",
+          "modifiedAt": "2026-11-12T08:19:12.172Z",
+          "updatedAt": "2026-11-12T08:19:12.172Z"
+        },
+        {
+          "id": "53335",
+          "name": "บ้านชุ่มเย็น",
+          "slug": "บ้านชุ่มเย็น",
+          "propertyType": "APARTMENT",
+          "houseNumber": "15",
+          "street": "สุขสวัสดิ์ 38",
+          "road": "สุขสวัสดิ์",
+          "subdistrict": "ราษฎร์บูรณะ",
+          "district": "ราษฎร์บูรณะ",
+          "province": "กรุงเทพมหานคร",
+          "distance": 2397,
+          "price": {
+            "__typename": "SearchListingPriceType",
+            "monthly": {
+              "__typename": "MonthlyPriceType",
+              "minPrice": 2000,
+              "maxPrice": 2000,
+              "type": "AMOUNT"
+            },
+            "daily": {
+              "__typename": "DailyPriceType",
+              "minPrice": 0,
+              "maxPrice": 0,
+              "type": "NO_DAILY_RENTAL"
+            },
+            "shortTerm": {
+              "__typename": "ShortTermPriceType",
+              "shortContract": false,
+              "minPrice": null,
+              "maxPrice": null,
+              "oneMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "threeMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "sixMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              }
+            }
+          },
+          "coverPicture": "/listing_picture/202305/20230506/KFzc59bnrA2feKkAZZAh.jpg",
+          "modifiedAt": "2022-07-17T00:51:03.899Z",
+          "updatedAt": "2026-11-04T06:30:22.049Z"
+        },
+        {
+          "id": "46800",
+          "name": "อพาร์ทเม้นท์ เปิดใหม่ ใกล้โรงเรียนรุ่งอรุณ/สถาบันอาศรมศิลป์",
+          "slug": "อพาร์ทเม้นท์-เปิดใหม่-ใกล้โรงเรียนรุ่งอรุณ-สถาบันอาศรมศิลป์",
+          "propertyType": "APARTMENT",
+          "houseNumber": "-",
+          "street": "ซอยวัดยายร่ม (อนามัยงามเจริญ25)",
+          "road": "พระราม2",
+          "subdistrict": "ท่าข้าม",
+          "district": "บางขุนเทียน",
+          "province": "กรุงเทพมหานคร",
+          "distance": 2764,
+          "price": {
+            "__typename": "SearchListingPriceType",
+            "monthly": {
+              "__typename": "MonthlyPriceType",
+              "minPrice": 3000,
+              "maxPrice": 4000,
+              "type": "AMOUNT"
+            },
+            "daily": {
+              "__typename": "DailyPriceType",
+              "minPrice": 0,
+              "maxPrice": 0,
+              "type": "NO_DAILY_RENTAL"
+            },
+            "shortTerm": {
+              "__typename": "ShortTermPriceType",
+              "shortContract": false,
+              "minPrice": null,
+              "maxPrice": null,
+              "oneMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "threeMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "sixMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              }
+            }
+          },
+          "coverPicture": "/listing_picture/201811/20181128/6jezVLuCZBraCpm5GeeF.jpg",
+          "modifiedAt": "2022-04-08T08:48:44.365Z",
+          "updatedAt": "2026-11-04T05:58:59.749Z"
+        },
+        {
+          "id": "8069",
+          "name": "สุทธิจารีแมนชั่น ",
+          "slug": "สุทธิจารีแมนชั่น",
+          "propertyType": "APARTMENT",
+          "houseNumber": "519/2",
+          "street": "ประชาอุทิศ 54 แยกมิตรไมตรี 5",
+          "road": "ประชาอุทิศ",
+          "subdistrict": "ทุ่งครุ",
+          "district": "ทุ่งครุ",
+          "province": "กรุงเทพมหานคร",
+          "distance": 1302,
+          "price": {
+            "__typename": "SearchListingPriceType",
+            "monthly": {
+              "__typename": "MonthlyPriceType",
+              "minPrice": 2500,
+              "maxPrice": 2500,
+              "type": "AMOUNT"
+            },
+            "daily": {
+              "__typename": "DailyPriceType",
+              "minPrice": 0,
+              "maxPrice": 0,
+              "type": "NO_DAILY_RENTAL"
+            },
+            "shortTerm": {
+              "__typename": "ShortTermPriceType",
+              "shortContract": false,
+              "minPrice": null,
+              "maxPrice": null,
+              "oneMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "threeMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "sixMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              }
+            }
+          },
+          "coverPicture": "/listing_picture/201309/20130912/52qFJsXVqsewhXRwMBoB.jpg",
+          "modifiedAt": "2025-04-05T04:51:31.324Z",
+          "updatedAt": "2026-11-04T04:33:44.653Z"
+        },
+        {
+          "id": "47746",
+          "name": "LOFT39",
+          "slug": "loft39",
+          "propertyType": "APARTMENT",
+          "houseNumber": "39",
+          "street": "สุขสวัสดิ์30 แยก10",
+          "road": "สุขสวัสดิ์",
+          "subdistrict": "บางปะกอก",
+          "district": "ราษฎร์บูรณะ",
+          "province": "กรุงเทพมหานคร",
+          "distance": 1646,
+          "price": {
+            "__typename": "SearchListingPriceType",
+            "monthly": {
+              "__typename": "MonthlyPriceType",
+              "minPrice": 3900,
+              "maxPrice": 4000,
+              "type": "AMOUNT"
+            },
+            "daily": {
+              "__typename": "DailyPriceType",
+              "minPrice": 800,
+              "maxPrice": 800,
+              "type": "AMOUNT"
+            },
+            "shortTerm": {
+              "__typename": "ShortTermPriceType",
+              "shortContract": false,
+              "minPrice": null,
+              "maxPrice": null,
+              "oneMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "threeMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "sixMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              }
+            }
+          },
+          "coverPicture": "/listing_picture/201902/20190201/n8sPbcwiLFMeizW5RypM.jpg",
+          "modifiedAt": "2025-06-26T04:25:19.481Z",
+          "updatedAt": "2026-11-04T02:19:58.715Z"
+        },
+        {
+          "id": "70994",
+          "name": "บ้านชลธร",
+          "slug": "บ้านชลธร",
+          "propertyType": "APARTMENT",
+          "houseNumber": "7/2",
+          "street": "33",
+          "road": "พระราม 2",
+          "subdistrict": "บางมด",
+          "district": "จอมทอง",
+          "province": "กรุงเทพมหานคร",
+          "distance": 4176,
+          "price": {
+            "__typename": "SearchListingPriceType",
+            "monthly": {
+              "__typename": "MonthlyPriceType",
+              "minPrice": 3000,
+              "maxPrice": 3800,
+              "type": "AMOUNT"
+            },
+            "daily": {
+              "__typename": "DailyPriceType",
+              "minPrice": 0,
+              "maxPrice": 0,
+              "type": "NO_DAILY_RENTAL"
+            },
+            "shortTerm": {
+              "__typename": "ShortTermPriceType",
+              "shortContract": false,
+              "minPrice": null,
+              "maxPrice": null,
+              "oneMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "threeMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "sixMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              }
+            }
+          },
+          "coverPicture": "/listing_picture/202604/20260412/gWyoFpZFzobPW4ZU5ZHs.jpg",
+          "modifiedAt": "2026-10-10T14:39:01.430Z",
+          "updatedAt": "2026-11-03T17:49:52.735Z"
+        },
+        {
+          "id": "12133",
+          "name": "S60 สุขสวัสดิ์60 อพาร์ทเมนท์ ห้องพัก สุขสวัสดิ์ ราษฏร์บูรณะ เดือน 2,500-4,000บ/ด วัน400บ FREEwifi",
+          "slug": "s60-สุขสวัสดิ์60-อพาร์ทเมนท์-ห้องพัก-สุขสวัสดิ์-ราษฏร์บูรณะ-เดือน-2-500-4-000บ-ด-วัน400บ-freewifi",
+          "propertyType": "APARTMENT",
+          "houseNumber": "1504",
+          "street": "สุขสวัสดิ์ 60",
+          "road": "สุขสวัสดิ์",
+          "subdistrict": "ราษฎร์บูรณะ",
+          "district": "ราษฎร์บูรณะ",
+          "province": "กรุงเทพมหานคร",
+          "distance": 2638,
+          "price": {
+            "__typename": "SearchListingPriceType",
+            "monthly": {
+              "__typename": "MonthlyPriceType",
+              "minPrice": 2500,
+              "maxPrice": 4000,
+              "type": "AMOUNT"
+            },
+            "daily": {
+              "__typename": "DailyPriceType",
+              "minPrice": 0,
+              "maxPrice": 0,
+              "type": "CALL"
+            },
+            "shortTerm": {
+              "__typename": "ShortTermPriceType",
+              "shortContract": false,
+              "minPrice": null,
+              "maxPrice": null,
+              "oneMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "threeMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "sixMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              }
+            }
+          },
+          "coverPicture": "/listing_picture/201501/20150125/DE6iDH2f9KRCdViXCPDn.jpg",
+          "modifiedAt": "2026-01-06T10:17:44.148Z",
+          "updatedAt": "2026-11-03T12:01:33.466Z"
+        },
+        {
+          "id": "28570",
+          "name": "อาดา อพาร์ทเมนท์ ราษฎร์บูรณะ บางปะกอก สุขสวัสดิ์ คลองสาน เจริญนคร บุคคโล กสิกรไทย สำนักงานใหญ่",
+          "slug": "อาดา-อพาร์ทเมนท์-ราษฎร์บูรณะ-บางปะกอก-สุขสวัสดิ์-คลองสาน-เจริญนคร-บุคคโล-กสิกรไทย-สำนักงานใหญ่",
+          "propertyType": "APARTMENT",
+          "houseNumber": "1",
+          "street": "ราษฎร์บูรณะ 8",
+          "road": "ราษฎร์บูรณะ",
+          "subdistrict": "บางปะกอก",
+          "district": "ราษฎร์บูรณะ",
+          "province": "กรุงเทพมหานคร",
+          "distance": 3974,
+          "price": {
+            "__typename": "SearchListingPriceType",
+            "monthly": {
+              "__typename": "MonthlyPriceType",
+              "minPrice": 4500,
+              "maxPrice": 7500,
+              "type": "AMOUNT"
+            },
+            "daily": {
+              "__typename": "DailyPriceType",
+              "minPrice": 0,
+              "maxPrice": 0,
+              "type": "NO_DAILY_RENTAL"
+            },
+            "shortTerm": {
+              "__typename": "ShortTermPriceType",
+              "shortContract": true,
+              "minPrice": 6500,
+              "maxPrice": 7500,
+              "oneMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": true,
+                "minPrice": 7500,
+                "maxPrice": 7500
+              },
+              "threeMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": true,
+                "minPrice": 7000,
+                "maxPrice": 7000
+              },
+              "sixMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": true,
+                "minPrice": 6500,
+                "maxPrice": 6500
+              }
+            }
+          },
+          "coverPicture": "/listing_picture/202502/20250215/XPhZo1FmS5V79BPnamz3.jpg",
+          "modifiedAt": "2025-07-22T02:25:05.176Z",
+          "updatedAt": "2026-11-03T01:41:21.538Z"
+        },
+        {
+          "id": "49468",
+          "name": "ยู อพาร์ทเมนท์ สุขสวัสดิ์ ราษฎร์บูรณะ โลตัส บางปะกอก โรงพยาบาล บางปะกอก",
+          "slug": "ยู-อพาร์ทเมนท์-สุขสวัสดิ์-ราษฎร์บูรณะ-โลตัส-บางปะกอก-โรงพยาบาล-บางปะกอก",
+          "propertyType": "APARTMENT",
+          "houseNumber": "320",
+          "street": "สุขสวัสดิ์ 29",
+          "road": "สุขสวัสดิ์",
+          "subdistrict": "ราษฎร์บูรณะ",
+          "district": "ราษฎร์บูรณะ",
+          "province": "กรุงเทพมหานคร",
+          "distance": 2943,
+          "price": {
+            "__typename": "SearchListingPriceType",
+            "monthly": {
+              "__typename": "MonthlyPriceType",
+              "minPrice": 4000,
+              "maxPrice": 4500,
+              "type": "AMOUNT"
+            },
+            "daily": {
+              "__typename": "DailyPriceType",
+              "minPrice": 0,
+              "maxPrice": 0,
+              "type": "NO_DAILY_RENTAL"
+            },
+            "shortTerm": {
+              "__typename": "ShortTermPriceType",
+              "shortContract": false,
+              "minPrice": null,
+              "maxPrice": null,
+              "oneMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "threeMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "sixMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              }
+            }
+          },
+          "coverPicture": "/listing_picture/201910/20191030/NyTZK6YS7CpvweUetDdh.jpg",
+          "modifiedAt": "2026-01-29T02:27:51.436Z",
+          "updatedAt": "2026-11-02T09:01:31.994Z"
+        },
+        {
+          "id": "70307",
+          "name": "วี.พี.อพาร์ตเมนต์ (ตึกสีเขียว)",
+          "slug": "วี-พี-อพาร์ตเมนต์-ตึกสีเขียว",
+          "propertyType": "APARTMENT",
+          "houseNumber": "29 68",
+          "street": "พระราม 2 ซอย 25",
+          "road": "พระราม 2",
+          "subdistrict": "บางมด",
+          "district": "จอมทอง",
+          "province": "กรุงเทพมหานคร",
+          "distance": 3197,
+          "price": {
+            "__typename": "SearchListingPriceType",
+            "monthly": {
+              "__typename": "MonthlyPriceType",
+              "minPrice": 2300,
+              "maxPrice": 2400,
+              "type": "AMOUNT"
+            },
+            "daily": {
+              "__typename": "DailyPriceType",
+              "minPrice": 0,
+              "maxPrice": 0,
+              "type": "NO_DAILY_RENTAL"
+            },
+            "shortTerm": {
+              "__typename": "ShortTermPriceType",
+              "shortContract": false,
+              "minPrice": null,
+              "maxPrice": null,
+              "oneMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "threeMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "sixMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              }
+            }
+          },
+          "coverPicture": "/listing_picture/202511/20251107/RQctA3aEhS82hiZahQef.jpg",
+          "modifiedAt": "2026-11-02T04:27:44.312Z",
+          "updatedAt": "2026-11-02T04:27:44.313Z"
+        },
+        {
+          "id": "69759",
+          "name": "V.P. Apartment",
+          "slug": "v-p-apartment--3d390511",
+          "propertyType": "APARTMENT",
+          "houseNumber": "230/1",
+          "street": "พระราม 2 ซอย 25",
+          "road": "พระราม 2",
+          "subdistrict": "บางมด",
+          "district": "จอมทอง",
+          "province": "กรุงเทพมหานคร",
+          "distance": 3192,
+          "price": {
+            "__typename": "SearchListingPriceType",
+            "monthly": {
+              "__typename": "MonthlyPriceType",
+              "minPrice": 2500,
+              "maxPrice": 3300,
+              "type": "AMOUNT"
+            },
+            "daily": {
+              "__typename": "DailyPriceType",
+              "minPrice": 0,
+              "maxPrice": 0,
+              "type": "NO_DAILY_RENTAL"
+            },
+            "shortTerm": {
+              "__typename": "ShortTermPriceType",
+              "shortContract": false,
+              "minPrice": null,
+              "maxPrice": null,
+              "oneMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "threeMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "sixMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              }
+            }
+          },
+          "coverPicture": "/listing_picture/202508/20250821/8r3vZf8MmHE1UgGNciB9.jpg",
+          "modifiedAt": "2026-08-06T09:06:31.398Z",
+          "updatedAt": "2026-11-02T04:27:17.571Z"
+        },
+        {
+          "id": "2413",
+          "name": "บ้านอินทุ์อร",
+          "slug": "บ้านอินทุ์อร",
+          "propertyType": "APARTMENT",
+          "houseNumber": "392",
+          "street": "ซ.ซ.สาธุประดิษฐ์ 58  ",
+          "road": "ถ.สาธุประดิษฐ์ 58",
+          "subdistrict": "บางโพงพาง",
+          "district": "ยานนาวา",
+          "province": "กรุงเทพมหานคร",
+          "distance": 5029,
+          "price": {
+            "__typename": "SearchListingPriceType",
+            "monthly": {
+              "__typename": "MonthlyPriceType",
+              "minPrice": 4500,
+              "maxPrice": 4500,
+              "type": "AMOUNT"
+            },
+            "daily": {
+              "__typename": "DailyPriceType",
+              "minPrice": 0,
+              "maxPrice": 0,
+              "type": "NO_DAILY_RENTAL"
+            },
+            "shortTerm": {
+              "__typename": "ShortTermPriceType",
+              "shortContract": false,
+              "minPrice": null,
+              "maxPrice": null,
+              "oneMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "threeMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              },
+              "sixMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": false,
+                "minPrice": null,
+                "maxPrice": null
+              }
+            }
+          },
+          "coverPicture": "/listing_picture/202102/20210204/wcNxceCMjgMPmFsACHA2.jpg",
+          "modifiedAt": "2026-05-13T00:06:52.714Z",
+          "updatedAt": "2026-11-02T00:47:23.394Z"
+        },
+        {
+          "id": "60627",
+          "name": "บ้านริมน้ำ(ใกล้ Terminal21 และ Tree on Three) - 1ห้องสุดท้าย",
+          "slug": "บ้านริมน้ำ-ใกล้-terminal21-และ-tree-on-three-1ห้องสุดท้าย",
+          "propertyType": "APARTMENT",
+          "houseNumber": "298",
+          "street": "เจริญกรุง107",
+          "road": "เจริญกรุง",
+          "subdistrict": "บางคอแหลม",
+          "district": "บางคอแหลม",
+          "province": "กรุงเทพมหานคร",
+          "distance": 4933,
+          "price": {
+            "__typename": "SearchListingPriceType",
+            "monthly": {
+              "__typename": "MonthlyPriceType",
+              "minPrice": 4600,
+              "maxPrice": 4600,
+              "type": "AMOUNT"
+            },
+            "daily": {
+              "__typename": "DailyPriceType",
+              "minPrice": 0,
+              "maxPrice": 0,
+              "type": "NO_DAILY_RENTAL"
+            },
+            "shortTerm": {
+              "__typename": "ShortTermPriceType",
+              "shortContract": true,
+              "minPrice": 4900,
+              "maxPrice": 5300,
+              "oneMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": true,
+                "minPrice": 5300,
+                "maxPrice": 5300
+              },
+              "threeMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": true,
+                "minPrice": 5100,
+                "maxPrice": 5100
+              },
+              "sixMonth": {
+                "__typename": "ShortTermPriceByType",
+                "shortContract": true,
+                "minPrice": 4900,
+                "maxPrice": 4900
+              }
+            }
+          },
+          "coverPicture": "/listing_picture/202107/20210703/2PCAYbudubd9EEhQ6S6V.jpg",
+          "modifiedAt": "2026-11-01T14:05:30.870Z",
+          "updatedAt": "2026-11-01T14:05:49.514Z"
+        }
+      ],
+      "condos": [
+        {
+          "id": "6122718",
+          "project": {
+            "__typename": "ProjectForSearchListingType",
+            "id": "4491",
+            "name": "ซิม พระราม 3 - สุขสวัสดิ์",
+            "nameEnglish": "Xim Rama 3 - Suksawat",
+            "logo": "/pictures/202209/20220909/cCvTotsiwoVdukX74yWL/bb6e1093.jpg",
+            "coverPicture": "/pictures/202503/20250305/JJj4h2Qq3kms8js62ASL/be7210af.jpg",
+            "address": "พระประแดง สมุทรปราการ",
+            "slug": "xim-rama-3-suksawat"
+          },
+          "slug": "ให้เช่า-xim-condo-สุขสวัสดิ์-พระราม-3-ชั้น-30-วิวแม่น้ำ-1-ห้องนอน-31-ตร-ม-เฟอร์ครบ-พร้อมอยู่-12-500-บาท-เดือน",
+          "postType": "FOR_RENT",
+          "propertyType": "CONDO",
+          "price": {
+            "__typename": "PriceType",
+            "forRent": {
+              "__typename": "ForRent",
+              "monthly": {
+                "__typename": "MonthlyForRentType",
+                "type": "AMOUNT",
+                "price": 12500
+              },
+              "daily": {
+                "__typename": "DailyForRentType",
+                "type": "NO_DAILY_RENTAL",
+                "price": null
+              }
+            },
+            "forSale": {
+              "__typename": "ForSaleType",
+              "type": null,
+              "price": null
+            },
+            "forSaleDownPayment": {
+              "__typename": "ForSaleDownPaymentType",
+              "type": null,
+              "paid": null,
+              "profit": null
+            },
+            "forSaleDeposit": {
+              "__typename": "ForSaleDepositType",
+              "type": null,
+              "paid": null,
+              "profit": null
+            }
+          },
+          "roomInformation": {
+            "__typename": "RoomInformationType",
+            "numberOfBed": 1,
+            "numberOfBath": 1,
+            "roomArea": 31,
+            "onFloor": "30",
+            "roomType": "ONE_BED_ROOM"
+          },
+          "coverPicture": "/pictures/202606/20260604/ik6UygyXJfBznWyjeNSb/be7210af.jpg",
+          "modifiedAt": "2026-11-11T01:43:32.663Z",
+          "updatedAt": "2026-11-18T04:10:41.293Z"
+        },
+        {
+          "id": "6326628",
+          "project": {
+            "__typename": "ProjectForSearchListingType",
+            "id": "11200",
+            "name": "เคฟ ลูมินัส บางมด",
+            "nameEnglish": "Kave Luminous Bangmod",
+            "logo": "/pictures/202405/20240529/CiLidWeSnMnxBygEoZNR/bb6e1093.jpg",
+            "coverPicture": "/pictures/202605/20260521/XKfiVz8AUQ6FU8DMy43d/be7210af.jpg",
+            "address": "ทุ่งครุ กรุงเทพมหานคร",
+            "slug": "kave-luminous-bangmod"
+          },
+          "slug": "ให้เช่าโครงการ-kave-luminuos-บางมด-ชั้น-7-วิวเมือง-เฟอร์นิเจอร์-เครื่องใช้ไฟฟ้าครบ-ราคา-12-000-บาทต่อเดือน-26-50-ตรม-1ห้องนอน",
+          "postType": "FOR_RENT",
+          "propertyType": "CONDO",
+          "price": {
+            "__typename": "PriceType",
+            "forRent": {
+              "__typename": "ForRent",
+              "monthly": {
+                "__typename": "MonthlyForRentType",
+                "type": "AMOUNT",
+                "price": 12000
+              },
+              "daily": {
+                "__typename": "DailyForRentType",
+                "type": "NO_DAILY_RENTAL",
+                "price": null
+              }
+            },
+            "forSale": {
+              "__typename": "ForSaleType",
+              "type": null,
+              "price": null
+            },
+            "forSaleDownPayment": {
+              "__typename": "ForSaleDownPaymentType",
+              "type": null,
+              "paid": null,
+              "profit": null
+            },
+            "forSaleDeposit": {
+              "__typename": "ForSaleDepositType",
+              "type": null,
+              "paid": null,
+              "profit": null
+            }
+          },
+          "roomInformation": {
+            "__typename": "RoomInformationType",
+            "numberOfBed": 1,
+            "numberOfBath": 1,
+            "roomArea": 26.5,
+            "onFloor": "7",
+            "roomType": "ONE_BED_ROOM"
+          },
+          "coverPicture": "/pictures/202608/20260824/3J9jakGq3nHHahCnfzGt/be7210af.jpg",
+          "modifiedAt": null,
+          "updatedAt": "2026-11-18T04:00:15.189Z"
+        },
+        {
+          "id": "6303193",
+          "project": {
+            "__typename": "ProjectForSearchListingType",
+            "id": "11200",
+            "name": "เคฟ ลูมินัส บางมด",
+            "nameEnglish": "Kave Luminous Bangmod",
+            "logo": "/pictures/202405/20240529/CiLidWeSnMnxBygEoZNR/bb6e1093.jpg",
+            "coverPicture": "/pictures/202605/20260521/XKfiVz8AUQ6FU8DMy43d/be7210af.jpg",
+            "address": "ทุ่งครุ กรุงเทพมหานคร",
+            "slug": "kave-luminous-bangmod"
+          },
+          "slug": "ของดีมีไม่บ่อย️เช่าเพียง-12-000-เคฟ-ลูมินัส-บางมด-รีบจองก่อนหลุด-fd-084223",
+          "postType": "FOR_RENT",
+          "propertyType": "CONDO",
+          "price": {
+            "__typename": "PriceType",
+            "forRent": {
+              "__typename": "ForRent",
+              "monthly": {
+                "__typename": "MonthlyForRentType",
+                "type": "AMOUNT",
+                "price": 12000
+              },
+              "daily": {
+                "__typename": "DailyForRentType",
+                "type": "NO_DAILY_RENTAL",
+                "price": null
+              }
+            },
+            "forSale": {
+              "__typename": "ForSaleType",
+              "type": null,
+              "price": null
+            },
+            "forSaleDownPayment": {
+              "__typename": "ForSaleDownPaymentType",
+              "type": null,
+              "paid": null,
+              "profit": null
+            },
+            "forSaleDeposit": {
+              "__typename": "ForSaleDepositType",
+              "type": null,
+              "paid": null,
+              "profit": null
+            }
+          },
+          "roomInformation": {
+            "__typename": "RoomInformationType",
+            "numberOfBed": 1,
+            "numberOfBath": 1,
+            "roomArea": 26.5,
+            "onFloor": "5-10",
+            "roomType": "ONE_BED_ROOM"
+          },
+          "coverPicture": "/pictures/202608/20260814/cx38eaT1f6qzTi2rYKAQ/be7210af.jpg",
+          "modifiedAt": null,
+          "updatedAt": "2026-11-18T03:25:32.860Z"
+        }
+      ]
+    }
+  ]
+}

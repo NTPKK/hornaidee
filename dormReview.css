@@ -67,7 +67,6 @@
 .btn { transition: background-color var(--motion-feedback) var(--ease), border-color var(--motion-feedback) var(--ease), color var(--motion-feedback) var(--ease), transform var(--motion-feedback) var(--ease); }
 
  .btn:active { transform: translateY(2px); }
- .review-list > li { animation: hornaidee-feedback 280ms var(--ease) backwards; }
 
 
 @media (min-width: 1201px) {

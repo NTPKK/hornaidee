@@ -1,0 +1,12 @@
+{
+  "snapshot": "C:\\Users\\User\\Documents\\ChatGPT\\WebPro\\data\\catalog-import\\collected\\2026-11-18\\osm-candidates.json",
+  "input": 267,
+  "places": 47,
+  "by_university": {
+    "kmutt": 3,
+    "ku": 44
+  },
+  "merged_objects": 19,
+  "rejected": 198,
+  "note": "Prepared SQL; not proof of database import. No prices, photos or rental availability are inferred."
+}

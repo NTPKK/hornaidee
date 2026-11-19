@@ -6,7 +6,7 @@ const vm = require('node:vm')
 const sandbox = { URL, URLSearchParams }
 vm.createContext(sandbox)
 for (const file of ['catalog-data.js', 'catalog-map.js']) vm.runInContext(fs.readFileSync(path.join(__dirname, '..', file), 'utf8'), sandbox)
-const { mapLinks, renderUniversityMap } = sandbox.Hornaidee.catalogMap
+const { mapLinks, propertyMapLinks, renderUniversityMap } = sandbox.Hornaidee.catalogMap
 
 test('searches nearby dorms at KMUTT Bangmod without inventing dorm coordinates', () => {
   const links = mapLinks(sandbox.Hornaidee.universities[0])
@@ -48,4 +48,39 @@ test('selection changes map, and selecting all universities clears previous camp
   assert.equal(nodes['university-map'].hidden, true)
   assert.equal(nodes['university-map'].src, undefined)
   assert.equal(nodes['map-empty'].hidden, false)
+})
+
+test('property maps pin stored coordinates ahead of the address and use the same point in the external link', () => {
+  const links = propertyMapLinks({ latitude: 13.84705, longitude: 100.571942, address: 'กรุงเทพมหานคร' })
+  const embed = new URL(links.embed)
+  assert.equal(embed.searchParams.get('q'), '13.84705,100.571942')
+  assert.equal(embed.searchParams.get('hl'), 'th')
+  assert.equal(new URL(links.external).searchParams.get('query'), '13.84705,100.571942')
+})
+
+test('property maps fall back to the listing address when the coordinate pair is unusable', () => {
+  const address = '62 ซอยประชาอุทิศ 24 & output=bad'
+  for (const [latitude, longitude] of [[null, null], [13, null], [Infinity, 100], [91, 100], [13, 181], ['13', 100], [0, 0]]) {
+    const url = new URL(propertyMapLinks({ latitude, longitude, address: '  ' + address + '  ' }).embed)
+    assert.equal(url.origin, 'https://www.google.com')
+    assert.equal(url.searchParams.get('q'), address)
+    assert.equal(url.searchParams.get('output'), 'embed')
+  }
+})
+
+test('address queries identify the property and normalize repeated Thai address prefixes', () => {
+  const links = propertyMapLinks({
+    name: ' แมนชั่น179 ',
+    address: '403 ม.1 ซอยซ.ทรัพย์บุญชัย3  ถนนถ.ประชาอุทิศ79 แยก9 ทุ่งครุ ทุ่งครุ กรุงเทพมหานคร',
+  })
+  const query = 'แมนชั่น179, 403 ม.1 ซอยทรัพย์บุญชัย 3 ถนนประชาอุทิศ 79 แยก 9 ทุ่งครุ ทุ่งครุ กรุงเทพมหานคร'
+  assert.equal(new URL(links.embed).searchParams.get('q'), query)
+  assert.equal(new URL(links.external).searchParams.get('query'), query)
+})
+
+test('missing or sample property locations never get a map pin at the campus or a guessed location', () => {
+  for (const address of [undefined, null, '', '—', 'ไม่ระบุ', 'N/A', 'ย่านบางมด · ที่ตั้งตัวอย่าง']) {
+    assert.equal(propertyMapLinks({ name: 'Campus Place', address, distances: { kmutt: 0.5 } }), null)
+  }
+  assert.equal(propertyMapLinks({ isSample: true, latitude: 13, longitude: 100 }), null)
 })

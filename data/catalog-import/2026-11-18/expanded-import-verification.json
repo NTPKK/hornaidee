@@ -1,0 +1,16 @@
+{
+  "verified_at": "2026-11-18",
+  "project_ref": "dlcjxzoogubtjjseynsr",
+  "method": "Supabase dashboard SQL Editor; transaction with immediate constraint check and rollback succeeded, followed by commit and a fresh SELECT",
+  "before_count": 3,
+  "after_count": 9,
+  "added_ids": ["loft-17-residence-kmutt", "bangmod-place-kmutt", "pixel-at-kaset-ku", "navachon-apartment-ku", "the-prize-ku", "vt-house-ku"],
+  "by_university": {"kmutt": 4, "ku": 5},
+  "constraints_verified": {"university_links_per_dorm": 1, "profiles": 0, "reviews": 0, "favorites": 0, "rls_enabled_in_checked_tables": 5},
+  "source_notes": "All prices remain source references, not current rates or availability. Bangmod Place source does not state a price year; null is preserved and disclosed. Loft 17 uses the monthly headline offer, not every room type.",
+  "photos_added": 0,
+  "preview_url": "http://localhost:5500/search.html?university=kmutt",
+  "database_screenshot": "outputs/supabase-expanded-20261118.jpg",
+  "automation": {"id": "automation", "status": "ACTIVE", "time": "03:00 Asia/Bangkok", "scope": "Collect candidates and publish at most five new listings per daily run after checking sources and database duplicates; keep incomplete records pending."},
+  "tests": {"passed": 117, "failed": 0}
+}

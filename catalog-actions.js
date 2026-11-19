@@ -20,16 +20,16 @@
     const dormId = button.dataset.dormId || null
     const context = { dormId, returnTo: root.location.pathname + root.location.search }
     const title = name === 'favorite' ? 'บันทึกหอพัก' : 'รีวิว'
-    if (typeof api[hooks[name]] !== 'function' ||
-        (name !== 'reviews' && typeof api.checkLogin !== 'function') ||
-        (name === 'favorite' && typeof api.getFavorite !== 'function')) {
-      app.ui.showInfo(title, 'ส่วนของเพื่อนยังไม่เชื่อมต่อ จึงยังทำรายการนี้ไม่ได้')
-      return
-    }
     button.disabled = true
     button.setAttribute('aria-busy', 'true')
     try {
-      if (name !== 'reviews' && await api.checkLogin() !== true) {
+      if (name === 'favorite' && typeof app.waitForAuth === 'function') await app.waitForAuth()
+      if (typeof api[hooks[name]] !== 'function' || (name === 'favorite' &&
+          (typeof api.checkLogin !== 'function' || typeof api.getFavorite !== 'function'))) {
+        app.ui.showInfo(title, 'ส่วนของเพื่อนยังไม่เชื่อมต่อ จึงยังทำรายการนี้ไม่ได้')
+        return
+      }
+      if (name === 'favorite' && await api.checkLogin() !== true) {
         app.ui.showInfo('กรุณาเข้าสู่ระบบ', 'เข้าสู่ระบบก่อนทำรายการ แล้วกลับมาที่หอพักนี้')
         return
       }
@@ -51,9 +51,10 @@
   }
   async function syncFavorite(button) {
     const api = app.integrations
-    if (typeof api.checkLogin !== 'function' || typeof api.getFavorite !== 'function') return
     button.disabled = true
     try {
+      if (typeof app.waitForAuth === 'function') await app.waitForAuth()
+      if (typeof api.checkLogin !== 'function' || typeof api.getFavorite !== 'function') return
       if (await api.checkLogin() !== true) return
       const saved = await api.getFavorite(button.dataset.dormId)
       if (typeof saved !== 'boolean') throw new Error('Invalid favorite state')

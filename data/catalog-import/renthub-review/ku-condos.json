@@ -1,0 +1,3066 @@
+{
+  "url": "https://propertyhub.in.th/เช่าคอนโด/ม-เกษตรศาสตร์",
+  "collected_at": "2026-11-18T05:00:18.239Z",
+  "listings": [
+    {
+      "id": "6550169",
+      "project": {
+        "id": "4824",
+        "name": "โมดิซ วอลท์ เกษตร - ศรีปทุม",
+        "nameEnglish": "MODIZ VAULT Kaset - Sripatum",
+        "logo": "/pictures/202405/20240529/gn6AGWVke14fmHaWJvDU/bb6e1093.jpg",
+        "coverPicture": "/pictures/202405/20240529/C3C3YTqXXas2A2XVowuC/be7210af.jpg",
+        "address": "จตุจักร กรุงเทพมหานคร",
+        "slug": "modiz-vault-kaset-sripatum"
+      },
+      "slug": "ให้เช่าห้องคอนโด-modiz-vault-เกษตร-ศรีปทุม--c63109e5",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 12500
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": null
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 1,
+        "numberOfBath": 1,
+        "roomArea": 22,
+        "onFloor": "11",
+        "roomType": "STUDIO"
+      },
+      "coverPicture": "/pictures/202611/20261109/kQYK8T1mP8Hg9L7ARkqU/be7210af.jpg",
+      "modifiedAt": null,
+      "updatedAt": "2026-11-09T02:41:39.346Z"
+    },
+    {
+      "id": "3139921",
+      "project": {
+        "id": "3250",
+        "name": "เอลลิโอ เดล มอสส์ พหลโยธิน 34",
+        "nameEnglish": "Elio Del Moss Phaholyothin 34",
+        "logo": "/pictures/202011/20201127/F4fHJ7TmN8p5EyoQaqE7/bb6e1093.jpg",
+        "coverPicture": "/pictures/202301/20230118/wUe6pAzzSBT7dizKTwoj/be7210af.jpg",
+        "address": "จตุจักร กรุงเทพมหานคร",
+        "slug": "elio-del-moss-phaholyothin-34"
+      },
+      "slug": "️️ให้เช่าคอนโด-elio-des-moss-เกษตร-นวมินทร์ทำ-2-นอน15-000-บาทคอนโดใกล้btsม-เกษตร️️",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 15000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": null
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 2,
+        "numberOfBath": 1,
+        "roomArea": 36,
+        "onFloor": "7",
+        "roomType": "TWO_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202308/20230809/gsd5YFuwgyEAYmz8rCVs/be7210af.jpg",
+      "modifiedAt": "2025-11-07T13:38:16.267Z",
+      "updatedAt": "2026-11-04T04:15:28.723Z"
+    },
+    {
+      "id": "6507237",
+      "project": {
+        "id": "4824",
+        "name": "โมดิซ วอลท์ เกษตร - ศรีปทุม",
+        "nameEnglish": "MODIZ VAULT Kaset - Sripatum",
+        "logo": "/pictures/202405/20240529/gn6AGWVke14fmHaWJvDU/bb6e1093.jpg",
+        "coverPicture": "/pictures/202405/20240529/C3C3YTqXXas2A2XVowuC/be7210af.jpg",
+        "address": "จตุจักร กรุงเทพมหานคร",
+        "slug": "modiz-vault-kaset-sripatum"
+      },
+      "slug": "พร้อมย้ายเข้าอยู่-คอนโด-โมดิซ-วอล์ท-เกษตร-ศรีปทุม-เฟอร์นิเจอร์ครบ-เครื่องใช้ไฟฟ้าครบ",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 13999
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": null
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 1,
+        "numberOfBath": 1,
+        "roomArea": 28,
+        "onFloor": "11",
+        "roomType": "ONE_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202610/20261022/BX7Tz7k7eemPc4Y5sDPm/be7210af.jpg",
+      "modifiedAt": null,
+      "updatedAt": "2026-11-16T02:03:25.431Z"
+    },
+    {
+      "id": "6568302",
+      "project": {
+        "id": "4824",
+        "name": "โมดิซ วอลท์ เกษตร - ศรีปทุม",
+        "nameEnglish": "MODIZ VAULT Kaset - Sripatum",
+        "logo": "/pictures/202405/20240529/gn6AGWVke14fmHaWJvDU/bb6e1093.jpg",
+        "coverPicture": "/pictures/202405/20240529/C3C3YTqXXas2A2XVowuC/be7210af.jpg",
+        "address": "จตุจักร กรุงเทพมหานคร",
+        "slug": "modiz-vault-kaset-sripatum"
+      },
+      "slug": "ให้เช่า-modiz-vault-kasetsripatum-ใกล้-bts-บางบัว",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 12900
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": null
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 1,
+        "numberOfBath": 1,
+        "roomArea": 24.65,
+        "onFloor": "12",
+        "roomType": "ONE_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202611/20261114/ofy99gb9GQNW52h2bsTX/be7210af.jpg",
+      "modifiedAt": null,
+      "updatedAt": "2026-11-16T02:57:15.155Z"
+    },
+    {
+      "id": "6426647",
+      "project": {
+        "id": "4476",
+        "name": "โซ ออริจิ้น เกษตร อินเตอร์เชนจ์",
+        "nameEnglish": "SO ORIGIN KASET INTERCHANGE",
+        "logo": "/pictures/202208/20220826/hFqdeYZbs8Y9h3G4gS8N/bb6e1093.jpg",
+        "coverPicture": "/pictures/202504/20250424/FJ9JwVJEqPxpg5PxpMEw/be7210af.jpg",
+        "address": "จตุจักร กรุงเทพมหานคร",
+        "slug": "so-origin-kaset-interchange"
+      },
+      "slug": "ให้เช่าคอนโด-โซ-ออริจิ้น-เกษตร-อินเตอร์เชนจ์-อาคาร-1-ชั้น-7-duplex-ขนาด-37-ตรม-ใกล้-bts-ม-เกษตร--ad6c0913",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 22000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": null
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 1,
+        "numberOfBath": 1,
+        "roomArea": 37,
+        "onFloor": "7",
+        "roomType": "DUPLEX_ONE_BED"
+      },
+      "coverPicture": "/pictures/202609/20260921/UUzUbWZzXZzPu3DJsBCA/be7210af.jpg",
+      "modifiedAt": null,
+      "updatedAt": "2026-10-30T15:00:34.464Z"
+    },
+    {
+      "id": "4604360",
+      "project": {
+        "id": "2753",
+        "name": "ลุมพินี พาร์ค พหล 32",
+        "nameEnglish": "Lumpini Park Phahon 32",
+        "logo": "/pictures/202602/20260218/xFcB1X4LqGkNFedbc57P/bb6e1093.jpg",
+        "coverPicture": "/pictures/202304/20230421/YzuRF8aXnW4fj38GGCjM/be7210af.jpg",
+        "address": "จตุจักร กรุงเทพมหานคร",
+        "slug": "lumpini-park-phahon-32"
+      },
+      "slug": "️-ลุมพินี-พาร์ค-พหล-32​ติดถนนใหญ่-ย่าน-ม-เกษตร-bts-เสนานิคม-bts-รัชโยธิน",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 11500
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": null
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 1,
+        "numberOfBath": 1,
+        "roomArea": 24,
+        "onFloor": "8",
+        "roomType": "STUDIO"
+      },
+      "coverPicture": "/pictures/202611/20261103/bBSGXisjuStSh5gWBCSJ/be7210af.jpg",
+      "modifiedAt": "2026-11-03T09:34:04.496Z",
+      "updatedAt": "2026-11-09T02:45:04.110Z"
+    },
+    {
+      "id": "6558721",
+      "project": {
+        "id": "3805",
+        "name": "ชีวาทัย เกษตร - นวมินทร์",
+        "nameEnglish": "Chewathai Kaset - Nawamin",
+        "logo": "/pictures/202011/20201112/J3KgJof4A7uNM3R4u5Sp/bb6e1093.jpg",
+        "coverPicture": "/pictures/202301/20230116/Y6h7zL7SGksbw4BC9j8s/be7210af.jpg",
+        "address": "จตุจักร กรุงเทพมหานคร",
+        "slug": "chewathai-kaset-nawamin"
+      },
+      "slug": "คอนโดให้เช่า-ใกล้-ม-เกษตร-เกษตร-นวมินทร์-·-1-นอน-29-ตร-ม-ชั้น-6-·-14-000-บาท",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 14000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": null
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 1,
+        "numberOfBath": 1,
+        "roomArea": 29,
+        "onFloor": "6",
+        "roomType": "ONE_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202611/20261112/91VxjxxnCu3MhAhAgTf4/be7210af.jpg",
+      "modifiedAt": "2026-11-17T03:08:20.348Z",
+      "updatedAt": "2026-11-17T03:11:57.681Z"
+    },
+    {
+      "id": "2833999",
+      "project": {
+        "id": "2753",
+        "name": "ลุมพินี พาร์ค พหล 32",
+        "nameEnglish": "Lumpini Park Phahon 32",
+        "logo": "/pictures/202602/20260218/xFcB1X4LqGkNFedbc57P/bb6e1093.jpg",
+        "coverPicture": "/pictures/202304/20230421/YzuRF8aXnW4fj38GGCjM/be7210af.jpg",
+        "address": "จตุจักร กรุงเทพมหานคร",
+        "slug": "lumpini-park-phahon-32"
+      },
+      "slug": "ห้องพร้อมอยู่-ให้เช่า-lumpini-park-พหล-32-ใกล้-ม-เกษตร-พร้อมเข้าอยู่",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 11500
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": null
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 1,
+        "numberOfBath": 1,
+        "roomArea": 25,
+        "onFloor": "ึ7",
+        "roomType": "STUDIO"
+      },
+      "coverPicture": "/pictures/202105/20210516/WGd9RyJFn5Vhid68M8QQ/be7210af.jpg",
+      "modifiedAt": "2025-10-02T16:15:43.334Z",
+      "updatedAt": "2026-11-16T15:38:58.225Z"
+    },
+    {
+      "id": "6568003",
+      "project": {
+        "id": "3805",
+        "name": "ชีวาทัย เกษตร - นวมินทร์",
+        "nameEnglish": "Chewathai Kaset - Nawamin",
+        "logo": "/pictures/202011/20201112/J3KgJof4A7uNM3R4u5Sp/bb6e1093.jpg",
+        "coverPicture": "/pictures/202301/20230116/Y6h7zL7SGksbw4BC9j8s/be7210af.jpg",
+        "address": "จตุจักร กรุงเทพมหานคร",
+        "slug": "chewathai-kaset-nawamin"
+      },
+      "slug": "ให้เช่า-ชีวาทัย-เกษตร-นวมินทร์-เลขที่-38-83",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 15500
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": null
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 1,
+        "numberOfBath": 1,
+        "roomArea": 28.35,
+        "onFloor": "7",
+        "roomType": "ONE_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202611/20261114/PT2sF3pHXMTrdw7kQUaq/be7210af.jpg",
+      "modifiedAt": "2026-11-14T08:31:26.643Z",
+      "updatedAt": "2026-11-18T05:00:08.549Z"
+    },
+    {
+      "id": "5571149",
+      "project": {
+        "id": "4906",
+        "name": "ชาโตว์ อินทาวน์ รัชโยธิน",
+        "nameEnglish": "Chateau In Town Ratchayothin",
+        "logo": "/pictures/202308/20230823/TkgYLj6gKZYfZr5aSJF2/bb6e1093.jpg",
+        "coverPicture": "/pictures/202402/20240202/g51XrQoDFLmPj3okA7LA/be7210af.jpg",
+        "address": "จตุจักร กรุงเทพมหานคร",
+        "slug": "chateau-in-town-ratchayothin"
+      },
+      "slug": "คอนโด-1-ห้องนอน-ที่-ชาโตว์-อินทาวน์-รัชโยธิน-ใกล้-bts-เสนานิคม-id-2427003",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 17000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": 0
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 1,
+        "numberOfBath": 1,
+        "roomArea": 30,
+        "onFloor": "5",
+        "roomType": "ONE_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202511/20251113/nRchnWBKj1ukS31Xf415/be7210af.jpg",
+      "modifiedAt": null,
+      "updatedAt": "2026-11-18T04:59:36.570Z"
+    },
+    {
+      "id": "5905693",
+      "project": {
+        "id": "4476",
+        "name": "โซ ออริจิ้น เกษตร อินเตอร์เชนจ์",
+        "nameEnglish": "SO ORIGIN KASET INTERCHANGE",
+        "logo": "/pictures/202208/20220826/hFqdeYZbs8Y9h3G4gS8N/bb6e1093.jpg",
+        "coverPicture": "/pictures/202504/20250424/FJ9JwVJEqPxpg5PxpMEw/be7210af.jpg",
+        "address": "จตุจักร กรุงเทพมหานคร",
+        "slug": "so-origin-kaset-interchange"
+      },
+      "slug": "คอนโด-1-ห้องนอน-ที่-โซ-ออริจิ้น-เกษตร-อินเตอร์เชนจ์-ใกล้-bts-มหาวิทยาลัยเกษตรศาสตร์-id-2748242",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 29000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": 0
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 1,
+        "numberOfBath": 1,
+        "roomArea": 37,
+        "onFloor": "12",
+        "roomType": "ONE_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202603/20260321/E949hnWquMosJawp6meo/be7210af.jpg",
+      "modifiedAt": null,
+      "updatedAt": "2026-11-18T04:59:36.570Z"
+    },
+    {
+      "id": "6019439",
+      "project": {
+        "id": "4476",
+        "name": "โซ ออริจิ้น เกษตร อินเตอร์เชนจ์",
+        "nameEnglish": "SO ORIGIN KASET INTERCHANGE",
+        "logo": "/pictures/202208/20220826/hFqdeYZbs8Y9h3G4gS8N/bb6e1093.jpg",
+        "coverPicture": "/pictures/202504/20250424/FJ9JwVJEqPxpg5PxpMEw/be7210af.jpg",
+        "address": "จตุจักร กรุงเทพมหานคร",
+        "slug": "so-origin-kaset-interchange"
+      },
+      "slug": "คอนโด-1-ห้องนอน-ที่-โซ-ออริจิ้น-เกษตร-อินเตอร์เชนจ์-ใกล้-bts-มหาวิทยาลัยเกษตรศาสตร์-id-2557020",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 30000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": 0
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 1,
+        "numberOfBath": 1,
+        "roomArea": 49,
+        "onFloor": "11-20",
+        "roomType": "ONE_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202605/20260503/bUuxLfAwJSZA971V3EWL/be7210af.jpg",
+      "modifiedAt": null,
+      "updatedAt": "2026-11-18T04:59:36.570Z"
+    },
+    {
+      "id": "6266438",
+      "project": {
+        "id": "4476",
+        "name": "โซ ออริจิ้น เกษตร อินเตอร์เชนจ์",
+        "nameEnglish": "SO ORIGIN KASET INTERCHANGE",
+        "logo": "/pictures/202208/20220826/hFqdeYZbs8Y9h3G4gS8N/bb6e1093.jpg",
+        "coverPicture": "/pictures/202504/20250424/FJ9JwVJEqPxpg5PxpMEw/be7210af.jpg",
+        "address": "จตุจักร กรุงเทพมหานคร",
+        "slug": "so-origin-kaset-interchange"
+      },
+      "slug": "คอนโด-1-ห้องนอน-ที่-so-origin-เกษตร-อินเตอร์เชนจ์-200-ม-ถึง-bts-มหาวิทยาลัยเกษตรศาสตร์-id-3151940",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 23000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": 0
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 1,
+        "numberOfBath": 1,
+        "roomArea": 37,
+        "onFloor": "9",
+        "roomType": "ONE_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202608/20260801/oCDdmzDpyNNGvMiQLHwH/be7210af.jpg",
+      "modifiedAt": null,
+      "updatedAt": "2026-11-18T04:59:36.570Z"
+    },
+    {
+      "id": "6333889",
+      "project": {
+        "id": "4824",
+        "name": "โมดิซ วอลท์ เกษตร - ศรีปทุม",
+        "nameEnglish": "MODIZ VAULT Kaset - Sripatum",
+        "logo": "/pictures/202405/20240529/gn6AGWVke14fmHaWJvDU/bb6e1093.jpg",
+        "coverPicture": "/pictures/202405/20240529/C3C3YTqXXas2A2XVowuC/be7210af.jpg",
+        "address": "จตุจักร กรุงเทพมหานคร",
+        "slug": "modiz-vault-kaset-sripatum"
+      },
+      "slug": "คอนโด-1-ห้องนอน-modiz-vault-kaset-sripatum-ใกล้-bts-มหาวิทยาลัยเกษตรศาสตร์-id-3237886",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 17000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": 0
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 1,
+        "numberOfBath": 1,
+        "roomArea": 27,
+        "onFloor": "2",
+        "roomType": "ONE_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202608/20260828/Kik6vgYCLxv3fDtU53UG/be7210af.jpg",
+      "modifiedAt": null,
+      "updatedAt": "2026-11-18T04:59:36.570Z"
+    },
+    {
+      "id": "6366201",
+      "project": {
+        "id": "4476",
+        "name": "โซ ออริจิ้น เกษตร อินเตอร์เชนจ์",
+        "nameEnglish": "SO ORIGIN KASET INTERCHANGE",
+        "logo": "/pictures/202208/20220826/hFqdeYZbs8Y9h3G4gS8N/bb6e1093.jpg",
+        "coverPicture": "/pictures/202504/20250424/FJ9JwVJEqPxpg5PxpMEw/be7210af.jpg",
+        "address": "จตุจักร กรุงเทพมหานคร",
+        "slug": "so-origin-kaset-interchange"
+      },
+      "slug": "คอนโด-1-ห้องนอน-ที่-โซ-ออริจิ้น-เกษตร-อินเตอร์เชนจ์-ใกล้-bts-มหาวิทยาลัยเกษตรศาสตร์-id-3270787",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 22000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": 0
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 1,
+        "numberOfBath": 1,
+        "roomArea": 37,
+        "onFloor": "7",
+        "roomType": "ONE_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202609/20260906/cTANFGK6u9KX9yt52QUZ/be7210af.jpg",
+      "modifiedAt": null,
+      "updatedAt": "2026-11-18T04:59:36.570Z"
+    },
+    {
+      "id": "6378148",
+      "project": {
+        "id": "4906",
+        "name": "ชาโตว์ อินทาวน์ รัชโยธิน",
+        "nameEnglish": "Chateau In Town Ratchayothin",
+        "logo": "/pictures/202308/20230823/TkgYLj6gKZYfZr5aSJF2/bb6e1093.jpg",
+        "coverPicture": "/pictures/202402/20240202/g51XrQoDFLmPj3okA7LA/be7210af.jpg",
+        "address": "จตุจักร กรุงเทพมหานคร",
+        "slug": "chateau-in-town-ratchayothin"
+      },
+      "slug": "คอนโดสองห้องนอน-chateau-in-town-ratchayothin-ใกล้-bts-เสนานิคม-id-2689807",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 19000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": 0
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 2,
+        "numberOfBath": 1,
+        "roomArea": 46.76,
+        "onFloor": "2",
+        "roomType": "TWO_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202609/20260908/xTXeSiPVWnJKwEuhQNp5/be7210af.jpg",
+      "modifiedAt": null,
+      "updatedAt": "2026-11-18T04:59:36.570Z"
+    },
+    {
+      "id": "6481451",
+      "project": {
+        "id": "4971",
+        "name": "โค้บบ์ เกษตร - ศรีปทุม",
+        "nameEnglish": "COBE Kaset - Sripatum",
+        "logo": "/pictures/202311/20231106/KKHfT6oQ8UD89L8QKPoH/bb6e1093.jpg",
+        "coverPicture": "/pictures/202602/20260219/mcejkShQBd7tS71wXH8s/be7210af.jpg",
+        "address": "จตุจักร กรุงเทพมหานคร",
+        "slug": "cobe-kaset-sripatum"
+      },
+      "slug": "คอนโด-1-ห้องนอน-ที่-โค้บบ์-เกษตร-ศรีปทุม-ใน-ลาดยาว-id-3387405",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 19500
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": 0
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 1,
+        "numberOfBath": 1,
+        "roomArea": 30.4,
+        "onFloor": "12",
+        "roomType": "ONE_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202610/20261012/ix262LKHbZvcEAybz1q7/be7210af.jpg",
+      "modifiedAt": null,
+      "updatedAt": "2026-11-18T04:59:36.570Z"
+    },
+    {
+      "id": "6499693",
+      "project": {
+        "id": "3703",
+        "name": "แมสซารีน รัชโยธิน",
+        "nameEnglish": "Mazarine Ratchayothin",
+        "logo": "/pictures/202007/20200721/bRgNmhBpNNRcpq7Sha7G/bb6e1093.jpg",
+        "coverPicture": "/pictures/202603/20260317/f5eL2N3G6hs9WCTXh74D/be7210af.jpg",
+        "address": "จตุจักร กรุงเทพมหานคร",
+        "slug": "mazarine-ratchayothin"
+      },
+      "slug": "ใกล้-bts-รัชโยธิน-90-ม-คอนโด-2-ห้องนอน-mazarine-ratchayothin-id-3038752",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 25000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": 0
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 2,
+        "numberOfBath": 1,
+        "roomArea": 40,
+        "onFloor": "8",
+        "roomType": "TWO_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202610/20261020/7G2MgPsQcLYJMWPzruJd/be7210af.jpg",
+      "modifiedAt": null,
+      "updatedAt": "2026-11-18T04:59:36.570Z"
+    },
+    {
+      "id": "6513410",
+      "project": {
+        "id": "3703",
+        "name": "แมสซารีน รัชโยธิน",
+        "nameEnglish": "Mazarine Ratchayothin",
+        "logo": "/pictures/202007/20200721/bRgNmhBpNNRcpq7Sha7G/bb6e1093.jpg",
+        "coverPicture": "/pictures/202603/20260317/f5eL2N3G6hs9WCTXh74D/be7210af.jpg",
+        "address": "จตุจักร กรุงเทพมหานคร",
+        "slug": "mazarine-ratchayothin"
+      },
+      "slug": "คอนโด-2-ห้องนอน-ที่-แมสซารีน-รัชโยธิน-ใกล้-bts-รัชโยธิน-id-3453716",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 25000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": 0
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 2,
+        "numberOfBath": 1,
+        "roomArea": 40,
+        "onFloor": "",
+        "roomType": "TWO_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202610/20261025/eBC4dTu4ffkWaLVZvKaB/be7210af.jpg",
+      "modifiedAt": null,
+      "updatedAt": "2026-11-18T04:59:36.570Z"
+    },
+    {
+      "id": "6554543",
+      "project": {
+        "id": "4476",
+        "name": "โซ ออริจิ้น เกษตร อินเตอร์เชนจ์",
+        "nameEnglish": "SO ORIGIN KASET INTERCHANGE",
+        "logo": "/pictures/202208/20220826/hFqdeYZbs8Y9h3G4gS8N/bb6e1093.jpg",
+        "coverPicture": "/pictures/202504/20250424/FJ9JwVJEqPxpg5PxpMEw/be7210af.jpg",
+        "address": "จตุจักร กรุงเทพมหานคร",
+        "slug": "so-origin-kaset-interchange"
+      },
+      "slug": "1-ห้องนอน-เดิน-200-เมตร-ถึง-bts-มหาวิทยาลัยเกษตรศาสตร์-ที่-so-origin-kaset-interchange-id-3520553",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 23000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": 0
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 1,
+        "numberOfBath": 1,
+        "roomArea": 37.1,
+        "onFloor": "11",
+        "roomType": "ONE_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202611/20261111/6FC3iSu9rTPBCExKViBG/be7210af.jpg",
+      "modifiedAt": null,
+      "updatedAt": "2026-11-18T04:59:36.570Z"
+    },
+    {
+      "id": "5598192",
+      "project": {
+        "id": "4563",
+        "name": "แอสปาย รัชโยธิน",
+        "nameEnglish": "Aspire Ratchayothin",
+        "logo": "/pictures/202210/20221021/nZN4E5gkUrit1sXe3n6M/bb6e1093.jpg",
+        "coverPicture": "/pictures/202603/20260317/Gyk2AM7wz5NDBPojEZyR/be7210af.jpg",
+        "address": "จตุจักร กรุงเทพมหานคร",
+        "slug": "aspire-ratchayothin"
+      },
+      "slug": "คอนโด-1-ห้องนอน-ที่-แอสปาย-รัชโยธิน-ใกล้-bts-รัชโยธิน-id-2447423",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 16000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": 0
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 1,
+        "numberOfBath": 1,
+        "roomArea": 29,
+        "onFloor": "8",
+        "roomType": "ONE_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202511/20251123/nX7B5nZHPM7AHH49tmTx/be7210af.jpg",
+      "modifiedAt": null,
+      "updatedAt": "2026-11-18T04:59:36.570Z"
+    },
+    {
+      "id": "6469362",
+      "project": {
+        "id": "3808",
+        "name": "ไนท์บริดจ์ เกษตร โซไซตี้",
+        "nameEnglish": "Knightsbridge kaset - society",
+        "logo": "/pictures/202011/20201117/XcLgwAF1wFn3GJNfLkHd/bb6e1093.jpg",
+        "coverPicture": "/pictures/202304/20230421/4jBU5GDqXeHJMNMkH61E/be7210af.jpg",
+        "address": "จตุจักร กรุงเทพมหานคร",
+        "slug": "knightsbridge-kaset-society"
+      },
+      "slug": "คอนโด-1-ห้องนอน-ที่-ไนท์บริดจ์-เกษตร-โซไซตี้-ใกล้-bts-เสนานิคม-id-3364661",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 18000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": 0
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 1,
+        "numberOfBath": 1,
+        "roomArea": 35,
+        "onFloor": "3",
+        "roomType": "ONE_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202610/20261007/QBLhad7dbqyuyGQ3DZtG/be7210af.jpg",
+      "modifiedAt": null,
+      "updatedAt": "2026-11-18T04:59:36.570Z"
+    },
+    {
+      "id": "6197441",
+      "project": {
+        "id": "4476",
+        "name": "โซ ออริจิ้น เกษตร อินเตอร์เชนจ์",
+        "nameEnglish": "SO ORIGIN KASET INTERCHANGE",
+        "logo": "/pictures/202208/20220826/hFqdeYZbs8Y9h3G4gS8N/bb6e1093.jpg",
+        "coverPicture": "/pictures/202504/20250424/FJ9JwVJEqPxpg5PxpMEw/be7210af.jpg",
+        "address": "จตุจักร กรุงเทพมหานคร",
+        "slug": "so-origin-kaset-interchange"
+      },
+      "slug": "คอนโด-1-ห้องนอน-37-ตร-ม-so-origin-kaset-interchange-ใกล้-bts-มหาวิทยาลัยเกษตรศาสตร์-200-ม-id-2232256",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 23000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": 0
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 1,
+        "numberOfBath": 1,
+        "roomArea": 37,
+        "onFloor": "7",
+        "roomType": "ONE_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202607/20260704/abZjpLethAKSG7JsMh1x/be7210af.jpg",
+      "modifiedAt": null,
+      "updatedAt": "2026-11-18T04:59:36.570Z"
+    },
+    {
+      "id": "6273089",
+      "project": {
+        "id": "4476",
+        "name": "โซ ออริจิ้น เกษตร อินเตอร์เชนจ์",
+        "nameEnglish": "SO ORIGIN KASET INTERCHANGE",
+        "logo": "/pictures/202208/20220826/hFqdeYZbs8Y9h3G4gS8N/bb6e1093.jpg",
+        "coverPicture": "/pictures/202504/20250424/FJ9JwVJEqPxpg5PxpMEw/be7210af.jpg",
+        "address": "จตุจักร กรุงเทพมหานคร",
+        "slug": "so-origin-kaset-interchange"
+      },
+      "slug": "ใกล้-bts-มหาวิทยาลัยเกษตรศาสตร์-200-ม-คอนโด-1-ห้องนอน-so-origin-kaset-interchange-id-1750520",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 25000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": 0
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 1,
+        "numberOfBath": 1,
+        "roomArea": 31,
+        "onFloor": "7",
+        "roomType": "ONE_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202608/20260804/XPrjAWhp43e8rG3Qo4LH/be7210af.jpg",
+      "modifiedAt": null,
+      "updatedAt": "2026-11-18T04:59:36.570Z"
+    },
+    {
+      "id": "6402016",
+      "project": {
+        "id": "4476",
+        "name": "โซ ออริจิ้น เกษตร อินเตอร์เชนจ์",
+        "nameEnglish": "SO ORIGIN KASET INTERCHANGE",
+        "logo": "/pictures/202208/20220826/hFqdeYZbs8Y9h3G4gS8N/bb6e1093.jpg",
+        "coverPicture": "/pictures/202504/20250424/FJ9JwVJEqPxpg5PxpMEw/be7210af.jpg",
+        "address": "จตุจักร กรุงเทพมหานคร",
+        "slug": "so-origin-kaset-interchange"
+      },
+      "slug": "ใกล้-bts-มหาวิทยาลัยเกษตรศาสตร์-200-ม-1-ห้องนอน-so-origin-kaset-interchange-id-2724284",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 23000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": 0
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 1,
+        "numberOfBath": 1,
+        "roomArea": 37,
+        "onFloor": "12A",
+        "roomType": "ONE_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202609/20260914/iv86rPqbTgB2SD8gJN8R/be7210af.jpg",
+      "modifiedAt": null,
+      "updatedAt": "2026-11-18T04:59:36.570Z"
+    },
+    {
+      "id": "6518005",
+      "project": {
+        "id": "4476",
+        "name": "โซ ออริจิ้น เกษตร อินเตอร์เชนจ์",
+        "nameEnglish": "SO ORIGIN KASET INTERCHANGE",
+        "logo": "/pictures/202208/20220826/hFqdeYZbs8Y9h3G4gS8N/bb6e1093.jpg",
+        "coverPicture": "/pictures/202504/20250424/FJ9JwVJEqPxpg5PxpMEw/be7210af.jpg",
+        "address": "จตุจักร กรุงเทพมหานคร",
+        "slug": "so-origin-kaset-interchange"
+      },
+      "slug": "คอนโด-1-ห้องนอน-ที่-โซ-ออริจิ้น-เกษตร-อินเตอร์เชนจ์-ใกล้-bts-มหาวิทยาลัยเกษตรศาสตร์-id-3461355",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 23000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": 0
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 1,
+        "numberOfBath": 1,
+        "roomArea": 37,
+        "onFloor": "7",
+        "roomType": "ONE_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202610/20261027/HHnCfs6NkE1qP9K6MzMe/be7210af.jpg",
+      "modifiedAt": null,
+      "updatedAt": "2026-11-18T04:59:36.570Z"
+    },
+    {
+      "id": "5940248",
+      "project": {
+        "id": "4476",
+        "name": "โซ ออริจิ้น เกษตร อินเตอร์เชนจ์",
+        "nameEnglish": "SO ORIGIN KASET INTERCHANGE",
+        "logo": "/pictures/202208/20220826/hFqdeYZbs8Y9h3G4gS8N/bb6e1093.jpg",
+        "coverPicture": "/pictures/202504/20250424/FJ9JwVJEqPxpg5PxpMEw/be7210af.jpg",
+        "address": "จตุจักร กรุงเทพมหานคร",
+        "slug": "so-origin-kaset-interchange"
+      },
+      "slug": "คอนโด-1-ห้องนอน-ที่-โซ-ออริจิ้น-เกษตร-อินเตอร์เชนจ์-ใกล้-bts-มหาวิทยาลัยเกษตรศาสตร์-id-1906106",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 27000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": 0
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 1,
+        "numberOfBath": 1,
+        "roomArea": 37,
+        "onFloor": "11",
+        "roomType": "ONE_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202604/20260403/3uZT3mUbbEQAG3RMMoH6/be7210af.jpg",
+      "modifiedAt": null,
+      "updatedAt": "2026-11-18T04:59:36.570Z"
+    },
+    {
+      "id": "5631357",
+      "project": {
+        "id": "4906",
+        "name": "ชาโตว์ อินทาวน์ รัชโยธิน",
+        "nameEnglish": "Chateau In Town Ratchayothin",
+        "logo": "/pictures/202308/20230823/TkgYLj6gKZYfZr5aSJF2/bb6e1093.jpg",
+        "coverPicture": "/pictures/202402/20240202/g51XrQoDFLmPj3okA7LA/be7210af.jpg",
+        "address": "จตุจักร กรุงเทพมหานคร",
+        "slug": "chateau-in-town-ratchayothin"
+      },
+      "slug": "คอนโด-2-ห้องนอน-ที่-ชาโตว์-อินทาวน์-รัชโยธิน-ใกล้-bts-เสนานิคม-id-2467085",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 19000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": 0
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 2,
+        "numberOfBath": 1,
+        "roomArea": 47,
+        "onFloor": "4",
+        "roomType": "TWO_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202512/20251206/m7ZQR643BVUBApuzpDcw/be7210af.jpg",
+      "modifiedAt": null,
+      "updatedAt": "2026-11-18T04:59:36.570Z"
+    },
+    {
+      "id": "6035376",
+      "project": {
+        "id": "3703",
+        "name": "แมสซารีน รัชโยธิน",
+        "nameEnglish": "Mazarine Ratchayothin",
+        "logo": "/pictures/202007/20200721/bRgNmhBpNNRcpq7Sha7G/bb6e1093.jpg",
+        "coverPicture": "/pictures/202603/20260317/f5eL2N3G6hs9WCTXh74D/be7210af.jpg",
+        "address": "จตุจักร กรุงเทพมหานคร",
+        "slug": "mazarine-ratchayothin"
+      },
+      "slug": "คอนโด-2-ห้องนอน-ที่-แมสซารีน-รัชโยธิน-ใกล้-bts-รัชโยธิน-id-2823998",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 32000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": 0
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 2,
+        "numberOfBath": 1,
+        "roomArea": 49,
+        "onFloor": "10",
+        "roomType": "TWO_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202605/20260508/SaioKry9axX4yfLLfqRN/be7210af.jpg",
+      "modifiedAt": null,
+      "updatedAt": "2026-11-18T04:59:36.570Z"
+    },
+    {
+      "id": "6222438",
+      "project": {
+        "id": "3703",
+        "name": "แมสซารีน รัชโยธิน",
+        "nameEnglish": "Mazarine Ratchayothin",
+        "logo": "/pictures/202007/20200721/bRgNmhBpNNRcpq7Sha7G/bb6e1093.jpg",
+        "coverPicture": "/pictures/202603/20260317/f5eL2N3G6hs9WCTXh74D/be7210af.jpg",
+        "address": "จตุจักร กรุงเทพมหานคร",
+        "slug": "mazarine-ratchayothin"
+      },
+      "slug": "คอนโด-2-ห้องนอน-49-ตร-ม-โครงการ-mazarine-รัชโยธิน-ใกล้-bts-รัชโยธิน-90-ม-id-3083294",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 32000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": 0
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 2,
+        "numberOfBath": 1,
+        "roomArea": 49,
+        "onFloor": "10",
+        "roomType": "TWO_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202607/20260714/UpUCMJaAeTApdfiaskMf/be7210af.jpg",
+      "modifiedAt": null,
+      "updatedAt": "2026-11-18T04:59:36.570Z"
+    },
+    {
+      "id": "6337683",
+      "project": {
+        "id": "4476",
+        "name": "โซ ออริจิ้น เกษตร อินเตอร์เชนจ์",
+        "nameEnglish": "SO ORIGIN KASET INTERCHANGE",
+        "logo": "/pictures/202208/20220826/hFqdeYZbs8Y9h3G4gS8N/bb6e1093.jpg",
+        "coverPicture": "/pictures/202504/20250424/FJ9JwVJEqPxpg5PxpMEw/be7210af.jpg",
+        "address": "จตุจักร กรุงเทพมหานคร",
+        "slug": "so-origin-kaset-interchange"
+      },
+      "slug": "ใกล้-bts-มหาวิทยาลัยเกษตรศาสตร์-200-ม-1-ห้องนอน-so-origin-kaset-interchange-id-3239644",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 23000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": 0
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 1,
+        "numberOfBath": 1,
+        "roomArea": 24.89,
+        "onFloor": "7",
+        "roomType": "ONE_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202608/20260830/8WtrKjV2t1LhUGdHSNLm/be7210af.jpg",
+      "modifiedAt": null,
+      "updatedAt": "2026-11-18T04:59:36.570Z"
+    },
+    {
+      "id": "6476924",
+      "project": {
+        "id": "3514",
+        "name": "เซ็นทริค รัชโยธิน",
+        "nameEnglish": "Centric Ratchayothin",
+        "logo": "/pictures/202002/20200204/ZwHdW9n3cuaKPjPncbee/bb6e1093.jpg",
+        "coverPicture": "/pictures/202503/20250325/anSDqNkWEcZNCW63MfsU/be7210af.jpg",
+        "address": "จตุจักร กรุงเทพมหานคร",
+        "slug": "centric-ratchayothin"
+      },
+      "slug": "ใกล้-bts-รัชโยธิน-200-ม-2-ห้องนอน-centric-ratchayothin-id-3377899",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 35000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": 0
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 2,
+        "numberOfBath": 1,
+        "roomArea": 61,
+        "onFloor": "5",
+        "roomType": "TWO_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202610/20261010/amTLjtDgatkm19xZbRDU/be7210af.jpg",
+      "modifiedAt": null,
+      "updatedAt": "2026-11-18T04:59:36.570Z"
+    },
+    {
+      "id": "6496878",
+      "project": {
+        "id": "3514",
+        "name": "เซ็นทริค รัชโยธิน",
+        "nameEnglish": "Centric Ratchayothin",
+        "logo": "/pictures/202002/20200204/ZwHdW9n3cuaKPjPncbee/bb6e1093.jpg",
+        "coverPicture": "/pictures/202503/20250325/anSDqNkWEcZNCW63MfsU/be7210af.jpg",
+        "address": "จตุจักร กรุงเทพมหานคร",
+        "slug": "centric-ratchayothin"
+      },
+      "slug": "คอนโด-2-ห้องนอน-ที่-เซ็นทริค-รัชโยธิน-ใกล้-bts-รัชโยธิน-id-3422460",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 35000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": 0
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 2,
+        "numberOfBath": 1,
+        "roomArea": 60,
+        "onFloor": "5",
+        "roomType": "TWO_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202610/20261019/a7C4wWAk5KbPZavDouRG/be7210af.jpg",
+      "modifiedAt": null,
+      "updatedAt": "2026-11-18T04:59:36.570Z"
+    },
+    {
+      "id": "6505773",
+      "project": {
+        "id": "4971",
+        "name": "โค้บบ์ เกษตร - ศรีปทุม",
+        "nameEnglish": "COBE Kaset - Sripatum",
+        "logo": "/pictures/202311/20231106/KKHfT6oQ8UD89L8QKPoH/bb6e1093.jpg",
+        "coverPicture": "/pictures/202602/20260219/mcejkShQBd7tS71wXH8s/be7210af.jpg",
+        "address": "จตุจักร กรุงเทพมหานคร",
+        "slug": "cobe-kaset-sripatum"
+      },
+      "slug": "ให้เช่าพื้นที่รีเทล-ร้านค้าชั้นล่าง-84-65-ตร-ม-ติด-bts-บางบัว-เกษตรศรีปทุม-id-3437353",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 58000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": 0
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 1,
+        "numberOfBath": 1,
+        "roomArea": 84.65,
+        "onFloor": "",
+        "roomType": "ONE_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202610/20261022/JkrvUuw4bjZ3mtGPJDzW/be7210af.jpg",
+      "modifiedAt": null,
+      "updatedAt": "2026-11-18T04:59:36.570Z"
+    },
+    {
+      "id": "6520923",
+      "project": {
+        "id": "4476",
+        "name": "โซ ออริจิ้น เกษตร อินเตอร์เชนจ์",
+        "nameEnglish": "SO ORIGIN KASET INTERCHANGE",
+        "logo": "/pictures/202208/20220826/hFqdeYZbs8Y9h3G4gS8N/bb6e1093.jpg",
+        "coverPicture": "/pictures/202504/20250424/FJ9JwVJEqPxpg5PxpMEw/be7210af.jpg",
+        "address": "จตุจักร กรุงเทพมหานคร",
+        "slug": "so-origin-kaset-interchange"
+      },
+      "slug": "ใกล้-bts-มหาวิทยาลัยเกษตรศาสตร์-200-ม-1-ห้องนอน-so-origin-kaset-interchange-id-3463189",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 23000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": 0
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 1,
+        "numberOfBath": 1,
+        "roomArea": 37.1,
+        "onFloor": "",
+        "roomType": "ONE_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202610/20261028/5KWoE9aiv9hTfStTut5p/be7210af.jpg",
+      "modifiedAt": null,
+      "updatedAt": "2026-11-18T04:59:36.570Z"
+    },
+    {
+      "id": "5853107",
+      "project": {
+        "id": "3703",
+        "name": "แมสซารีน รัชโยธิน",
+        "nameEnglish": "Mazarine Ratchayothin",
+        "logo": "/pictures/202007/20200721/bRgNmhBpNNRcpq7Sha7G/bb6e1093.jpg",
+        "coverPicture": "/pictures/202603/20260317/f5eL2N3G6hs9WCTXh74D/be7210af.jpg",
+        "address": "จตุจักร กรุงเทพมหานคร",
+        "slug": "mazarine-ratchayothin"
+      },
+      "slug": "คอนโด-1-ห้องนอน-ที่-แมสซารีน-รัชโยธิน-ใกล้-bts-รัชโยธิน-id-2697058",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 35000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": 0
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 1,
+        "numberOfBath": 1,
+        "roomArea": 42,
+        "onFloor": "",
+        "roomType": "ONE_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202603/20260305/TNMuPFdQZzEKZ2T5gZej/be7210af.jpg",
+      "modifiedAt": null,
+      "updatedAt": "2026-11-18T04:59:36.048Z"
+    },
+    {
+      "id": "6135879",
+      "project": {
+        "id": "4476",
+        "name": "โซ ออริจิ้น เกษตร อินเตอร์เชนจ์",
+        "nameEnglish": "SO ORIGIN KASET INTERCHANGE",
+        "logo": "/pictures/202208/20220826/hFqdeYZbs8Y9h3G4gS8N/bb6e1093.jpg",
+        "coverPicture": "/pictures/202504/20250424/FJ9JwVJEqPxpg5PxpMEw/be7210af.jpg",
+        "address": "จตุจักร กรุงเทพมหานคร",
+        "slug": "so-origin-kaset-interchange"
+      },
+      "slug": "คอนโด-1-ห้องนอน-ที่-โซ-ออริจิ้น-เกษตร-อินเตอร์เชนจ์-ใกล้-bts-มหาวิทยาลัยเกษตรศาสตร์-id-2978694",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 30000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": 0
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 1,
+        "numberOfBath": 1,
+        "roomArea": 37,
+        "onFloor": "23",
+        "roomType": "ONE_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202606/20260611/7ow9HZiMZaaJZ1KVeQv6/be7210af.jpg",
+      "modifiedAt": null,
+      "updatedAt": "2026-11-18T04:59:36.048Z"
+    },
+    {
+      "id": "6163099",
+      "project": {
+        "id": "4971",
+        "name": "โค้บบ์ เกษตร - ศรีปทุม",
+        "nameEnglish": "COBE Kaset - Sripatum",
+        "logo": "/pictures/202311/20231106/KKHfT6oQ8UD89L8QKPoH/bb6e1093.jpg",
+        "coverPicture": "/pictures/202602/20260219/mcejkShQBd7tS71wXH8s/be7210af.jpg",
+        "address": "จตุจักร กรุงเทพมหานคร",
+        "slug": "cobe-kaset-sripatum"
+      },
+      "slug": "คอนโด-1-ห้องนอน-ที่-โค้บบ์-เกษตร-ศรีปทุม-ใน-ลาดยาว-id-2631959",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 30000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": 0
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 1,
+        "numberOfBath": 1,
+        "roomArea": 30.35,
+        "onFloor": "",
+        "roomType": "ONE_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202606/20260621/R8dnKL2NsuK7kw7R6ZDf/be7210af.jpg",
+      "modifiedAt": null,
+      "updatedAt": "2026-11-18T04:59:36.048Z"
+    },
+    {
+      "id": "6260939",
+      "project": {
+        "id": "3514",
+        "name": "เซ็นทริค รัชโยธิน",
+        "nameEnglish": "Centric Ratchayothin",
+        "logo": "/pictures/202002/20200204/ZwHdW9n3cuaKPjPncbee/bb6e1093.jpg",
+        "coverPicture": "/pictures/202503/20250325/anSDqNkWEcZNCW63MfsU/be7210af.jpg",
+        "address": "จตุจักร กรุงเทพมหานคร",
+        "slug": "centric-ratchayothin"
+      },
+      "slug": "คอนโด-2-ห้องนอน-centric-ratchayothin-ใกล้-bts-รัชโยธิน-200-ม-id-3142504",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 35000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": 0
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 2,
+        "numberOfBath": 1,
+        "roomArea": 61,
+        "onFloor": "5",
+        "roomType": "TWO_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202607/20260730/c9yzJV82YiGTfY6ZrDAe/be7210af.jpg",
+      "modifiedAt": null,
+      "updatedAt": "2026-11-18T04:59:36.048Z"
+    },
+    {
+      "id": "6490719",
+      "project": {
+        "id": "388",
+        "name": "เดอะ คีย์ พหลโยธิน",
+        "nameEnglish": "The Key Phahonyothin",
+        "logo": null,
+        "coverPicture": "/pictures/202603/20260302/nxdAt8GraTAQttzDEvLs/be7210af.jpg",
+        "address": "จตุจักร กรุงเทพมหานคร",
+        "slug": "the-key-phahonyothin"
+      },
+      "slug": "คอนโด-1-ห้องนอน-ที่-เดอะ-คีย์-พหลโยธิน-ใกล้-bts-เสนานิคม-id-3408360",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 45000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": 0
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 1,
+        "numberOfBath": 1,
+        "roomArea": 34,
+        "onFloor": "",
+        "roomType": "ONE_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202610/20261016/dTozsgF1f3YWWtBjvGmJ/be7210af.jpg",
+      "modifiedAt": null,
+      "updatedAt": "2026-11-18T04:59:36.048Z"
+    },
+    {
+      "id": "6503314",
+      "project": {
+        "id": "3703",
+        "name": "แมสซารีน รัชโยธิน",
+        "nameEnglish": "Mazarine Ratchayothin",
+        "logo": "/pictures/202007/20200721/bRgNmhBpNNRcpq7Sha7G/bb6e1093.jpg",
+        "coverPicture": "/pictures/202603/20260317/f5eL2N3G6hs9WCTXh74D/be7210af.jpg",
+        "address": "จตุจักร กรุงเทพมหานคร",
+        "slug": "mazarine-ratchayothin"
+      },
+      "slug": "คอนโด-2-ห้องนอน-ที่-แมสซารีน-รัชโยธิน-ใกล้-bts-รัชโยธิน-id-3426527",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 32000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": 0
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 2,
+        "numberOfBath": 1,
+        "roomArea": 48,
+        "onFloor": "11",
+        "roomType": "TWO_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202610/20261021/CYXA352MWiMnGUMesojs/be7210af.jpg",
+      "modifiedAt": null,
+      "updatedAt": "2026-11-18T04:59:36.048Z"
+    },
+    {
+      "id": "6229480",
+      "project": {
+        "id": "4476",
+        "name": "โซ ออริจิ้น เกษตร อินเตอร์เชนจ์",
+        "nameEnglish": "SO ORIGIN KASET INTERCHANGE",
+        "logo": "/pictures/202208/20220826/hFqdeYZbs8Y9h3G4gS8N/bb6e1093.jpg",
+        "coverPicture": "/pictures/202504/20250424/FJ9JwVJEqPxpg5PxpMEw/be7210af.jpg",
+        "address": "จตุจักร กรุงเทพมหานคร",
+        "slug": "so-origin-kaset-interchange"
+      },
+      "slug": "คอนโด-1-ห้องนอน-38-6-ตร-ม-ชั้น-20-ที่-so-origin-เกษตร-อินเตอร์เชนจ์-ใกล้-bts-มหาวิทยาลัยเกษตรศาสตร์-200-ม-id-3093035",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 30000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": 0
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 1,
+        "numberOfBath": 1,
+        "roomArea": 38.6,
+        "onFloor": "20",
+        "roomType": "ONE_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202607/20260716/rKzzaEF1DmtKB8VxHs5F/be7210af.jpg",
+      "modifiedAt": null,
+      "updatedAt": "2026-11-18T04:59:36.048Z"
+    },
+    {
+      "id": "6527000",
+      "project": {
+        "id": "4476",
+        "name": "โซ ออริจิ้น เกษตร อินเตอร์เชนจ์",
+        "nameEnglish": "SO ORIGIN KASET INTERCHANGE",
+        "logo": "/pictures/202208/20220826/hFqdeYZbs8Y9h3G4gS8N/bb6e1093.jpg",
+        "coverPicture": "/pictures/202504/20250424/FJ9JwVJEqPxpg5PxpMEw/be7210af.jpg",
+        "address": "จตุจักร กรุงเทพมหานคร",
+        "slug": "so-origin-kaset-interchange"
+      },
+      "slug": "คอนโด-1-ห้องนอน-ชั้น-16-so-origin-kaset-interchange-ห่าง-bts-มหาวิทยาลัยเกษตรศาสตร์-200-ม-id-3475494",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 30000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": 0
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 1,
+        "numberOfBath": 1,
+        "roomArea": 40,
+        "onFloor": "16",
+        "roomType": "ONE_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202610/20261030/iMxfAJXmihbnxBteovJP/be7210af.jpg",
+      "modifiedAt": null,
+      "updatedAt": "2026-11-18T04:59:36.048Z"
+    },
+    {
+      "id": "5920300",
+      "project": {
+        "id": "3514",
+        "name": "เซ็นทริค รัชโยธิน",
+        "nameEnglish": "Centric Ratchayothin",
+        "logo": "/pictures/202002/20200204/ZwHdW9n3cuaKPjPncbee/bb6e1093.jpg",
+        "coverPicture": "/pictures/202503/20250325/anSDqNkWEcZNCW63MfsU/be7210af.jpg",
+        "address": "จตุจักร กรุงเทพมหานคร",
+        "slug": "centric-ratchayothin"
+      },
+      "slug": "คอนโด-1-ห้องนอน-ที่-เซ็นทริค-รัชโยธิน-ใกล้-bts-รัชโยธิน-id-2572586",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 30000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": 0
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 1,
+        "numberOfBath": 1,
+        "roomArea": 35,
+        "onFloor": "17-20",
+        "roomType": "ONE_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202603/20260326/pxg1mJavEypLg7s1BQBD/be7210af.jpg",
+      "modifiedAt": null,
+      "updatedAt": "2026-11-18T04:59:36.048Z"
+    },
+    {
+      "id": "6238678",
+      "project": {
+        "id": "215",
+        "name": "ศุภาลัย ปาร์ค เกษตร",
+        "nameEnglish": "Supalai Park Kaset",
+        "logo": "/pictures/202602/20260210/WjMWBMJ9jgARjcrSJ3Ph/bb6e1093.jpg",
+        "coverPicture": "/pictures/202301/20230116/WjbP4rRtfRxMzwMuCzS8/be7210af.jpg",
+        "address": "จตุจักร กรุงเทพมหานคร",
+        "slug": "supalai-park-kaset"
+      },
+      "slug": "คอนโด-3-ห้องนอน-พื้นที่-144-ตร-ม-ชั้น-26-ที่-ศุภาลัย-ปาร์ค-เกษตร-400-ม-ถึง-bts-มหาวิทยาลัยเกษตรศาสตร์-id-2445891",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 38000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": 0
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 3,
+        "numberOfBath": 2,
+        "roomArea": 143.99,
+        "onFloor": "26",
+        "roomType": "THREE_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202607/20260720/qvVzxuoQEEuZZ1fqATBE/be7210af.jpg",
+      "modifiedAt": null,
+      "updatedAt": "2026-11-18T04:59:36.048Z"
+    },
+    {
+      "id": "6310765",
+      "project": {
+        "id": "3302",
+        "name": "เซียล่า ศรีปทุม",
+        "nameEnglish": "Ciela Sripatum",
+        "logo": "/pictures/202011/20201124/ZLgJuwmhpvzb3Am5vez4/bb6e1093.jpg",
+        "coverPicture": "/pictures/202212/20221213/Npecwa78BtvZdb3oKu4V/be7210af.jpg",
+        "address": "จตุจักร กรุงเทพมหานคร",
+        "slug": "ciela-sripatum"
+      },
+      "slug": "คอนโด-2-ห้องนอน-ชั้น-24-ciela-sripatum-ย่านจตุจักร-id-3206352",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 35000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": 0
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 2,
+        "numberOfBath": 2,
+        "roomArea": 60,
+        "onFloor": "24",
+        "roomType": "TWO_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202608/20260818/txrZqzDspmugmME2Vvj6/be7210af.jpg",
+      "modifiedAt": null,
+      "updatedAt": "2026-11-18T04:59:36.048Z"
+    },
+    {
+      "id": "6331735",
+      "project": {
+        "id": "327",
+        "name": "เซ็นทรัล รัชโยธิน ปาร์ค",
+        "nameEnglish": "Central Ratchayothin Park",
+        "logo": null,
+        "coverPicture": "/pictures/202402/20240202/U19AkRwUU5j8sYHoWdcg/be7210af.jpg",
+        "address": "จตุจักร กรุงเทพมหานคร",
+        "slug": "central-ratchayothin-park"
+      },
+      "slug": "2-ห้องนอน-ชั้น-19-ใกล้-bts-รัชโยธิน-100-ม-central-ratchayothin-park-id-3233486",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 42000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": 0
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 2,
+        "numberOfBath": 1,
+        "roomArea": 37,
+        "onFloor": "19",
+        "roomType": "TWO_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202608/20260827/5T1pgm94rkyfohfQxZem/be7210af.jpg",
+      "modifiedAt": null,
+      "updatedAt": "2026-11-18T04:59:36.048Z"
+    },
+    {
+      "id": "6388164",
+      "project": {
+        "id": "3703",
+        "name": "แมสซารีน รัชโยธิน",
+        "nameEnglish": "Mazarine Ratchayothin",
+        "logo": "/pictures/202007/20200721/bRgNmhBpNNRcpq7Sha7G/bb6e1093.jpg",
+        "coverPicture": "/pictures/202603/20260317/f5eL2N3G6hs9WCTXh74D/be7210af.jpg",
+        "address": "จตุจักร กรุงเทพมหานคร",
+        "slug": "mazarine-ratchayothin"
+      },
+      "slug": "คอนโด-2-ห้องนอน-ที่-แมสซารีน-รัชโยธิน-ใกล้-bts-รัชโยธิน-id-3292604",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 42000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": 0
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 2,
+        "numberOfBath": 1,
+        "roomArea": 49,
+        "onFloor": "29",
+        "roomType": "TWO_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202609/20260910/TVBqaqs4Dor3ZHqKrvsX/be7210af.jpg",
+      "modifiedAt": null,
+      "updatedAt": "2026-11-18T04:59:36.048Z"
+    },
+    {
+      "id": "6409356",
+      "project": {
+        "id": "4476",
+        "name": "โซ ออริจิ้น เกษตร อินเตอร์เชนจ์",
+        "nameEnglish": "SO ORIGIN KASET INTERCHANGE",
+        "logo": "/pictures/202208/20220826/hFqdeYZbs8Y9h3G4gS8N/bb6e1093.jpg",
+        "coverPicture": "/pictures/202504/20250424/FJ9JwVJEqPxpg5PxpMEw/be7210af.jpg",
+        "address": "จตุจักร กรุงเทพมหานคร",
+        "slug": "so-origin-kaset-interchange"
+      },
+      "slug": "คอนโด-2-ห้องนอน-ที่-โซ-ออริจิ้น-เกษตร-อินเตอร์เชนจ์-ใกล้-bts-มหาวิทยาลัยเกษตรศาสตร์-id-3312494",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 42000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": 0
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 2,
+        "numberOfBath": 1,
+        "roomArea": 49,
+        "onFloor": "16",
+        "roomType": "TWO_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202609/20260916/w3vqxW3MfbQ5USbEvvW6/be7210af.jpg",
+      "modifiedAt": null,
+      "updatedAt": "2026-11-18T04:59:36.048Z"
+    },
+    {
+      "id": "6479380",
+      "project": {
+        "id": "4476",
+        "name": "โซ ออริจิ้น เกษตร อินเตอร์เชนจ์",
+        "nameEnglish": "SO ORIGIN KASET INTERCHANGE",
+        "logo": "/pictures/202208/20220826/hFqdeYZbs8Y9h3G4gS8N/bb6e1093.jpg",
+        "coverPicture": "/pictures/202504/20250424/FJ9JwVJEqPxpg5PxpMEw/be7210af.jpg",
+        "address": "จตุจักร กรุงเทพมหานคร",
+        "slug": "so-origin-kaset-interchange"
+      },
+      "slug": "ชั้น-18-คอนโด-1-ห้องนอน-so-origin-kaset-interchange-ใกล้-bts-เกษตรศาสตร์-id-3382298",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 32900
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": 0
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 1,
+        "numberOfBath": 1,
+        "roomArea": 37,
+        "onFloor": "18",
+        "roomType": "ONE_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202610/20261011/X8tbci4Mn1ze2sXDFCG1/be7210af.jpg",
+      "modifiedAt": null,
+      "updatedAt": "2026-11-18T04:59:36.048Z"
+    },
+    {
+      "id": "6570744",
+      "project": {
+        "id": "4824",
+        "name": "โมดิซ วอลท์ เกษตร - ศรีปทุม",
+        "nameEnglish": "MODIZ VAULT Kaset - Sripatum",
+        "logo": "/pictures/202405/20240529/gn6AGWVke14fmHaWJvDU/bb6e1093.jpg",
+        "coverPicture": "/pictures/202405/20240529/C3C3YTqXXas2A2XVowuC/be7210af.jpg",
+        "address": "จตุจักร กรุงเทพมหานคร",
+        "slug": "modiz-vault-kaset-sripatum"
+      },
+      "slug": "ปล่อยเช่า-modiz-vault-kaset-sripatum-คอนโดใหม่ตึก-a-ชั้น-12-เฟอร์ครบพร้อมเข้าอยู่-ใกล้-ม-เกษตรศาสตร์-และ-ม-ศรีปทุม",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 12900
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": null
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 1,
+        "numberOfBath": 1,
+        "roomArea": 24.65,
+        "onFloor": "12",
+        "roomType": "STUDIO"
+      },
+      "coverPicture": "/pictures/202611/20261115/qK9n2AtHs8sNkvVDFmLB/be7210af.jpg",
+      "modifiedAt": null,
+      "updatedAt": "2026-11-18T04:59:35.158Z"
+    },
+    {
+      "id": "6567968",
+      "project": {
+        "id": "3302",
+        "name": "เซียล่า ศรีปทุม",
+        "nameEnglish": "Ciela Sripatum",
+        "logo": "/pictures/202011/20201124/ZLgJuwmhpvzb3Am5vez4/bb6e1093.jpg",
+        "coverPicture": "/pictures/202212/20221213/Npecwa78BtvZdb3oKu4V/be7210af.jpg",
+        "address": "จตุจักร กรุงเทพมหานคร",
+        "slug": "ciela-sripatum"
+      },
+      "slug": "ปล่อยเช่า-ciela-sripatum-ห้องสวยไซส์ใหญ่-1-bed-plus-ชั้นสูง-20-ทิศตะวันออกวิวรถไฟฟ้า-บิวต์อินครบติด-bts-บางบัว",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 18000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": null
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 1,
+        "numberOfBath": 1,
+        "roomArea": 31,
+        "onFloor": "20",
+        "roomType": "ONE_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202611/20261114/dyPYTk69BkCnsovLsLoV/be7210af.jpg",
+      "modifiedAt": null,
+      "updatedAt": "2026-11-18T04:59:35.158Z"
+    },
+    {
+      "id": "6570746",
+      "project": {
+        "id": "3808",
+        "name": "ไนท์บริดจ์ เกษตร โซไซตี้",
+        "nameEnglish": "Knightsbridge kaset - society",
+        "logo": "/pictures/202011/20201117/XcLgwAF1wFn3GJNfLkHd/bb6e1093.jpg",
+        "coverPicture": "/pictures/202304/20230421/4jBU5GDqXeHJMNMkH61E/be7210af.jpg",
+        "address": "จตุจักร กรุงเทพมหานคร",
+        "slug": "knightsbridge-kaset-society"
+      },
+      "slug": "ปล่อยเช่า-knightsbridge-kaset-society-ตึก-c-ชั้น-8-วิวเมืองทิศใต้ลมดี-เพดานสูง-3-เมตร-ติด-bts-เสนานิคม-แค่-40-เมตร",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 15000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": null
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 1,
+        "numberOfBath": 1,
+        "roomArea": 26,
+        "onFloor": "8",
+        "roomType": "ONE_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202611/20261115/EUDRVvnsuoNw7RCnsjbu/be7210af.jpg",
+      "modifiedAt": null,
+      "updatedAt": "2026-11-18T04:59:35.158Z"
+    },
+    {
+      "id": "6570757",
+      "project": {
+        "id": "4476",
+        "name": "โซ ออริจิ้น เกษตร อินเตอร์เชนจ์",
+        "nameEnglish": "SO ORIGIN KASET INTERCHANGE",
+        "logo": "/pictures/202208/20220826/hFqdeYZbs8Y9h3G4gS8N/bb6e1093.jpg",
+        "coverPicture": "/pictures/202504/20250424/FJ9JwVJEqPxpg5PxpMEw/be7210af.jpg",
+        "address": "จตุจักร กรุงเทพมหานคร",
+        "slug": "so-origin-kaset-interchange"
+      },
+      "slug": "ปล่อยเช่า-so-origin-kaset-interchange-คอนโดใหม่เพดานสูง-เดิน-150-ม-ถึง-bts-ม-เกษตรศาสตร์",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 25000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": null
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 1,
+        "numberOfBath": 1,
+        "roomArea": 37,
+        "onFloor": "15",
+        "roomType": "DUPLEX_ONE_BED"
+      },
+      "coverPicture": "/pictures/202611/20261115/nur9sqT7LNi5EoQG62n5/be7210af.jpg",
+      "modifiedAt": null,
+      "updatedAt": "2026-11-18T04:59:35.158Z"
+    },
+    {
+      "id": "6572732",
+      "project": {
+        "id": "3808",
+        "name": "ไนท์บริดจ์ เกษตร โซไซตี้",
+        "nameEnglish": "Knightsbridge kaset - society",
+        "logo": "/pictures/202011/20201117/XcLgwAF1wFn3GJNfLkHd/bb6e1093.jpg",
+        "coverPicture": "/pictures/202304/20230421/4jBU5GDqXeHJMNMkH61E/be7210af.jpg",
+        "address": "จตุจักร กรุงเทพมหานคร",
+        "slug": "knightsbridge-kaset-society"
+      },
+      "slug": "ปล่อยเช่า-knightsbridge-kaset-society-รวมสิทธิ์จอดรถ-ใกล้-bts-เสนานิคม-เพียง-50-เมตร",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 13000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": null
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 1,
+        "numberOfBath": 1,
+        "roomArea": 24,
+        "onFloor": "12",
+        "roomType": "STUDIO"
+      },
+      "coverPicture": "/pictures/202611/20261116/P9YhRAWintG39RFKoYCb/be7210af.jpg",
+      "modifiedAt": null,
+      "updatedAt": "2026-11-18T04:59:35.158Z"
+    },
+    {
+      "id": "4820989",
+      "project": {
+        "id": "215",
+        "name": "ศุภาลัย ปาร์ค เกษตร",
+        "nameEnglish": "Supalai Park Kaset",
+        "logo": "/pictures/202602/20260210/WjMWBMJ9jgARjcrSJ3Ph/bb6e1093.jpg",
+        "coverPicture": "/pictures/202301/20230116/WjbP4rRtfRxMzwMuCzS8/be7210af.jpg",
+        "address": "จตุจักร กรุงเทพมหานคร",
+        "slug": "supalai-park-kaset"
+      },
+      "slug": "supalai-kaset-34sqm-9000-per-month-please-addline-paolin1",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 9000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": null
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 1,
+        "numberOfBath": 1,
+        "roomArea": 34,
+        "onFloor": "3",
+        "roomType": "STUDIO"
+      },
+      "coverPicture": "/pictures/202411/20241119/1TsupB5LGH4agS1e6Tw1/be7210af.jpg",
+      "modifiedAt": "2025-11-06T06:45:16.282Z",
+      "updatedAt": "2026-11-18T04:59:35.088Z"
+    },
+    {
+      "id": "4878338",
+      "project": {
+        "id": "2899",
+        "name": "ยู ทรี คอนโด @ แยกเกษตร",
+        "nameEnglish": "You 3 Condo @ Yak Kaset",
+        "logo": "/pictures/202004/20200421/xoeXwdhDALJ6cjvaApyD/bb6e1093.jpg",
+        "coverPicture": "/pictures/202504/20250423/9WMv7xC5pSc14rRu7JiF/be7210af.jpg",
+        "address": "จตุจักร กรุงเทพมหานคร",
+        "slug": "you-3-condo-yak-kaset"
+      },
+      "slug": "you3-kaset-ไกล้มอเกษตร-10-000-โทร-0928242499",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 10000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": null
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 1,
+        "numberOfBath": 1,
+        "roomArea": 28,
+        "onFloor": "2",
+        "roomType": "ONE_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202412/20241226/auo99hUnaUrzPndYrZj3/be7210af.jpg",
+      "modifiedAt": "2025-06-05T03:22:39.868Z",
+      "updatedAt": "2026-11-18T04:59:35.088Z"
+    },
+    {
+      "id": "6328651",
+      "project": {
+        "id": "3514",
+        "name": "เซ็นทริค รัชโยธิน",
+        "nameEnglish": "Centric Ratchayothin",
+        "logo": "/pictures/202002/20200204/ZwHdW9n3cuaKPjPncbee/bb6e1093.jpg",
+        "coverPicture": "/pictures/202503/20250325/anSDqNkWEcZNCW63MfsU/be7210af.jpg",
+        "address": "จตุจักร กรุงเทพมหานคร",
+        "slug": "centric-ratchayothin"
+      },
+      "slug": "️-for-rent-centric-ratchayothin-rental-price-15-000-thb-month-line-id-condobkk-with",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 15000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": null
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 1,
+        "numberOfBath": 1,
+        "roomArea": 27,
+        "onFloor": "18",
+        "roomType": "ONE_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202608/20260825/P3PWK9rQ8ikUjL4H2mUp/be7210af.jpg",
+      "modifiedAt": null,
+      "updatedAt": "2026-11-18T04:57:29.055Z"
+    },
+    {
+      "id": "6558889",
+      "project": {
+        "id": "4277",
+        "name": "เคฟ ซี้ด เกษตร",
+        "nameEnglish": "Kave Seed Kaset",
+        "logo": "/pictures/202210/20221026/DnAqMcnHCd1qCjtVp8tJ/bb6e1093.jpg",
+        "coverPicture": "/pictures/202405/20240527/MmciPDHunQkzGu3JEmKV/be7210af.jpg",
+        "address": "จตุจักร กรุงเทพมหานคร",
+        "slug": "kave-seed-kaset"
+      },
+      "slug": "ให้เช่าคอนโดแต่งสวย-เคฟ-ซี๊ด-เกษตร",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 12000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": null
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 1,
+        "numberOfBath": 1,
+        "roomArea": 25,
+        "onFloor": "7",
+        "roomType": "ONE_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202611/20261112/RALz1pAzPt9cictYERXk/be7210af.jpg",
+      "modifiedAt": null,
+      "updatedAt": "2026-11-18T04:50:11.439Z"
+    },
+    {
+      "id": "6067454",
+      "project": {
+        "id": "4618",
+        "name": "ไฮ เกษตร - เสนานิคม สเตชั่น",
+        "nameEnglish": "HI Kaset - Senanikhom Station",
+        "logo": "/pictures/202212/20221208/QCuQHxJhKsrAA3fT1BtM/bb6e1093.jpg",
+        "coverPicture": "/pictures/202506/20250624/ZmhVMUu3vyvgYPvZANvM/be7210af.jpg",
+        "address": "จตุจักร กรุงเทพมหานคร",
+        "slug": "hi-kaset-senanikhom-station"
+      },
+      "slug": "ให้เช่า-ไฮ-เกษตร-เสนานิคม-สเตชั่น-มีเฟอร์นิเจอร์-เครื่องใช้ไฟฟ้าครบ-แอดไลน์-ihaveroom-ตอบทันที",
+      "postType": "FOR_RENT",
+      "propertyType": "CONDO",
+      "price": {
+        "forRent": {
+          "monthly": {
+            "type": "AMOUNT",
+            "price": 12000
+          },
+          "daily": {
+            "type": "NO_DAILY_RENTAL",
+            "price": null
+          }
+        },
+        "forSale": {
+          "type": null,
+          "price": null
+        },
+        "forSaleDownPayment": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        },
+        "forSaleDeposit": {
+          "type": null,
+          "paid": null,
+          "profit": null
+        }
+      },
+      "roomInformation": {
+        "numberOfBed": 1,
+        "numberOfBath": 1,
+        "roomArea": 28,
+        "onFloor": "3",
+        "roomType": "ONE_BED_ROOM"
+      },
+      "coverPicture": "/pictures/202605/20260518/3AF2JK2jDr7tQCzkjE2G/be7210af.jpg",
+      "modifiedAt": null,
+      "updatedAt": "2026-11-18T04:49:08.209Z"
+    }
+  ]
+}

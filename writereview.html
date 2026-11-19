@@ -4,14 +4,14 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>เขียนรีวิวหอพัก | หอไหนดี</title>
-  <link rel="stylesheet" href="style.css?v=20261116-intro-handoff">
-  <link rel="stylesheet" href="writereview.css?v=20261116-always-motion">
+  <link rel="stylesheet" href="style.css?v=20261119-calm-loading">
+  <link rel="stylesheet" href="writereview.css?v=20261119-calm-loading">
+  <script src="supabase-config.js" defer></script>
   <script src="catalog-data.js" defer></script>
-  <script src="script.js?v=20261116-intro-handoff" defer></script>
+  <script src="script.js?v=20261119-calm-loading" defer></script>
   <script src="catalog-config.js" defer></script>
   <script src="catalog-api.js" defer></script>
   <script src="writeReview.js" defer></script>
-  <script src="supabase-config.js" defer></script>
   <script type="module" src="supabase-auth.js"></script>
 </head>
 <body data-page="write-review">
@@ -22,11 +22,11 @@
 
   <main id="main" class="page">
 
-    <article class="review-card" data-reveal="up" aria-labelledby="page-title">
+    <article class="review-card" aria-labelledby="page-title">
 
       <nav class="dormDetail">
         <ol>
-          <li><a href="dorm.html?id=baansuan">บ้านสวนเรสซิเดนซ์</a></li>
+          <li><a href="search.html">ค้นหาหอพัก</a></li>
           <li aria-current="page">เขียนรีวิว</li>
         </ol>
       </nav>
@@ -36,17 +36,18 @@
         <p>แบ่งปันประสบการณ์การพักเพื่อช่วยคนที่กำลังหาหอ</p>
       </header>
 
-      <section class="dorm-summary" aria-label="หอพักที่รีวิว">
+      <section class="dorm-summary" aria-label="หอพักที่รีวิว" hidden>
         <figure class="dorm-thumb">
           <figcaption>ภาพหอพัก</figcaption>
         </figure>
         <div>
-          <h2>บ้านสวนเรสซิเดนซ์</h2>
-          <p>หอพัก · <data value="0.5">0.5 กม.</data> จาก มจธ.</p>
+          <h2></h2>
+          <p>ตรวจสอบรายละเอียดก่อนเผยแพร่</p>
         </div>
       </section>
 
-      <form class="review-form" action="writereview.html" method="post">
+      <p id="review-status" role="status">กำลังโหลดข้อมูลหอพัก…</p>
+      <form class="review-form" action="writereview.html" method="post" hidden>
 
         <fieldset class="field">
           <legend>คะแนนโดยรวม <span class="required">(จำเป็น)</span></legend>
@@ -91,7 +92,7 @@
         </div>
 
         <footer class="form-actions">
-          <a href="dorm.html?id=baansuan" class="back-link">← กลับไปรายละเอียดหอพัก</a>
+          <a href="search.html" class="back-link">← กลับไปรายละเอียดหอพัก</a>
           <button type="submit" class="btn-primary" disabled>เผยแพร่รีวิว</button>
         </footer>
 

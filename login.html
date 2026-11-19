@@ -3,56 +3,70 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#234f65">
+  <meta name="theme-color" content="#182f59">
   <title>เข้าสู่ระบบ — หอไหนดี</title>
-  <link rel="stylesheet" href="style.css?v=20261116-intro-handoff">
-  <link rel="stylesheet" href="auth.css?v=20261116-always-motion">
-  <script src="catalog-data.js" defer></script>
-  <script src="script.js?v=20261116-intro-handoff" defer></script>
-  <script src="auth.js" defer></script>
+  <link rel="stylesheet" href="style.css?v=20261119-calm-loading">
+  <link rel="stylesheet" href="auth.css?v=20261119-social-auth">
   <script src="supabase-config.js" defer></script>
-  <script type="module" src="supabase-auth.js"></script>
+  <script src="catalog-data.js" defer></script>
+  <script src="script.js?v=20261119-calm-loading" defer></script>
+  <script src="auth.js?v=20261119-account-forms" defer></script>
+  <script type="module" src="supabase-auth.js?v=20261119-social-auth"></script>
 </head>
 <body data-page="login">
 <a class="skip-link" href="#main-content">ข้ามไปยังเนื้อหา</a>
 <div class="auth">
   <aside class="auth-side">
-    <a class="brand" href="index.html"><img class="brand-mark" src="assets/hornaidee-logo.svg" width="40" height="40" alt="">หอไหนดี</a>
-    <div>
-      <p class="eyebrow">ใกล้ที่เรียน ใกล้ชีวิตที่ชอบ</p>
-      <h1>ค้นหาหอที่ใช่<br>จากเรื่องจริงของคนพัก</h1>
-      <p class="muted">อ่านรีวิว เปรียบเทียบตัวเลือก และแบ่งปันประสบการณ์เพื่อช่วยเพื่อนนักศึกษา</p>
-      <div class="auth-preview" data-reveal="left" data-reveal-delay="180" aria-hidden="true">
-        <img class="auth-room-art" src="assets/room-illustration.svg?v=2" alt="">
-        <p class="auth-art-caption">ภาพประกอบชีวิตในหอพัก</p>
+    <div class="auth-side-inner">
+      <a class="brand" href="index.html"><img class="brand-mark" src="assets/hornaidee-logo.svg" width="40" height="40" alt="">หอไหนดี</a>
+      <div class="auth-story">
+        <p class="eyebrow">ใกล้ที่เรียน ใกล้ชีวิตที่ชอบ</p>
+        <p class="auth-tagline">ค้นหาหอที่ใช่<br>จากเรื่องจริงของคนพัก</p>
+        <p class="auth-story-copy">อ่านรีวิว เปรียบเทียบตัวเลือก และแบ่งปันประสบการณ์เพื่อช่วยเพื่อนนักศึกษา</p>
+        <div class="auth-preview">
+          <img src="assets/room-illustration.svg?v=2" width="960" height="600" alt="">
+        </div>
       </div>
     </div>
-    <p class="muted">หอพัก · รีวิว · ชุมชนนักศึกษา</p>
   </aside>
-  <main id="main-content" class="auth-main">
-    <p class="auth-switch">ยังไม่มีบัญชี? <a href="register.html">สมัครสมาชิก</a></p>
-    <form class="auth-form" data-reveal="up" data-reveal-delay="100" data-auth="login" method="post" novalidate>
-      <p class="auth-notice">หน้าตัวอย่าง · ยังไม่เชื่อมระบบสมาชิกและไม่บันทึกรหัสผ่าน</p>
-      <h2>เข้าสู่ระบบ</h2>
-      <p class="muted">ยินดีต้อนรับกลับมา ค้นหาหอที่เหมาะกับคุณต่อได้เลย</p>
-      <label for="email">อีเมล
-        <input id="email" name="email" type="email" placeholder="example@email.com" autocomplete="email" required>
-      </label>
-      <label for="password">รหัสผ่าน
-        <input id="password" name="password" type="password" placeholder="กรอกรหัสผ่าน" autocomplete="current-password" required>
-      </label>
-      <a class="forgot" href="#" aria-disabled="true" title="ยังไม่เปิดใช้งาน">ลืมรหัสผ่าน?</a>
-      <button class="button primary full" type="submit" disabled>เข้าสู่ระบบ</button>
-      <p class="form-status" role="status" hidden></p>
-      <div class="divider">หรือเข้าสู่ระบบด้วย</div>
-      <div class="social">
-        <button class="button" type="button" disabled title="ยังไม่เปิดใช้งาน">f&nbsp; Facebook</button>
-        <button class="button" type="button" disabled title="ยังไม่เปิดใช้งาน">G&nbsp; Google</button>
+  <main id="main-content" class="auth-main" tabindex="-1">
+    <nav class="auth-nav" aria-label="เมนูบัญชี">
+      <a class="auth-home" href="index.html">กลับหน้าแรก</a>
+      <p class="auth-switch">ยังไม่มีบัญชี? <a href="register.html">สมัครสมาชิก</a></p>
+    </nav>
+    <form class="auth-form" aria-labelledby="auth-title" data-auth="login" method="post" novalidate>
+      <header class="auth-form-header">
+        <h1 id="auth-title">เข้าสู่ระบบ</h1>
+        <p>ใช้อีเมลและรหัสผ่านของบัญชีคุณ</p>
+      </header>
+      <div class="auth-fields">
+        <div class="auth-field">
+          <label for="email">อีเมล</label>
+          <input id="email" name="email" type="email" placeholder="example@email.com" autocomplete="email" required>
+        </div>
+        <div class="auth-field">
+          <label for="password">รหัสผ่าน</label>
+          <div class="auth-password">
+            <input id="password" name="password" type="password" autocomplete="current-password" required>
+            <button class="auth-password-toggle" type="button" aria-controls="password" aria-label="แสดงรหัสผ่าน" data-password-toggle="รหัสผ่าน" hidden>แสดง</button>
+          </div>
+        </div>
       </div>
-      <p class="back-home">กลับไป <a href="index.html">หน้าแรก</a></p>
+      <div class="auth-actions">
+        <p class="form-status" role="status" hidden></p>
+        <button class="button primary" type="submit" disabled>เข้าสู่ระบบ</button>
+      </div>
+      <div class="auth-social" data-auth-social>
+        <p class="auth-social-divider">หรือใช้บัญชี</p>
+        <div class="auth-social-options" role="group" aria-label="เข้าสู่ระบบด้วยบัญชีอื่น">
+          <button class="button" type="button" data-oauth-provider="google" aria-label="ดำเนินการต่อด้วย Google" disabled>Google</button>
+          <button class="button" type="button" data-oauth-provider="facebook" aria-label="ดำเนินการต่อด้วย Facebook" disabled>Facebook</button>
+        </div>
+        <p class="form-status" role="status" hidden></p>
+      </div>
     </form>
   </main>
 </div>
-<noscript><p class="noscript">เปิด JavaScript เพื่อทดลองฟอร์ม หน้านี้ยังไม่เชื่อมระบบสมาชิกจริง</p></noscript>
+<noscript><p class="noscript">เปิด JavaScript เพื่อใช้ระบบสมาชิก</p></noscript>
 </body>
 </html>

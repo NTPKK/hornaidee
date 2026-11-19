@@ -1,0 +1,51 @@
+{
+  "verified_on": "2026-11-19",
+  "batch": "2026-11-19-campus-expansion",
+  "project": "dlcjxzoogubtjjseynsr",
+  "reviewed_candidates": 24,
+  "imported": 15,
+  "already_present": 4,
+  "skipped": 5,
+  "coverage": {
+    "kmutt": { "imported": 8, "condos": 5, "dorms": 3 },
+    "ku": { "imported": 7, "condos": 2, "dorms": 5 },
+    "with_verified_source_coordinates": 5,
+    "with_published_distance_and_address": 10,
+    "with_documented_monthly_asking_price": 14,
+    "without_comparable_monthly_room_price": 1,
+    "new_gallery_images": 0
+  },
+  "live_sql": {
+    "baseline_dorms": 109,
+    "baseline_university_links": 109,
+    "dry_run_rollback": { "total": 109, "batch_rows": 0, "university_links": 109, "gallery_images": 3 },
+    "commit": { "total": 124, "batch_rows": 15, "university_links": 124, "gallery_images": 3 },
+    "unchanged_existing_dorms_and_links": true,
+    "confirmed_existing_ids": [
+      "propertyhub-11200-kmutt",
+      "place-osm-way-1334181348",
+      "renthub-36658-ku",
+      "cosmo-residence-kmutt"
+    ],
+    "missing_university_links": 0,
+    "public_catalog_read": true,
+    "authenticated_review_insert_test": {
+      "new_listings_tested": 15,
+      "visible_through_public_reviews": 15,
+      "rolled_back": true,
+      "test_reviews_remaining": 0
+    }
+  },
+  "browser": {
+    "search_unique_results": 124,
+    "new_ids_visible_in_search": 15,
+    "price_bounds_thb": [1500, 58000],
+    "the_cube_combined_search_filters": ["name", "university", "type", "price", "distance"],
+    "the_cube_coordinate_pin_rendered": true,
+    "library_houze_address_map_rendered": true,
+    "supannika_no_price_and_gallery_fallbacks": true,
+    "supannika_authenticated_write_review_form": true
+  },
+  "tests": { "node_passed": 171, "node_failed": 0 },
+  "omission_finding": "The Cube is absent from the earlier KMUTT project inputs, including the 60-ad saved PropertyHub campus page and the reviewed project list. The historical importer could only group projects seen in that finite input. No upstream indexing defect was established."
+}

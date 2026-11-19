@@ -1,0 +1,45 @@
+{
+  "verified_at": "2026-11-18T16:13:41.731Z",
+  "dorms": 109,
+  "rental_records": 62,
+  "mapped_records": 47,
+  "university_links": 109,
+  "existing_catalog_and_photos_unchanged": true,
+  "all_original_place_fields_preserved": true,
+  "all_old_place_urls_preserved": true,
+  "retired_public_endpoint_status": 404,
+  "rental_only_consumers": 62,
+  "preserved": {
+    "universities": 2,
+    "amenities": 27,
+    "dorm_amenities": 526,
+    "dorm_images": 0
+  },
+  "backup": "catalog_archive.housing_places_20261118",
+  "duplicate_audit": "No exact source or name duplicates across the two tables; four nearby buildings had different names and were retained separately.",
+  "permissions": {
+    "university_links": 109,
+    "archived_original_records": 47,
+    "old_public_table_retired": true,
+    "rls_enabled": true,
+    "app_cannot_write_catalog": true,
+    "archive_private": true,
+    "mapped_write_guards_present": true,
+    "profiles": 0,
+    "reviews": 0,
+    "favorites": 0
+  },
+  "tests": {
+    "passed": 143,
+    "failed": 0
+  },
+  "browser": {
+    "search_cards": 109,
+    "mapped_cards": 47,
+    "missing_price_cards": 47,
+    "legacy_place_url": "dorm.html?id=place-osm-node-1374621701",
+    "legacy_place_detail_loaded": true,
+    "mapped_review_and_favorite_buttons": 0,
+    "osm_attribution_present": true
+  }
+}

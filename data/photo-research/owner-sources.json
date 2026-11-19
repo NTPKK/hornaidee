@@ -1,0 +1,157 @@
+{
+  "checked_at": "2026-11-18",
+  "scope": "Owner, developer, university and official social pages. No watermark removal. Source permission is not assumed.",
+  "sources": [
+    {
+      "id": "propertyhub-11200-kmutt",
+      "source_name": "AssetWise",
+      "url": "https://assetwise.co.th/condominium/kave-luminous-bangmod/",
+      "identity": "Kave Luminous Bangmod"
+    },
+    {
+      "id": "propertyhub-4277-ku",
+      "source_name": "AssetWise",
+      "url": "https://assetwise.co.th/condominium/kave-seed-kaset_fgf/",
+      "identity": "Kave Seed Kaset"
+    },
+    {
+      "id": "propertyhub-4824-ku",
+      "source_name": "AssetWise",
+      "url": "https://assetwise.co.th/en/news/modiz-vault-kaset-sripatum-a-newly-completed/",
+      "identity": "Modiz Vault Kaset-Sripatum"
+    },
+    {
+      "id": "propertyhub-4971-ku",
+      "source_name": "SC Asset",
+      "url": "https://www.scasset.com/en/condominium/cobe-kaset-sripatum/",
+      "identity": "COBE Kaset-Sripatum"
+    },
+    {
+      "id": "propertyhub-4563-ku",
+      "source_name": "AP Thai",
+      "url": "https://www.apthai.com/en/condominium/aspire-ratchayothin",
+      "identity": "ASPIRE RATCHAYOTHIN"
+    },
+    {
+      "id": "propertyhub-2753-ku",
+      "source_name": "LPN",
+      "url": "https://www.lpn.co.th/en/condominium/project/lumpini-park-phahon32",
+      "identity": "Lumpini Park Phahon 32"
+    },
+    {
+      "id": "propertyhub-3805-ku",
+      "source_name": "Chewathai",
+      "url": "https://www.chewathai.com/en/26/project/Chewathai-Kaset--Nawamin/",
+      "identity": "Chewathai Kaset"
+    },
+    {
+      "id": "propertyhub-4906-ku",
+      "source_name": "CMC",
+      "url": "https://www.cmc.co.th/en/chateau-in-town-ratchayothin-en/",
+      "identity": "Chateau in town Ratchayothin"
+    },
+    {
+      "id": "propertyhub-3703-ku",
+      "source_name": "Grand Unity",
+      "url": "https://grandunity.co.th/en/mazarine-ratchayothin",
+      "identity": "MAZARINE Ratchayothin"
+    },
+    {
+      "id": "propertyhub-4476-ku",
+      "source_name": "Origin",
+      "url": "https://origin.co.th/condominium/so-origin-kaset-interchange/",
+      "identity": "So Origin Kaset"
+    },
+    {
+      "id": "propertyhub-3808-ku",
+      "source_name": "Origin",
+      "url": "https://origin.co.th/condominium/knightsbridge-kaset-society/",
+      "identity": "KnightsBridge Kaset"
+    },
+    {
+      "id": "propertyhub-3250-ku",
+      "source_name": "Ananda",
+      "url": "https://www.ananda.co.th/en/news/ananda-elio-delmoss",
+      "identity": "Elio Del Moss"
+    },
+    {
+      "id": "renthub-11156-ku",
+      "source_name": "Tuscany Avenue",
+      "url": "https://www.tuscany-avenue.com/",
+      "identity": "Tuscany"
+    },
+    {
+      "id": "renthub-23953-ku",
+      "source_name": "Portico Residence",
+      "url": "https://porticoresidence.co/home/",
+      "identity": "Portico"
+    },
+    {
+      "id": "renthub-48136-ku",
+      "source_name": "Playground Studio",
+      "url": "https://smilett.wixsite.com/playground/gallery",
+      "identity": "Playground"
+    },
+    {
+      "id": "grand-nivadee-ku",
+      "source_name": "KUIC",
+      "url": "https://kuic.ku.ac.th/2022/10/01/grand-nivadee-apartment/",
+      "identity": "Grand Nivadee"
+    },
+    {
+      "id": "loft-17-residence-kmutt",
+      "source_name": "Loft 17 Residence Official LINE",
+      "url": "https://page.line.me/076scotz",
+      "identity": "Loft 17"
+    },
+    {
+      "id": "renthub-68168-kmutt",
+      "source_name": "Zense Residence Official",
+      "url": "https://www.zense24.com/",
+      "identity": "Zense"
+    },
+    {
+      "id": "place-osm-way-599175589",
+      "source_name": "S.A.N. Apartment",
+      "url": "https://sanapartment.com/",
+      "identity": "Apartment",
+      "identity_status": "ambiguous_osm_website_tag_do_not_apply"
+    },
+    {
+      "id": "navachon-apartment-ku",
+      "source_name": "KUIC",
+      "url": "https://kuic.ku.ac.th/2022/10/01/navachon-apartment/",
+      "identity": "Navachon"
+    },
+    {
+      "id": "renthub-67423-ku",
+      "source_name": "ThaiApartment",
+      "url": "https://www.thaiapartment.com/%E0%B8%AD%E0%B8%9E%E0%B8%B2%E0%B8%A3%E0%B9%8C%E0%B8%97%E0%B9%80%E0%B8%A1%E0%B9%89%E0%B8%99%E0%B8%97%E0%B9%8C/spacelab-studio-i-%E0%B8%AD%E0%B8%9E%E0%B8%B2%E0%B8%A3%E0%B9%8C%E0%B8%97%E0%B9%80%E0%B8%A1%E0%B8%99%E0%B8%97%E0%B9%8C%E0%B9%83%E0%B8%AB%E0%B8%A1%E0%B9%88-%E0%B8%A3%E0%B8%B1%E0%B8%8A%E0%B8%94%E0%B8%B2-36-chatuchak-12708",
+      "identity": "SpaceLab Studio"
+    },
+    {
+      "id": "renthub-67314-ku",
+      "source_name": "ThaiApartment",
+      "url": "https://www.thaiapartment.com/%E0%B8%AD%E0%B8%9E%E0%B8%B2%E0%B8%A3%E0%B9%8C%E0%B8%97%E0%B9%80%E0%B8%A1%E0%B9%89%E0%B8%99%E0%B8%97%E0%B9%8C/%E0%B9%82%E0%B8%AD%E0%B8%A5%E0%B8%B5%E0%B8%9F-%E0%B8%A7%E0%B8%B4%E0%B8%A0%E0%B8%B2-%E0%B8%9E%E0%B8%AB%E0%B8%A5-12701",
+      "identity": "โอลีฟ"
+    },
+    {
+      "id": "renthub-57717-kmutt",
+      "source_name": "ThaiApartment",
+      "url": "https://www.thaiapartment.com/%E0%B8%AD%E0%B8%9E%E0%B8%B2%E0%B8%A3%E0%B9%8C%E0%B8%97%E0%B9%80%E0%B8%A1%E0%B9%89%E0%B8%99%E0%B8%97%E0%B9%8C/%E0%B9%80%E0%B8%A1%E0%B8%95%E0%B8%95%E0%B8%B2-%E0%B9%81%E0%B8%A1%E0%B8%99%E0%B8%8A%E0%B8%B1%E0%B9%88%E0%B8%99-6613",
+      "identity": "เมตตา"
+    },
+    {
+      "id": "the-prize-ku",
+      "source_name": "KUIC",
+      "url": "https://kuic.ku.ac.th/th/2022/10/01/the-prize/",
+      "identity": "The Prize"
+    },
+    {
+      "id": "vt-house-ku",
+      "source_name": "KUIC",
+      "url": "https://kuic.ku.ac.th/th/2022/10/01/v-t-house/",
+      "identity": "V.T. House"
+    }
+  ]
+}

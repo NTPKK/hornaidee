@@ -6,22 +6,23 @@
   <meta name="description" content="ดูรายละเอียดหอพัก รูปตัวอย่าง ช่วงราคา สิ่งอำนวยความสะดวก และรีวิวสาธิต">
   <meta name="theme-color" content="#2367D1">
   <title>รายละเอียดหอพัก — หอไหนดี</title>
-  <link rel="stylesheet" href="style.css?v=20261116-intro-handoff">
-  <link rel="stylesheet" href="catalog.css?v=20261116-room-v2">
+  <link rel="stylesheet" href="style.css?v=20261119-calm-loading">
+  <link rel="stylesheet" href="catalog.css?v=20261119-property-map">
+  <script src="supabase-config.js" defer></script>
   <script src="catalog-data.js" defer></script>
-  <script src="script.js?v=20261116-intro-handoff" defer></script>
+  <script src="script.js?v=20261119-calm-loading" defer></script>
   <script src="catalog-config.js" defer></script>
   <script src="catalog-api.js" defer></script>
   <script src="catalog-actions.js" defer></script>
-  <script src="catalog.js?v=20261116-motion4" defer></script>
-  <script src="supabase-config.js" defer></script>
+  <script src="catalog-map.js?v=20261119-property-map" defer></script>
+  <script src="catalog.js?v=20261119-inline-catalog-loading" defer></script>
   <script type="module" src="supabase-auth.js"></script>
 </head>
 <body data-page="dorm">
   <a class="skip-link" href="#main-content">ข้ามไปยังเนื้อหา</a>
   <header id="header"></header>
   <main id="main-content" class="container section details-page">
-    <div id="dorm-details"></div>
+    <div id="dorm-details" data-catalog-loading></div>
   </main>
   <footer id="footer"></footer>
   <noscript><p class="noscript">เปิด JavaScript เพื่อทดลองค้นหาและดูรายละเอียดหอพัก</p></noscript>

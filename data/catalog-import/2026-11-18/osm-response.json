@@ -1,0 +1,3814 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-11-17T17:02:33Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "node",
+      "id": 891268834,
+      "lat": 13.8393937,
+      "lon": 100.5696712,
+      "tags": {
+        "building": "apartments",
+        "name": "บ้านชูวิเชียร"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1374621701,
+      "lat": 13.847647,
+      "lon": 100.5680738,
+      "tags": {
+        "building": "dormitory",
+        "name": "ตึกพักชายที่ ๑๒ มหาวิทยาลัยเกษตรศาสตร์",
+        "wheelchair": "limited"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1374641597,
+      "lat": 13.8440842,
+      "lon": 100.5695476,
+      "tags": {
+        "amenity": "university",
+        "name": "คณะเศรษฐศาสตร์",
+        "name:en": "Faculty of Economics"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1379003946,
+      "lat": 13.8486816,
+      "lon": 100.5646805,
+      "tags": {
+        "building": "dormitory",
+        "name": "หอพักหญิงมหาหงส์"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1597519189,
+      "lat": 13.8483006,
+      "lon": 100.5651756,
+      "tags": {
+        "building": "dormitory",
+        "name": "พอพักหญิงพุทธรักษา"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1597521376,
+      "lat": 13.8480142,
+      "lon": 100.5649932,
+      "tags": {
+        "building": "dormitory",
+        "name": "หอพักหญิงราชาวดี"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1597521875,
+      "lat": 13.848686,
+      "lon": 100.5644836,
+      "tags": {
+        "building": "dormitory",
+        "name": "หอพักหญิงคัทลียา"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1597522188,
+      "lat": 13.8483787,
+      "lon": 100.5643173,
+      "tags": {
+        "building": "dormitory",
+        "name": "หอพักหญิงขจรรัตน์"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7085423845,
+      "lat": 13.8501722,
+      "lon": 100.5654508,
+      "tags": {
+        "building": "dormitory",
+        "name": "อาคารเสรีไตรรัตน์"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7085423846,
+      "lat": 13.8496727,
+      "lon": 100.5652374,
+      "tags": {
+        "building": "dormitory",
+        "name": "อาคารอวบเหมะรัชตะ"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7085928736,
+      "lat": 13.8527739,
+      "lon": 100.5660314,
+      "tags": {
+        "building": "dormitory",
+        "name": "สวนกล้วยไม้ระพี สาคริก"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7085928737,
+      "lat": 13.8490019,
+      "lon": 100.5641266,
+      "tags": {
+        "building": "dormitory",
+        "name": "หอพักนิสิตหญิง"
+      }
+    },
+    {
+      "type": "way",
+      "id": 38001215,
+      "center": {
+        "lat": 13.847942,
+        "lon": 100.5693598
+      },
+      "tags": {
+        "addr:district": "จตุจักร",
+        "addr:district:en": "Chatuchak",
+        "addr:housenumber": "50",
+        "addr:postcode": "10900",
+        "addr:province": "กรุงเทพมหานคร",
+        "addr:province:en": "Bangkok",
+        "addr:street": "ถนนงามวงศ์วาน",
+        "addr:subdistrict": "ลาดยาว",
+        "addr:subdistrict:en": "Lat Yao",
+        "amenity": "university",
+        "name": "มหาวิทยาลัยเกษตรศาสตร์",
+        "name:en": "Kasetsart University",
+        "website": "https://www.ku.ac.th/",
+        "wikidata": "Q452406",
+        "wikipedia": "th:มหาวิทยาลัยเกษตรศาสตร์"
+      }
+    },
+    {
+      "type": "way",
+      "id": 75498135,
+      "center": {
+        "lat": 13.8412581,
+        "lon": 100.5714495
+      },
+      "tags": {
+        "building": "apartments",
+        "name": "เกษตรวิลล่า"
+      }
+    },
+    {
+      "type": "way",
+      "id": 75719557,
+      "center": {
+        "lat": 13.8456695,
+        "lon": 100.5690917
+      },
+      "tags": {
+        "alt_name": "วศ.มก.",
+        "amenity": "university",
+        "name": "คณะวิศวกรรมศาสตร์",
+        "name:en": "Faculty of Engineering",
+        "name:ja": "工学部",
+        "name:th": "คณะวิศวกรรมศาสตร์",
+        "operator": "Kasetsart University",
+        "operator:type": "university",
+        "website": "https://www.eng.ku.ac.th/",
+        "wheelchair": "no"
+      }
+    },
+    {
+      "type": "way",
+      "id": 123190664,
+      "center": {
+        "lat": 13.8491322,
+        "lon": 100.5637154
+      },
+      "tags": {
+        "building": "dormitory",
+        "name": "ตึกพักหญิงชวนชม"
+      }
+    },
+    {
+      "type": "way",
+      "id": 123190665,
+      "center": {
+        "lat": 13.8486662,
+        "lon": 100.5634304
+      },
+      "tags": {
+        "building": "dormitory",
+        "name": "ตึกพักหญิงชงโค"
+      }
+    },
+    {
+      "type": "way",
+      "id": 146461575,
+      "center": {
+        "lat": 13.8474173,
+        "lon": 100.5850629
+      },
+      "tags": {
+        "alt_name": "โฟร์ตี้โฟร์ เพลส",
+        "building": "apartments",
+        "name": "44 Places Apartment"
+      }
+    },
+    {
+      "type": "way",
+      "id": 157213435,
+      "center": {
+        "lat": 13.8329573,
+        "lon": 100.5701581
+      },
+      "tags": {
+        "building": "apartments",
+        "name": "Bridge Phaholyothin 37"
+      }
+    },
+    {
+      "type": "way",
+      "id": 157213476,
+      "center": {
+        "lat": 13.8328954,
+        "lon": 100.5697617
+      },
+      "tags": {
+        "building": "apartments",
+        "name": "Bridge Phaholyothin 37"
+      }
+    },
+    {
+      "type": "way",
+      "id": 173271563,
+      "center": {
+        "lat": 13.8471534,
+        "lon": 100.5709504
+      },
+      "tags": {
+        "addr:postcode": "10900",
+        "amenity": "university",
+        "building": "school",
+        "building:levels": "3",
+        "internet_access": "wlan",
+        "internet_access:fee": "no",
+        "name": "ศูนย์เรียนรวม 1",
+        "name:en": "Lecture Hall 1",
+        "operator": "Kasetsart University",
+        "operator:type": "university",
+        "wheelchair": "limited"
+      }
+    },
+    {
+      "type": "way",
+      "id": 191960055,
+      "center": {
+        "lat": 13.8825015,
+        "lon": 100.5789704
+      },
+      "tags": {
+        "amenity": "university",
+        "education": "university",
+        "name": "สถาบันบัณฑิตศึกษาจุฬาภรณ์",
+        "name:en": "Chulabhorn Graduate Institute",
+        "name:th": "สถาบันบัณฑิตศึกษาจุฬาภรณ์",
+        "wikidata": "Q5116093",
+        "wikipedia": "en:Chulabhorn Graduate Institute"
+      }
+    },
+    {
+      "type": "way",
+      "id": 194327363,
+      "center": {
+        "lat": 13.8738219,
+        "lon": 100.5644059
+      },
+      "tags": {
+        "building": "apartments",
+        "name": "North Park Place"
+      }
+    },
+    {
+      "type": "way",
+      "id": 194327370,
+      "center": {
+        "lat": 13.8719309,
+        "lon": 100.5700359
+      },
+      "tags": {
+        "building": "apartments",
+        "source": "Bing"
+      }
+    },
+    {
+      "type": "way",
+      "id": 194327371,
+      "center": {
+        "lat": 13.8724442,
+        "lon": 100.5703072
+      },
+      "tags": {
+        "building": "apartments",
+        "source": "Bing"
+      }
+    },
+    {
+      "type": "way",
+      "id": 194327372,
+      "center": {
+        "lat": 13.8731142,
+        "lon": 100.5697358
+      },
+      "tags": {
+        "building": "apartments",
+        "source": "Bing"
+      }
+    },
+    {
+      "type": "way",
+      "id": 194327373,
+      "center": {
+        "lat": 13.8716846,
+        "lon": 100.5715715
+      },
+      "tags": {
+        "building": "apartments",
+        "source": "Bing"
+      }
+    },
+    {
+      "type": "way",
+      "id": 194327374,
+      "center": {
+        "lat": 13.8724495,
+        "lon": 100.5710631
+      },
+      "tags": {
+        "building": "apartments",
+        "source": "Bing"
+      }
+    },
+    {
+      "type": "way",
+      "id": 194327375,
+      "center": {
+        "lat": 13.8727492,
+        "lon": 100.5695228
+      },
+      "tags": {
+        "building": "apartments",
+        "source": "Bing"
+      }
+    },
+    {
+      "type": "way",
+      "id": 194327376,
+      "center": {
+        "lat": 13.8721194,
+        "lon": 100.5700539
+      },
+      "tags": {
+        "building": "apartments",
+        "source": "Bing"
+      }
+    },
+    {
+      "type": "way",
+      "id": 194327377,
+      "center": {
+        "lat": 13.871845,
+        "lon": 100.5716004
+      },
+      "tags": {
+        "building": "apartments",
+        "source": "Bing"
+      }
+    },
+    {
+      "type": "way",
+      "id": 194327378,
+      "center": {
+        "lat": 13.872688,
+        "lon": 100.5703427
+      },
+      "tags": {
+        "building": "apartments",
+        "source": "Bing"
+      }
+    },
+    {
+      "type": "way",
+      "id": 194327379,
+      "center": {
+        "lat": 13.8727948,
+        "lon": 100.5704949
+      },
+      "tags": {
+        "building": "apartments",
+        "source": "Bing"
+      }
+    },
+    {
+      "type": "way",
+      "id": 194327380,
+      "center": {
+        "lat": 13.875451,
+        "lon": 100.5696018
+      },
+      "tags": {
+        "building": "apartments",
+        "source": "Bing"
+      }
+    },
+    {
+      "type": "way",
+      "id": 194327381,
+      "center": {
+        "lat": 13.8759695,
+        "lon": 100.5702648
+      },
+      "tags": {
+        "building": "apartments",
+        "source": "Bing"
+      }
+    },
+    {
+      "type": "way",
+      "id": 194327382,
+      "center": {
+        "lat": 13.8722276,
+        "lon": 100.570941
+      },
+      "tags": {
+        "building": "apartments",
+        "source": "Bing"
+      }
+    },
+    {
+      "type": "way",
+      "id": 194327383,
+      "center": {
+        "lat": 13.8761916,
+        "lon": 100.5703284
+      },
+      "tags": {
+        "building": "apartments",
+        "source": "Bing"
+      }
+    },
+    {
+      "type": "way",
+      "id": 194327384,
+      "center": {
+        "lat": 13.8763507,
+        "lon": 100.569721
+      },
+      "tags": {
+        "building": "apartments",
+        "source": "Bing"
+      }
+    },
+    {
+      "type": "way",
+      "id": 194327385,
+      "center": {
+        "lat": 13.8729256,
+        "lon": 100.5697033
+      },
+      "tags": {
+        "building": "apartments",
+        "source": "Bing"
+      }
+    },
+    {
+      "type": "way",
+      "id": 194327386,
+      "center": {
+        "lat": 13.8759119,
+        "lon": 100.5695939
+      },
+      "tags": {
+        "building": "apartments",
+        "source": "Bing"
+      }
+    },
+    {
+      "type": "way",
+      "id": 194327387,
+      "center": {
+        "lat": 13.8761286,
+        "lon": 100.569673
+      },
+      "tags": {
+        "building": "apartments",
+        "source": "Bing"
+      }
+    },
+    {
+      "type": "way",
+      "id": 194327388,
+      "center": {
+        "lat": 13.8725528,
+        "lon": 100.5712299
+      },
+      "tags": {
+        "building": "apartments",
+        "source": "Bing"
+      }
+    },
+    {
+      "type": "way",
+      "id": 194327389,
+      "center": {
+        "lat": 13.8725564,
+        "lon": 100.5695131
+      },
+      "tags": {
+        "building": "apartments",
+        "source": "Bing"
+      }
+    },
+    {
+      "type": "way",
+      "id": 194327390,
+      "center": {
+        "lat": 13.8756909,
+        "lon": 100.5695399
+      },
+      "tags": {
+        "building": "apartments",
+        "source": "Bing"
+      }
+    },
+    {
+      "type": "way",
+      "id": 194327391,
+      "center": {
+        "lat": 13.8723093,
+        "lon": 100.5701441
+      },
+      "tags": {
+        "building": "apartments",
+        "source": "Bing"
+      }
+    },
+    {
+      "type": "way",
+      "id": 194327392,
+      "center": {
+        "lat": 13.8720145,
+        "lon": 100.5709411
+      },
+      "tags": {
+        "building": "apartments",
+        "source": "Bing"
+      }
+    },
+    {
+      "type": "way",
+      "id": 258879478,
+      "center": {
+        "lat": 13.8486995,
+        "lon": 100.5681048
+      },
+      "tags": {
+        "addr:postcode": "10900",
+        "building": "dormitory",
+        "building:levels": "5",
+        "name": "ตึก ..."
+      }
+    },
+    {
+      "type": "way",
+      "id": 259378886,
+      "center": {
+        "lat": 13.8379657,
+        "lon": 100.5759029
+      },
+      "tags": {
+        "building": "apartments",
+        "layer": "1",
+        "name": "ผึ้งหลวงอพาร์ทเม้นท์",
+        "name:en": "Puengluang Apartment",
+        "name:th": "ผึ้งหลวงอพาร์ทเม้นท์",
+        "source": "GPS servey, knowledge"
+      }
+    },
+    {
+      "type": "way",
+      "id": 259496906,
+      "center": {
+        "lat": 13.8498175,
+        "lon": 100.5661669
+      },
+      "tags": {
+        "amenity": "university",
+        "name": "สวน 60 ปี มหาวิทยาลัยเกษตรศาสตร์"
+      }
+    },
+    {
+      "type": "way",
+      "id": 334736777,
+      "center": {
+        "lat": 13.8764357,
+        "lon": 100.5919751
+      },
+      "tags": {
+        "amenity": "university",
+        "name": "มหาวิทยาลัยราชภัฏพระนคร",
+        "name:en": "Phranakhon Rajabhat University",
+        "name:th": "มหาวิทยาลัยราชภัฏพระนคร",
+        "website": "https://www.pnru.ac.th",
+        "wikidata": "Q13018770",
+        "wikipedia": "th:มหาวิทยาลัยราชภัฏพระนคร"
+      }
+    },
+    {
+      "type": "way",
+      "id": 386891617,
+      "center": {
+        "lat": 13.836476,
+        "lon": 100.5985304
+      },
+      "tags": {
+        "building": "apartments",
+        "source": "Mapbox"
+      }
+    },
+    {
+      "type": "way",
+      "id": 393403620,
+      "center": {
+        "lat": 13.8342161,
+        "lon": 100.5580068
+      },
+      "tags": {
+        "building": "apartments",
+        "building:levels": "5",
+        "name": "apartment 1",
+        "name:th": "ตึก1"
+      }
+    },
+    {
+      "type": "way",
+      "id": 397531170,
+      "center": {
+        "lat": 13.8472451,
+        "lon": 100.5790853
+      },
+      "tags": {
+        "building": "apartments",
+        "name": "Twintown Mansion 1"
+      }
+    },
+    {
+      "type": "way",
+      "id": 397531171,
+      "center": {
+        "lat": 13.8472018,
+        "lon": 100.5788763
+      },
+      "tags": {
+        "building": "apartments",
+        "name": "Twintown Mansion 2"
+      }
+    },
+    {
+      "type": "way",
+      "id": 399183010,
+      "center": {
+        "lat": 13.8681557,
+        "lon": 100.5888533
+      },
+      "tags": {
+        "addr:city": "อนุสาวรีย์",
+        "addr:housenumber": "43/396",
+        "addr:postcode": "10220",
+        "addr:street": "ถนนพหลโยธินซอย 49/2",
+        "building": "apartments",
+        "building:flats": "396",
+        "building:levels": "4",
+        "height": "30",
+        "name": "แฟลต7"
+      }
+    },
+    {
+      "type": "way",
+      "id": 403104546,
+      "center": {
+        "lat": 13.8444074,
+        "lon": 100.5640998
+      },
+      "tags": {
+        "addr:street": "ซอยงามวงศ์วาน 46",
+        "building": "apartments",
+        "name": "VRS Apartment"
+      }
+    },
+    {
+      "type": "way",
+      "id": 420312611,
+      "center": {
+        "lat": 13.6517757,
+        "lon": 100.4938398
+      },
+      "tags": {
+        "amenity": "university",
+        "name": "มหาวิทยาลัยเทคโนโลยีพระจอมเกล้าธนบุรี",
+        "name:en": "King Mongkut's University of Technology, Thonburi",
+        "name:th": "มหาวิทยาลัยเทคโนโลยีพระจอมเกล้าธนบุรี",
+        "website": "https://www.kmutt.ac.th/",
+        "wikidata": "Q476521",
+        "wikipedia": "en:King Mongkut's University of Technology Thonburi"
+      }
+    },
+    {
+      "type": "way",
+      "id": 544281329,
+      "center": {
+        "lat": 13.8522323,
+        "lon": 100.5810805
+      },
+      "tags": {
+        "building": "dormitory"
+      }
+    },
+    {
+      "type": "way",
+      "id": 544281331,
+      "center": {
+        "lat": 13.8518454,
+        "lon": 100.581127
+      },
+      "tags": {
+        "building": "dormitory",
+        "name": "หอพักนิสิตหญิง ลีลาวดี"
+      }
+    },
+    {
+      "type": "way",
+      "id": 544281333,
+      "center": {
+        "lat": 13.8529005,
+        "lon": 100.5801896
+      },
+      "tags": {
+        "building": "dormitory"
+      }
+    },
+    {
+      "type": "way",
+      "id": 544281335,
+      "center": {
+        "lat": 13.8525254,
+        "lon": 100.5810327
+      },
+      "tags": {
+        "building": "dormitory"
+      }
+    },
+    {
+      "type": "way",
+      "id": 544281337,
+      "center": {
+        "lat": 13.8529003,
+        "lon": 100.5810045
+      },
+      "tags": {
+        "building": "dormitory"
+      }
+    },
+    {
+      "type": "way",
+      "id": 544281339,
+      "center": {
+        "lat": 13.8531923,
+        "lon": 100.5809747
+      },
+      "tags": {
+        "building": "dormitory",
+        "building:levels": "7",
+        "name": "Krissana International Dormitory"
+      }
+    },
+    {
+      "type": "way",
+      "id": 544281342,
+      "center": {
+        "lat": 13.8533495,
+        "lon": 100.5803406
+      },
+      "tags": {
+        "building": "dormitory"
+      }
+    },
+    {
+      "type": "way",
+      "id": 589549286,
+      "center": {
+        "lat": 13.8591517,
+        "lon": 100.5427017
+      },
+      "tags": {
+        "addr:postcode": "11000",
+        "building": "apartments",
+        "name": "VA Ngamwongwan"
+      }
+    },
+    {
+      "type": "way",
+      "id": 589551997,
+      "center": {
+        "lat": 13.8578503,
+        "lon": 100.5418214
+      },
+      "tags": {
+        "addr:housenumber": "21/333",
+        "addr:postcode": "11000",
+        "addr:street": "ซอยสมบูรณ์สุข",
+        "building": "apartments",
+        "name": "สมบูรณ์สุข อพาร์ตเมนท์",
+        "name:en": "Somboonsuk Apartment"
+      }
+    },
+    {
+      "type": "way",
+      "id": 589767172,
+      "center": {
+        "lat": 13.8466719,
+        "lon": 100.5790083
+      },
+      "tags": {
+        "amenity": "university",
+        "name": "สมาคมนิสิตเก่ามหาวิทยาลัยเกษตรศาสตร์ ในพระบรมราชูปถัมภ์"
+      }
+    },
+    {
+      "type": "way",
+      "id": 599174093,
+      "center": {
+        "lat": 13.8753351,
+        "lon": 100.5839503
+      },
+      "tags": {
+        "addr:district": "หลักสี่",
+        "addr:housename": "ภูมิใจเพลส",
+        "addr:housename:en": "PhoomJai Place",
+        "addr:housename:th": "ภูมิใจเพลส",
+        "addr:housenumber": "202/2",
+        "addr:postcode": "10210",
+        "addr:province": "กรุงเทพมหานคร",
+        "addr:street": "วิภาวดีรังสิต 64 แยก 9",
+        "addr:subdistrict": "ตลาดบางเขน",
+        "building": "apartments",
+        "description": "Quality of Living Quality of Life คุณภาพการพักอาศัย คุณภาพชีวิต 1 ในเครือ SAN Apartment ของ SAN Group Management",
+        "email": "SANApartment@gmail.com",
+        "operator": "SAN Apartment",
+        "phone": "+66863403919",
+        "start_date": "2006",
+        "website": "https://sanapartment.com/"
+      }
+    },
+    {
+      "type": "way",
+      "id": 599175589,
+      "center": {
+        "lat": 13.8641217,
+        "lon": 100.5801653
+      },
+      "tags": {
+        "addr:district": "หลักสี่",
+        "addr:housenumber": "19/325",
+        "addr:place": "ภูชาญเพลส",
+        "addr:postcode": "10210",
+        "addr:province": "กรุงเทพมหานคร",
+        "addr:street": "ซอยวิภาวดีรังสิต 60",
+        "addr:subdistrict": "ตลาดบางเขน",
+        "building": "apartments",
+        "description": "Quality of Living Quality of Life คุณภาพการพักอาศัย คุณภาพชีวิต 1 ในเครือ SAN Apartment ของ SAN Group Management",
+        "email": "SANApartment@gmail.com",
+        "name": "ภูชาญเพลส",
+        "name:en": "PhuChan Place",
+        "name:th": "ภูชาญเพลส",
+        "operator": "SAN Apartment",
+        "phone": "+6629409128",
+        "start_date": "2008",
+        "website": "https://sanapartment.com/"
+      }
+    },
+    {
+      "type": "way",
+      "id": 605773015,
+      "center": {
+        "lat": 13.6829458,
+        "lon": 100.4934651
+      },
+      "tags": {
+        "building": "apartments",
+        "name": "อาคาร สราญสุข สุพรีม",
+        "name:en": "Saransook Supreme"
+      }
+    },
+    {
+      "type": "way",
+      "id": 605773422,
+      "center": {
+        "lat": 13.8342782,
+        "lon": 100.5785166
+      },
+      "tags": {
+        "addr:district": "จตุจักร",
+        "addr:housenumber": "288",
+        "addr:postcode": "10900",
+        "addr:province": "กรุงเทพมหานคร",
+        "addr:street": "ถนนเสนานิคม 1",
+        "addr:subdistrict": "จันทรเกษม",
+        "building": "apartments",
+        "building:flats": "A",
+        "building:levels": "8",
+        "name": "ศุภาลัย ซิตี้ รีสอร์ท รัชโยธิน - พหลโยธิน 32",
+        "name:en": "Supalai City Resort - Phaholyothin 32"
+      }
+    },
+    {
+      "type": "way",
+      "id": 651498963,
+      "center": {
+        "lat": 13.6616923,
+        "lon": 100.5053204
+      },
+      "tags": {
+        "building": "apartments",
+        "building:levels": "8",
+        "name": "Cosmo Residence"
+      }
+    },
+    {
+      "type": "way",
+      "id": 653516787,
+      "center": {
+        "lat": 13.8542853,
+        "lon": 100.5779795
+      },
+      "tags": {
+        "addr:housenumber": "5/31",
+        "addr:postcode": "10900",
+        "addr:province": "กรุงเทพมหานคร",
+        "building": "apartments",
+        "building:levels": "3",
+        "name": "ธนวินท์ เพลส"
+      }
+    },
+    {
+      "type": "way",
+      "id": 727060496,
+      "center": {
+        "lat": 13.8447758,
+        "lon": 100.5641786
+      },
+      "tags": {
+        "addr:housenumber": "86/14",
+        "addr:street": "ซอยงามวงศ์วาน 46",
+        "building": "apartments",
+        "building:levels": "8",
+        "ele": "1",
+        "name": "Grand Nivadee Apartment"
+      }
+    },
+    {
+      "type": "way",
+      "id": 727060497,
+      "center": {
+        "lat": 13.844686,
+        "lon": 100.5648369
+      },
+      "tags": {
+        "addr:street": "ซอยงามวงศ์วาน 46",
+        "building": "apartments",
+        "name": "M&M Apartment"
+      }
+    },
+    {
+      "type": "way",
+      "id": 727060498,
+      "center": {
+        "lat": 13.8443308,
+        "lon": 100.5646505
+      },
+      "tags": {
+        "addr:street": "ซอยงามวงศ์วาน 46",
+        "building": "apartments",
+        "name": "N.S. Apartment"
+      }
+    },
+    {
+      "type": "way",
+      "id": 817837879,
+      "center": {
+        "lat": 13.8770538,
+        "lon": 100.5954345
+      },
+      "tags": {
+        "addr:housenumber": "100",
+        "addr:postcode": "10220",
+        "addr:province": "กรุงเทพมหานคร",
+        "addr:street": "ถนนแจ้งวัฒนะ",
+        "building": "apartments",
+        "name": "Regent Home 10",
+        "residential": "apartments"
+      }
+    },
+    {
+      "type": "way",
+      "id": 825392337,
+      "center": {
+        "lat": 13.8443969,
+        "lon": 100.5642737
+      },
+      "tags": {
+        "addr:street": "งามวงศ์วาน 46 แยก 1",
+        "building": "apartments",
+        "name": "N.S. Apartment 2"
+      }
+    },
+    {
+      "type": "way",
+      "id": 947010425,
+      "center": {
+        "lat": 13.8784099,
+        "lon": 100.5736925
+      },
+      "tags": {
+        "addr:district": "หลักสี่",
+        "addr:postcode": "10210",
+        "addr:province": "กรุงเทพมหานคร",
+        "addr:street": "ซอยแจ้งวัฒนะ 5",
+        "addr:subdistrict": "ทุ่งสองห้อง",
+        "building": "apartments",
+        "building:levels": "2",
+        "name": "อาคาร B",
+        "name:th": "อาคาร B"
+      }
+    },
+    {
+      "type": "way",
+      "id": 947010426,
+      "center": {
+        "lat": 13.8784258,
+        "lon": 100.5723254
+      },
+      "tags": {
+        "addr:district": "หลักสี่",
+        "addr:postcode": "10210",
+        "addr:province": "กรุงเทพมหานคร",
+        "addr:street": "ซอยแจ้งวัฒนะ 5",
+        "addr:subdistrict": "ทุ่งสองห้อง",
+        "building": "apartments",
+        "building:levels": "9",
+        "name": "อาคาร C2",
+        "name:th": "อาคาร C2"
+      }
+    },
+    {
+      "type": "way",
+      "id": 947010427,
+      "center": {
+        "lat": 13.8784031,
+        "lon": 100.5731087
+      },
+      "tags": {
+        "addr:district": "หลักสี่",
+        "addr:postcode": "10210",
+        "addr:province": "กรุงเทพมหานคร",
+        "addr:street": "ซอยแจ้งวัฒนะ 5",
+        "addr:subdistrict": "ทุ่งสองห้อง",
+        "building": "apartments",
+        "building:levels": "9",
+        "name": "อาคาร C1",
+        "name:th": "อาคาร C1"
+      }
+    },
+    {
+      "type": "way",
+      "id": 947010428,
+      "center": {
+        "lat": 13.8783786,
+        "lon": 100.574312
+      },
+      "tags": {
+        "addr:district": "หลักสี่",
+        "addr:postcode": "10210",
+        "addr:province": "กรุงเทพมหานคร",
+        "addr:street": "ซอยแจ้งวัฒนะ 5",
+        "addr:subdistrict": "ทุ่งสองห้อง",
+        "building": "apartments",
+        "building:levels": "9",
+        "name": "อาคาร A2",
+        "name:th": "อาคาร A2"
+      }
+    },
+    {
+      "type": "way",
+      "id": 947010429,
+      "center": {
+        "lat": 13.8783617,
+        "lon": 100.575175
+      },
+      "tags": {
+        "addr:district": "หลักสี่",
+        "addr:postcode": "10210",
+        "addr:province": "กรุงเทพมหานคร",
+        "addr:street": "ซอยแจ้งวัฒนะ 5",
+        "addr:subdistrict": "ทุ่งสองห้อง",
+        "building": "apartments",
+        "building:levels": "9",
+        "name": "อาคาร A1",
+        "name:th": "อาคาร A1"
+      }
+    },
+    {
+      "type": "way",
+      "id": 965327138,
+      "center": {
+        "lat": 13.6640275,
+        "lon": 100.5061495
+      },
+      "tags": {
+        "addr:city": "แขวงราษฎร์บูรณะ",
+        "addr:housenumber": "8",
+        "addr:postcode": "10140",
+        "addr:street": "ประชาอุทิศ 17",
+        "building": "apartments",
+        "name": "Loft 17 Residence - ลอฟต์ 17 เรสซิเดนซ์"
+      }
+    },
+    {
+      "type": "way",
+      "id": 975655862,
+      "center": {
+        "lat": 13.8385773,
+        "lon": 100.5685179
+      },
+      "tags": {
+        "addr:city": "แขวงลาดยาว",
+        "addr:housenumber": "8/98",
+        "addr:postcode": "10900",
+        "addr:street": "งามวงศ์วาน 54",
+        "building": "apartments",
+        "name": "LIKE@KASET",
+        "name:th": "หอพักไลค์แอดเกษตร"
+      }
+    },
+    {
+      "type": "way",
+      "id": 975655863,
+      "center": {
+        "lat": 13.8391647,
+        "lon": 100.568652
+      },
+      "tags": {
+        "building": "apartments",
+        "name": "Phonchana Place 2",
+        "name:th": "พลชนะเพลส2"
+      }
+    },
+    {
+      "type": "way",
+      "id": 975754581,
+      "center": {
+        "lat": 13.8409934,
+        "lon": 100.581721
+      },
+      "tags": {
+        "building": "apartments",
+        "name": "หอพีพี"
+      }
+    },
+    {
+      "type": "way",
+      "id": 975754582,
+      "center": {
+        "lat": 13.8413441,
+        "lon": 100.5819611
+      },
+      "tags": {
+        "building": "apartments",
+        "name": "S.V"
+      }
+    },
+    {
+      "type": "way",
+      "id": 975754584,
+      "center": {
+        "lat": 13.8416686,
+        "lon": 100.5822077
+      },
+      "tags": {
+        "building": "apartments",
+        "name": "ทองปาน"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1011730535,
+      "center": {
+        "lat": 13.8395836,
+        "lon": 100.572706
+      },
+      "tags": {
+        "addr:city": "กรุงเทพมหานคร",
+        "addr:housenumber": "199",
+        "addr:street": "งามวงศ์วาน 58",
+        "building": "apartments",
+        "building:levels": "4",
+        "name": "หอป้านุช"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1011730536,
+      "center": {
+        "lat": 13.8395662,
+        "lon": 100.5725224
+      },
+      "tags": {
+        "building": "apartments",
+        "building:levels": "5",
+        "name": "ถาวรเรซิเดนท์"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1011730539,
+      "center": {
+        "lat": 13.8393854,
+        "lon": 100.572767
+      },
+      "tags": {
+        "building": "apartments",
+        "name": "บ้านเกษตร"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1039395095,
+      "center": {
+        "lat": 13.8351982,
+        "lon": 100.5732621
+      },
+      "tags": {
+        "building": "apartments",
+        "name": "Tower A"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1039395096,
+      "center": {
+        "lat": 13.8349117,
+        "lon": 100.5736396
+      },
+      "tags": {
+        "building": "apartments",
+        "name": "Tower D"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1039395097,
+      "center": {
+        "lat": 13.8348896,
+        "lon": 100.5739788
+      },
+      "tags": {
+        "building": "apartments",
+        "name": "Tower C"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1039395098,
+      "center": {
+        "lat": 13.8352248,
+        "lon": 100.5736114
+      },
+      "tags": {
+        "building": "apartments",
+        "name": "Tower B"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1041422050,
+      "center": {
+        "lat": 13.8410554,
+        "lon": 100.572065
+      },
+      "tags": {
+        "building": "apartments",
+        "name": "Premio Vetro"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1110773116,
+      "center": {
+        "lat": 13.8720308,
+        "lon": 100.5495825
+      },
+      "tags": {
+        "building": "apartments"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1158612772,
+      "center": {
+        "lat": 13.8807882,
+        "lon": 100.5868049
+      },
+      "tags": {
+        "addr:city": "แขวงตลาดบางเขน",
+        "addr:postcode": "10210",
+        "addr:street": "แจ้งวัฒนะ 1",
+        "building": "apartments",
+        "building:levels": "8",
+        "name": "พลัมคอนโดมิกซ์แจ้งวัฒนะ ตึก A"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1158612773,
+      "center": {
+        "lat": 13.8805057,
+        "lon": 100.5867084
+      },
+      "tags": {
+        "addr:city": "แขวงตลาดบางเขน",
+        "addr:postcode": "10210",
+        "addr:street": "แจ้งวัฒนะ 1",
+        "building": "apartments",
+        "building:levels": "8",
+        "name": "พลัมคอนโดมิกซ์แจ้งวัฒนะ ตึก B"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1158612774,
+      "center": {
+        "lat": 13.8800031,
+        "lon": 100.5864229
+      },
+      "tags": {
+        "addr:city": "แขวงตลาดบางเขน",
+        "addr:postcode": "10210",
+        "addr:street": "แจ้งวัฒนะ 1",
+        "building": "apartments",
+        "building:levels": "8",
+        "name": "พลัมคอนโดมิกซ์แจ้งวัฒนะ ตึก D"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1158612775,
+      "center": {
+        "lat": 13.8798311,
+        "lon": 100.5862026
+      },
+      "tags": {
+        "addr:city": "แขวงตลาดบางเขน",
+        "addr:postcode": "10210",
+        "addr:street": "แจ้งวัฒนะ 1",
+        "building": "apartments",
+        "building:levels": "8",
+        "name": "พลัมคอนโดมิกซ์แจ้งวัฒนะ ตึก E"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1158612776,
+      "center": {
+        "lat": 13.8801282,
+        "lon": 100.5867703
+      },
+      "tags": {
+        "addr:city": "แขวงตลาดบางเขน",
+        "addr:postcode": "10210",
+        "addr:street": "แจ้งวัฒนะ 1",
+        "building": "apartments",
+        "building:levels": "8",
+        "name": "พลัมคอนโดมิกซ์ ตึก C"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1158621974,
+      "center": {
+        "lat": 13.8792886,
+        "lon": 100.5860301
+      },
+      "tags": {
+        "addr:city": "แขวงตลาดบางเขน",
+        "addr:postcode": "10210",
+        "addr:street": "แจ้งวัฒนะ 1",
+        "building": "apartments",
+        "building:levels": "8",
+        "name": "พลัมคอนโดแจ้งวัฒนะเฟส 1 ตึก A"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1158621975,
+      "center": {
+        "lat": 13.8789539,
+        "lon": 100.5858164
+      },
+      "tags": {
+        "addr:city": "แขวงตลาดบางเขน",
+        "addr:postcode": "10210",
+        "addr:street": "แจ้งวัฒนะ 1",
+        "building": "apartments",
+        "building:levels": "8",
+        "name": "พลัมคอนโดแจ้งวัฒนะเฟส 1 ตึก B"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1158621976,
+      "center": {
+        "lat": 13.8787645,
+        "lon": 100.5855813
+      },
+      "tags": {
+        "building": "apartments",
+        "building:levels": "8",
+        "name": "พลัมคอนโดแจ้งวัฒนะเฟส 1 ตึก C"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1158621977,
+      "center": {
+        "lat": 13.8802586,
+        "lon": 100.5875768
+      },
+      "tags": {
+        "addr:city": "แขวงตลาดบางเขน",
+        "addr:postcode": "10210",
+        "addr:street": "แจ้งวัฒนะ 1",
+        "building": "apartments",
+        "building:levels": "8",
+        "name": "พลัมคอนโดแจ้งวัฒนะเฟส 3 ตึก A"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1158621978,
+      "center": {
+        "lat": 13.880092,
+        "lon": 100.587372
+      },
+      "tags": {
+        "addr:city": "แขวงตลาดบางเขน",
+        "addr:postcode": "10210",
+        "addr:street": "แจ้งวัฒนะ 1",
+        "building": "apartments",
+        "building:levels": "8",
+        "name": "พลัมคอนโดแจ้งวัฒนะเฟส 3 ตึก B"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1158621979,
+      "center": {
+        "lat": 13.8799616,
+        "lon": 100.5870393
+      },
+      "tags": {
+        "addr:city": "แขวงตลาดบางเขน",
+        "addr:postcode": "10210",
+        "addr:street": "แจ้งวัฒนะ 1",
+        "building": "apartments",
+        "building:levels": "8",
+        "name": "พลัมคอนโดแจ้งวัฒนะเฟส 3 ตึก C"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1158621980,
+      "center": {
+        "lat": 13.8795951,
+        "lon": 100.5870795
+      },
+      "tags": {
+        "addr:city": "แขวงตลาดบางเขน",
+        "addr:postcode": "10210",
+        "addr:street": "แจ้งวัฒนะ 1",
+        "building": "apartments",
+        "building:levels": "8",
+        "name": "พลัมคอนโดแจ้งวัฒนะเฟส 3 ตึก D"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1158621981,
+      "center": {
+        "lat": 13.879305,
+        "lon": 100.5869817
+      },
+      "tags": {
+        "addr:city": "แขวงตลาดบางเขน",
+        "addr:postcode": "10210",
+        "addr:street": "แจ้งวัฒนะ 1",
+        "building": "apartments",
+        "building:levels": "8",
+        "name": "พลัมคอนโดแจ้งวัฒนะเฟส 3 ตึก E"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1158621982,
+      "center": {
+        "lat": 13.8789464,
+        "lon": 100.5866326
+      },
+      "tags": {
+        "addr:city": "แขวงตลาดบางเขน",
+        "addr:postcode": "10210",
+        "addr:street": "แจ้งวัฒนะ 1",
+        "building": "apartments",
+        "building:levels": "8",
+        "name": "พลัมคอนโดแจ้งวัฒนะเฟส 2 ตึก A"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1158621983,
+      "center": {
+        "lat": 13.8786036,
+        "lon": 100.5864167
+      },
+      "tags": {
+        "addr:city": "แขวงตลาดบางเขน",
+        "addr:postcode": "10210",
+        "addr:street": "แจ้งวัฒนะ 1",
+        "building": "apartments",
+        "building:levels": "8",
+        "name": "พลัมคอนโดแจ้งวัฒนะเฟส 2 ตึก B"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1158621984,
+      "center": {
+        "lat": 13.8782938,
+        "lon": 100.5863114
+      },
+      "tags": {
+        "building": "apartments",
+        "building:levels": "8",
+        "name": "พลัมคอนโดแจ้งวัฒนะเฟส 2 ตึก C"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1158621985,
+      "center": {
+        "lat": 13.8785108,
+        "lon": 100.5871841
+      },
+      "tags": {
+        "building": "apartments",
+        "building:levels": "8",
+        "name": "พลัมคอนโดแจ้งวัฒนะเฟส 2"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1158621986,
+      "center": {
+        "lat": 13.8787342,
+        "lon": 100.5874524
+      },
+      "tags": {
+        "building": "apartments",
+        "building:levels": "8",
+        "name": "พลัมคอนโดแจ้งวัฒนะเฟส 2"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1158621987,
+      "center": {
+        "lat": 13.878316,
+        "lon": 100.5874101
+      },
+      "tags": {
+        "building": "apartments",
+        "building:levels": "8",
+        "name": "พลัมคอนโดแจ้งวัฒนะเฟส 2"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1158621988,
+      "center": {
+        "lat": 13.8781929,
+        "lon": 100.5871219
+      },
+      "tags": {
+        "building": "apartments",
+        "building:levels": "8",
+        "name": "พลัมคอนโดแจ้งวัฒนะเฟส 2"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1308095813,
+      "center": {
+        "lat": 13.8309794,
+        "lon": 100.5401146
+      },
+      "tags": {
+        "addr:district": "จตุจักร",
+        "addr:housename": "นิชโมโนรัชวิภา",
+        "addr:postcode": "10800",
+        "addr:province": "กรุงเทพมหานคร",
+        "addr:street": "ถนนรัชดาภิเษก",
+        "addr:subdistrict": "ลาดยาว",
+        "building": "apartments"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1332823759,
+      "center": {
+        "lat": 13.6825539,
+        "lon": 100.493788
+      },
+      "tags": {
+        "building": "apartments"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1333179978,
+      "center": {
+        "lat": 13.6849473,
+        "lon": 100.4923177
+      },
+      "tags": {
+        "building": "apartments"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1333425817,
+      "center": {
+        "lat": 13.6513708,
+        "lon": 100.4883657
+      },
+      "tags": {
+        "addr:district": "ทุ่งครุ",
+        "addr:postcode": "10140",
+        "addr:province": "กรุงเทพมหานคร",
+        "building": "apartments",
+        "building:levels": "6"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1333425818,
+      "center": {
+        "lat": 13.6514346,
+        "lon": 100.4881493
+      },
+      "tags": {
+        "addr:district": "ทุ่งครุ",
+        "addr:postcode": "10140",
+        "addr:province": "กรุงเทพมหานคร",
+        "building": "apartments",
+        "building:levels": "6"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1333425819,
+      "center": {
+        "lat": 13.6515175,
+        "lon": 100.4879407
+      },
+      "tags": {
+        "addr:district": "ทุ่งครุ",
+        "addr:postcode": "10140",
+        "addr:province": "กรุงเทพมหานคร",
+        "building": "apartments",
+        "building:levels": "6"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1333425820,
+      "center": {
+        "lat": 13.6516382,
+        "lon": 100.4873021
+      },
+      "tags": {
+        "addr:district": "ทุ่งครุ",
+        "addr:postcode": "10140",
+        "addr:province": "กรุงเทพมหานคร",
+        "building": "apartments",
+        "building:levels": "6"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1333425821,
+      "center": {
+        "lat": 13.6516983,
+        "lon": 100.4870843
+      },
+      "tags": {
+        "addr:district": "ทุ่งครุ",
+        "addr:postcode": "10140",
+        "addr:province": "กรุงเทพมหานคร",
+        "building": "apartments",
+        "building:levels": "6"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1333425822,
+      "center": {
+        "lat": 13.6518704,
+        "lon": 100.4873737
+      },
+      "tags": {
+        "addr:district": "ทุ่งครุ",
+        "addr:postcode": "10140",
+        "addr:province": "กรุงเทพมหานคร",
+        "building": "apartments",
+        "building:levels": "6"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1333425823,
+      "center": {
+        "lat": 13.6519283,
+        "lon": 100.4871572
+      },
+      "tags": {
+        "addr:district": "ทุ่งครุ",
+        "addr:postcode": "10140",
+        "addr:province": "กรุงเทพมหานคร",
+        "building": "apartments",
+        "building:levels": "6"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1333425824,
+      "center": {
+        "lat": 13.6515766,
+        "lon": 100.4884651
+      },
+      "tags": {
+        "addr:district": "ทุ่งครุ",
+        "addr:postcode": "10140",
+        "addr:province": "กรุงเทพมหานคร",
+        "building": "apartments"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1333425825,
+      "center": {
+        "lat": 13.6516784,
+        "lon": 100.4882641
+      },
+      "tags": {
+        "addr:district": "ทุ่งครุ",
+        "addr:postcode": "10140",
+        "addr:province": "กรุงเทพมหานคร",
+        "building": "apartments",
+        "building:levels": "6"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1333425826,
+      "center": {
+        "lat": 13.6517536,
+        "lon": 100.4880529
+      },
+      "tags": {
+        "addr:district": "ทุ่งครุ",
+        "addr:postcode": "10140",
+        "addr:province": "กรุงเทพมหานคร",
+        "building": "apartments",
+        "building:levels": "6"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1333425831,
+      "center": {
+        "lat": 13.6522721,
+        "lon": 100.4871976
+      },
+      "tags": {
+        "addr:district": "ทุ่งครุ",
+        "addr:postcode": "10140",
+        "addr:province": "กรุงเทพมหานคร",
+        "building": "apartments",
+        "building:levels": "6"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1333425832,
+      "center": {
+        "lat": 13.6523327,
+        "lon": 100.4869797
+      },
+      "tags": {
+        "addr:district": "ทุ่งครุ",
+        "addr:postcode": "10140",
+        "addr:province": "กรุงเทพมหานคร",
+        "building": "apartments",
+        "building:levels": "6"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1333425833,
+      "center": {
+        "lat": 13.6524102,
+        "lon": 100.486767
+      },
+      "tags": {
+        "addr:district": "ทุ่งครุ",
+        "addr:postcode": "10140",
+        "addr:province": "กรุงเทพมหานคร",
+        "building": "apartments",
+        "building:levels": "6"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1333425834,
+      "center": {
+        "lat": 13.6525155,
+        "lon": 100.486545
+      },
+      "tags": {
+        "addr:district": "ทุ่งครุ",
+        "addr:postcode": "10140",
+        "addr:province": "กรุงเทพมหานคร",
+        "building": "apartments",
+        "building:levels": "6"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1333425835,
+      "center": {
+        "lat": 13.6525997,
+        "lon": 100.4863445
+      },
+      "tags": {
+        "addr:district": "ทุ่งครุ",
+        "addr:postcode": "10140",
+        "addr:province": "กรุงเทพมหานคร",
+        "building": "apartments",
+        "building:levels": "6"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1333425836,
+      "center": {
+        "lat": 13.6527024,
+        "lon": 100.4861241
+      },
+      "tags": {
+        "addr:district": "ทุ่งครุ",
+        "addr:postcode": "10140",
+        "addr:province": "กรุงเทพมหานคร",
+        "building": "apartments",
+        "building:levels": "6"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1333425837,
+      "center": {
+        "lat": 13.6527882,
+        "lon": 100.4859119
+      },
+      "tags": {
+        "addr:district": "ทุ่งครุ",
+        "addr:postcode": "10140",
+        "addr:province": "กรุงเทพมหานคร",
+        "building": "apartments",
+        "building:levels": "6"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1333425838,
+      "center": {
+        "lat": 13.6529071,
+        "lon": 100.4857222
+      },
+      "tags": {
+        "addr:district": "ทุ่งครุ",
+        "addr:postcode": "10140",
+        "addr:province": "กรุงเทพมหานคร",
+        "building": "apartments",
+        "building:levels": "6"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1333425839,
+      "center": {
+        "lat": 13.6531013,
+        "lon": 100.4858589
+      },
+      "tags": {
+        "addr:district": "ทุ่งครุ",
+        "addr:postcode": "10140",
+        "addr:province": "กรุงเทพมหานคร",
+        "building": "apartments",
+        "building:levels": "6"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1333425840,
+      "center": {
+        "lat": 13.6530202,
+        "lon": 100.4860624
+      },
+      "tags": {
+        "addr:district": "ทุ่งครุ",
+        "addr:postcode": "10140",
+        "addr:province": "กรุงเทพมหานคร",
+        "building": "apartments",
+        "building:levels": "6"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1333425841,
+      "center": {
+        "lat": 13.6529312,
+        "lon": 100.4862581
+      },
+      "tags": {
+        "addr:district": "ทุ่งครุ",
+        "addr:postcode": "10140",
+        "addr:province": "กรุงเทพมหานคร",
+        "building": "apartments",
+        "building:levels": "6"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1333425842,
+      "center": {
+        "lat": 13.65285,
+        "lon": 100.4864793
+      },
+      "tags": {
+        "addr:district": "ทุ่งครุ",
+        "addr:postcode": "10140",
+        "addr:province": "กรุงเทพมหานคร",
+        "building": "apartments",
+        "building:levels": "6"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1333425843,
+      "center": {
+        "lat": 13.6527681,
+        "lon": 100.4866795
+      },
+      "tags": {
+        "addr:district": "ทุ่งครุ",
+        "addr:postcode": "10140",
+        "addr:province": "กรุงเทพมหานคร",
+        "building": "apartments",
+        "building:levels": "6"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1333425844,
+      "center": {
+        "lat": 13.6526837,
+        "lon": 100.4868986
+      },
+      "tags": {
+        "addr:district": "ทุ่งครุ",
+        "addr:postcode": "10140",
+        "addr:province": "กรุงเทพมหานคร",
+        "building": "apartments",
+        "building:levels": "6"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1333425845,
+      "center": {
+        "lat": 13.6526002,
+        "lon": 100.4870985
+      },
+      "tags": {
+        "addr:district": "ทุ่งครุ",
+        "addr:postcode": "10140",
+        "addr:province": "กรุงเทพมหานคร",
+        "building": "apartments",
+        "building:levels": "6"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1333425846,
+      "center": {
+        "lat": 13.6525174,
+        "lon": 100.4872978
+      },
+      "tags": {
+        "addr:district": "ทุ่งครุ",
+        "addr:postcode": "10140",
+        "addr:province": "กรุงเทพมหานคร",
+        "building": "apartments",
+        "building:levels": "6"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1333425847,
+      "center": {
+        "lat": 13.6521083,
+        "lon": 100.4882638
+      },
+      "tags": {
+        "addr:district": "ทุ่งครุ",
+        "addr:postcode": "10140",
+        "addr:province": "กรุงเทพมหานคร",
+        "building": "apartments",
+        "building:levels": "6"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1333425848,
+      "center": {
+        "lat": 13.6520113,
+        "lon": 100.4884629
+      },
+      "tags": {
+        "addr:district": "ทุ่งครุ",
+        "addr:postcode": "10140",
+        "addr:province": "กรุงเทพมหานคร",
+        "building": "apartments",
+        "building:levels": "6"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1333425849,
+      "center": {
+        "lat": 13.6519334,
+        "lon": 100.4886671
+      },
+      "tags": {
+        "addr:district": "ทุ่งครุ",
+        "addr:postcode": "10140",
+        "addr:province": "กรุงเทพมหานคร",
+        "building": "apartments",
+        "building:levels": "6"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1333425850,
+      "center": {
+        "lat": 13.6521552,
+        "lon": 100.4887686
+      },
+      "tags": {
+        "addr:district": "ทุ่งครุ",
+        "addr:postcode": "10140",
+        "addr:province": "กรุงเทพมหานคร",
+        "building": "apartments",
+        "building:levels": "6"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1333425851,
+      "center": {
+        "lat": 13.6522541,
+        "lon": 100.4885732
+      },
+      "tags": {
+        "addr:district": "ทุ่งครุ",
+        "addr:postcode": "10140",
+        "addr:province": "กรุงเทพมหานคร",
+        "building": "apartments",
+        "building:levels": "6"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1333425852,
+      "center": {
+        "lat": 13.6523334,
+        "lon": 100.4883639
+      },
+      "tags": {
+        "addr:district": "ทุ่งครุ",
+        "addr:postcode": "10140",
+        "addr:province": "กรุงเทพมหานคร",
+        "building": "apartments",
+        "building:levels": "6"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1333425853,
+      "center": {
+        "lat": 13.6527401,
+        "lon": 100.4879515
+      },
+      "tags": {
+        "addr:district": "ทุ่งครุ",
+        "addr:postcode": "10140",
+        "addr:province": "กรุงเทพมหานคร",
+        "building": "apartments",
+        "building:levels": "6"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1333425854,
+      "center": {
+        "lat": 13.6528123,
+        "lon": 100.4877362
+      },
+      "tags": {
+        "addr:district": "ทุ่งครุ",
+        "addr:postcode": "10140",
+        "addr:province": "กรุงเทพมหานคร",
+        "building": "apartments",
+        "building:levels": "6"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1333425855,
+      "center": {
+        "lat": 13.6528994,
+        "lon": 100.487527
+      },
+      "tags": {
+        "addr:district": "ทุ่งครุ",
+        "addr:postcode": "10140",
+        "addr:province": "กรุงเทพมหานคร",
+        "building": "apartments",
+        "building:levels": "6"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1333425856,
+      "center": {
+        "lat": 13.6531163,
+        "lon": 100.4876312
+      },
+      "tags": {
+        "addr:district": "ทุ่งครุ",
+        "addr:postcode": "10140",
+        "addr:province": "กรุงเทพมหานคร",
+        "building": "apartments",
+        "building:levels": "6"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1333425857,
+      "center": {
+        "lat": 13.6530402,
+        "lon": 100.4878422
+      },
+      "tags": {
+        "addr:district": "ทุ่งครุ",
+        "addr:postcode": "10140",
+        "addr:province": "กรุงเทพมหานคร",
+        "building": "apartments",
+        "building:levels": "6"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1333425858,
+      "center": {
+        "lat": 13.6529443,
+        "lon": 100.4880449
+      },
+      "tags": {
+        "addr:district": "ทุ่งครุ",
+        "addr:postcode": "10140",
+        "addr:province": "กรุงเทพมหานคร",
+        "building": "apartments",
+        "building:levels": "6"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1333425859,
+      "center": {
+        "lat": 13.6526882,
+        "lon": 100.4885286
+      },
+      "tags": {
+        "addr:district": "ทุ่งครุ",
+        "addr:postcode": "10140",
+        "addr:province": "กรุงเทพมหานคร",
+        "building": "apartments",
+        "building:levels": "6"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1333425860,
+      "center": {
+        "lat": 13.6525957,
+        "lon": 100.4887341
+      },
+      "tags": {
+        "addr:district": "ทุ่งครุ",
+        "addr:postcode": "10140",
+        "addr:province": "กรุงเทพมหานคร",
+        "building": "apartments",
+        "building:levels": "6"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1333425861,
+      "center": {
+        "lat": 13.6525102,
+        "lon": 100.4889401
+      },
+      "tags": {
+        "addr:district": "ทุ่งครุ",
+        "addr:postcode": "10140",
+        "addr:province": "กรุงเทพมหานคร",
+        "building": "apartments",
+        "building:levels": "6"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1333425862,
+      "center": {
+        "lat": 13.6527315,
+        "lon": 100.4890434
+      },
+      "tags": {
+        "addr:district": "ทุ่งครุ",
+        "addr:postcode": "10140",
+        "addr:province": "กรุงเทพมหานคร",
+        "building": "apartments",
+        "building:levels": "6"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1333425863,
+      "center": {
+        "lat": 13.6528196,
+        "lon": 100.488837
+      },
+      "tags": {
+        "addr:district": "ทุ่งครุ",
+        "addr:postcode": "10140",
+        "addr:province": "กรุงเทพมหานคร",
+        "building": "apartments",
+        "building:levels": "6"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1333425864,
+      "center": {
+        "lat": 13.6529071,
+        "lon": 100.488631
+      },
+      "tags": {
+        "addr:district": "ทุ่งครุ",
+        "addr:postcode": "10140",
+        "addr:province": "กรุงเทพมหานคร",
+        "building": "apartments",
+        "building:levels": "6"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1333425865,
+      "center": {
+        "lat": 13.6532984,
+        "lon": 100.4882085
+      },
+      "tags": {
+        "addr:district": "ทุ่งครุ",
+        "addr:postcode": "10140",
+        "addr:province": "กรุงเทพมหานคร",
+        "building": "apartments",
+        "building:levels": "6"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1333425866,
+      "center": {
+        "lat": 13.6533785,
+        "lon": 100.4880036
+      },
+      "tags": {
+        "addr:district": "ทุ่งครุ",
+        "addr:postcode": "10140",
+        "addr:province": "กรุงเทพมหานคร",
+        "building": "apartments",
+        "building:levels": "6"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1333425867,
+      "center": {
+        "lat": 13.6534655,
+        "lon": 100.4877964
+      },
+      "tags": {
+        "addr:district": "ทุ่งครุ",
+        "addr:postcode": "10140",
+        "addr:province": "กรุงเทพมหานคร",
+        "building": "apartments",
+        "building:levels": "6"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1333425868,
+      "center": {
+        "lat": 13.6536825,
+        "lon": 100.4878834
+      },
+      "tags": {
+        "addr:district": "ทุ่งครุ",
+        "addr:postcode": "10140",
+        "addr:province": "กรุงเทพมหานคร",
+        "building": "apartments",
+        "building:levels": "6"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1333425869,
+      "center": {
+        "lat": 13.6536141,
+        "lon": 100.4881065
+      },
+      "tags": {
+        "addr:district": "ทุ่งครุ",
+        "addr:postcode": "10140",
+        "addr:province": "กรุงเทพมหานคร",
+        "building": "apartments",
+        "building:levels": "6"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1333425870,
+      "center": {
+        "lat": 13.6535219,
+        "lon": 100.4883136
+      },
+      "tags": {
+        "addr:district": "ทุ่งครุ",
+        "addr:postcode": "10140",
+        "addr:province": "กรุงเทพมหานคร",
+        "building": "apartments",
+        "building:levels": "6"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1333425871,
+      "center": {
+        "lat": 13.6532352,
+        "lon": 100.4888135
+      },
+      "tags": {
+        "addr:district": "ทุ่งครุ",
+        "addr:postcode": "10140",
+        "addr:province": "กรุงเทพมหานคร",
+        "building": "apartments",
+        "building:levels": "6"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1333425872,
+      "center": {
+        "lat": 13.6531528,
+        "lon": 100.4890141
+      },
+      "tags": {
+        "addr:district": "ทุ่งครุ",
+        "addr:postcode": "10140",
+        "addr:province": "กรุงเทพมหานคร",
+        "building": "apartments",
+        "building:levels": "6"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1333425873,
+      "center": {
+        "lat": 13.6530736,
+        "lon": 100.4892169
+      },
+      "tags": {
+        "addr:district": "ทุ่งครุ",
+        "addr:postcode": "10140",
+        "addr:province": "กรุงเทพมหานคร",
+        "building": "apartments",
+        "building:levels": "6"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1333425874,
+      "center": {
+        "lat": 13.653327,
+        "lon": 100.4893365
+      },
+      "tags": {
+        "addr:district": "ทุ่งครุ",
+        "addr:postcode": "10140",
+        "addr:province": "กรุงเทพมหานคร",
+        "building": "apartments",
+        "building:levels": "6"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1333425875,
+      "center": {
+        "lat": 13.6534114,
+        "lon": 100.4891295
+      },
+      "tags": {
+        "addr:district": "ทุ่งครุ",
+        "addr:postcode": "10140",
+        "addr:province": "กรุงเทพมหานคร",
+        "building": "apartments",
+        "building:levels": "6"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1333425876,
+      "center": {
+        "lat": 13.6534651,
+        "lon": 100.4889062
+      },
+      "tags": {
+        "addr:district": "ทุ่งครุ",
+        "addr:postcode": "10140",
+        "addr:province": "กรุงเทพมหานคร",
+        "building": "apartments",
+        "building:levels": "6"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1333425877,
+      "center": {
+        "lat": 13.6540221,
+        "lon": 100.4885399
+      },
+      "tags": {
+        "addr:district": "ทุ่งครุ",
+        "addr:postcode": "10140",
+        "addr:province": "กรุงเทพมหานคร",
+        "building": "apartments",
+        "building:levels": "6"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1333425878,
+      "center": {
+        "lat": 13.654046,
+        "lon": 100.4883168
+      },
+      "tags": {
+        "addr:district": "ทุ่งครุ",
+        "addr:postcode": "10140",
+        "addr:province": "กรุงเทพมหานคร",
+        "building": "apartments",
+        "building:levels": "6"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1333425879,
+      "center": {
+        "lat": 13.6541135,
+        "lon": 100.4881002
+      },
+      "tags": {
+        "addr:district": "ทุ่งครุ",
+        "addr:postcode": "10140",
+        "addr:province": "กรุงเทพมหานคร",
+        "building": "apartments",
+        "building:levels": "6"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1333425880,
+      "center": {
+        "lat": 13.6543438,
+        "lon": 100.4881764
+      },
+      "tags": {
+        "addr:district": "ทุ่งครุ",
+        "addr:postcode": "10140",
+        "addr:province": "กรุงเทพมหานคร",
+        "building": "apartments",
+        "building:levels": "6"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1333425881,
+      "center": {
+        "lat": 13.6543266,
+        "lon": 100.4884028
+      },
+      "tags": {
+        "addr:district": "ทุ่งครุ",
+        "addr:postcode": "10140",
+        "addr:province": "กรุงเทพมหานคร",
+        "building": "apartments",
+        "building:levels": "6"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1333425882,
+      "center": {
+        "lat": 13.6542689,
+        "lon": 100.4886195
+      },
+      "tags": {
+        "addr:district": "ทุ่งครุ",
+        "addr:postcode": "10140",
+        "addr:province": "กรุงเทพมหานคร",
+        "building": "apartments",
+        "building:levels": "6"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1333425883,
+      "center": {
+        "lat": 13.6537977,
+        "lon": 100.4895227
+      },
+      "tags": {
+        "addr:district": "ทุ่งครุ",
+        "addr:postcode": "10140",
+        "addr:province": "กรุงเทพมหานคร",
+        "building": "apartments",
+        "building:levels": "6"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1333425884,
+      "center": {
+        "lat": 13.653843,
+        "lon": 100.4892981
+      },
+      "tags": {
+        "addr:district": "ทุ่งครุ",
+        "addr:postcode": "10140",
+        "addr:province": "กรุงเทพมหานคร",
+        "building": "apartments",
+        "building:levels": "6"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1333425885,
+      "center": {
+        "lat": 13.6539275,
+        "lon": 100.4890915
+      },
+      "tags": {
+        "addr:district": "ทุ่งครุ",
+        "addr:postcode": "10140",
+        "addr:province": "กรุงเทพมหานคร",
+        "building": "apartments",
+        "building:levels": "6"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1333425886,
+      "center": {
+        "lat": 13.6541678,
+        "lon": 100.4891822
+      },
+      "tags": {
+        "addr:district": "ทุ่งครุ",
+        "addr:postcode": "10140",
+        "addr:province": "กรุงเทพมหานคร",
+        "building": "apartments",
+        "building:levels": "6"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1333425887,
+      "center": {
+        "lat": 13.6541183,
+        "lon": 100.4894053
+      },
+      "tags": {
+        "addr:district": "ทุ่งครุ",
+        "addr:postcode": "10140",
+        "addr:province": "กรุงเทพมหานคร",
+        "building": "apartments",
+        "building:levels": "6"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1333425888,
+      "center": {
+        "lat": 13.6540448,
+        "lon": 100.4896215
+      },
+      "tags": {
+        "addr:district": "ทุ่งครุ",
+        "addr:postcode": "10140",
+        "addr:province": "กรุงเทพมหานคร",
+        "building": "apartments",
+        "building:levels": "6"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1334181347,
+      "center": {
+        "lat": 13.6534168,
+        "lon": 100.4965352
+      },
+      "tags": {
+        "addr:district": "ทุ่งครุ",
+        "addr:postcode": "10140",
+        "addr:province": "กรุงเทพมหานคร",
+        "building": "apartments",
+        "building:levels": "8",
+        "name": "Cosmo Place"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1334181348,
+      "center": {
+        "lat": 13.6536907,
+        "lon": 100.4962332
+      },
+      "tags": {
+        "addr:district": "ทุ่งครุ",
+        "addr:postcode": "10140",
+        "addr:province": "กรุงเทพมหานคร",
+        "building": "apartments",
+        "name": "เรือนทรัพย์ คอนโด"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1334181355,
+      "center": {
+        "lat": 13.6518245,
+        "lon": 100.497338
+      },
+      "tags": {
+        "addr:district": "ทุ่งครุ",
+        "addr:postcode": "10140",
+        "addr:province": "กรุงเทพมหานคร",
+        "building": "apartments",
+        "building:levels": "4"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1334181356,
+      "center": {
+        "lat": 13.6520745,
+        "lon": 100.4970886
+      },
+      "tags": {
+        "addr:district": "ทุ่งครุ",
+        "addr:postcode": "10140",
+        "addr:province": "กรุงเทพมหานคร",
+        "building": "apartments",
+        "building:levels": "4"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1335682819,
+      "center": {
+        "lat": 13.6557562,
+        "lon": 100.4971054
+      },
+      "tags": {
+        "building": "apartments",
+        "building:levels": "4"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1335682820,
+      "center": {
+        "lat": 13.6560419,
+        "lon": 100.4969906
+      },
+      "tags": {
+        "building": "apartments",
+        "building:levels": "4"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1335682823,
+      "center": {
+        "lat": 13.6558616,
+        "lon": 100.4969157
+      },
+      "tags": {
+        "building": "apartments"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1335682825,
+      "center": {
+        "lat": 13.6555405,
+        "lon": 100.4974357
+      },
+      "tags": {
+        "building": "apartments",
+        "name": "A"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1335682826,
+      "center": {
+        "lat": 13.6557828,
+        "lon": 100.4975474
+      },
+      "tags": {
+        "building": "apartments",
+        "building:levels": "4",
+        "name": "B"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1335682839,
+      "center": {
+        "lat": 13.6552774,
+        "lon": 100.4988651
+      },
+      "tags": {
+        "building": "apartments",
+        "building:levels": "8",
+        "name": "A"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1335682840,
+      "center": {
+        "lat": 13.6550073,
+        "lon": 100.499285
+      },
+      "tags": {
+        "building": "apartments",
+        "building:levels": "8",
+        "name": "B"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1350722612,
+      "center": {
+        "lat": 13.8201014,
+        "lon": 100.5774864
+      },
+      "tags": {
+        "addr:housenumber": "39/1",
+        "addr:street": "ถนนรัชดาภิเษก",
+        "amenity": "university",
+        "name": "มหาวิทยาลัยราชภัฏจันทรเกษม",
+        "name:en": "Chandrakasem Rajabhat University",
+        "name:th": "มหาวิทยาลัยราชภัฏจันทรเกษม",
+        "name:vi": "Đại học Chandrakasem Rajabhat",
+        "wikidata": "Q1132505",
+        "wikipedia": "th:มหาวิทยาลัยราชภัฏจันทรเกษม"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1414440505,
+      "center": {
+        "lat": 13.873277,
+        "lon": 100.5994692
+      },
+      "tags": {
+        "amenity": "university",
+        "name": "มหาวิทยาลัยเกริก",
+        "name:en": "Krirk University",
+        "name:th": "มหาวิทยาลัยเกริก",
+        "website": "https://www.krirk.ac.th",
+        "wikidata": "Q4924325",
+        "wikipedia": "th:มหาวิทยาลัยเกริก"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1429698975,
+      "center": {
+        "lat": 13.8339205,
+        "lon": 100.5785304
+      },
+      "tags": {
+        "addr:district": "จตุจักร",
+        "addr:housenumber": "288",
+        "addr:postcode": "10900",
+        "addr:province": "กรุงเทพมหานคร",
+        "addr:street": "ถนนเสนานิคม 1",
+        "addr:subdistrict": "จันทรเกษม",
+        "building": "apartments",
+        "building:flats": "B",
+        "building:levels": "8",
+        "name": "ศุภาลัย ซิตี้ รีสอร์ท รัชโยธิน - พหลโยธิน 32",
+        "name:en": "Supalai City Resort - Phaholyothin 32"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1445360135,
+      "center": {
+        "lat": 13.8388114,
+        "lon": 100.5744457
+      },
+      "tags": {
+        "addr:district": "จตุจักร",
+        "addr:housenumber": "2033",
+        "addr:postcode": "10900",
+        "addr:province": "กรุงเทพมหานคร",
+        "addr:street": "ถนนพหลโยธิน",
+        "addr:subdistrict": "ลาดยาว",
+        "building": "apartments",
+        "building:levels": "8",
+        "name": "อาคาร A",
+        "name:th": "อาคาร A"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1445360137,
+      "center": {
+        "lat": 13.8388279,
+        "lon": 100.5737605
+      },
+      "tags": {
+        "addr:district": "จตุจักร",
+        "addr:housenumber": "2033",
+        "addr:postcode": "10900",
+        "addr:province": "กรุงเทพมหานคร",
+        "addr:street": "ถนนพหลโยธิน",
+        "addr:subdistrict": "ลาดยาว",
+        "building": "apartments",
+        "building:levels": "8",
+        "name": "อาคาร E",
+        "name:th": "อาคาร E"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1445360138,
+      "center": {
+        "lat": 13.8385236,
+        "lon": 100.5738214
+      },
+      "tags": {
+        "addr:district": "จตุจักร",
+        "addr:housenumber": "2033",
+        "addr:postcode": "10900",
+        "addr:province": "กรุงเทพมหานคร",
+        "addr:street": "ถนนพหลโยธิน",
+        "addr:subdistrict": "ลาดยาว",
+        "building": "apartments",
+        "building:levels": "8",
+        "name": "อาคาร D",
+        "name:th": "อาคาร D"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1445360139,
+      "center": {
+        "lat": 13.8384348,
+        "lon": 100.5734571
+      },
+      "tags": {
+        "addr:district": "จตุจักร",
+        "addr:housenumber": "2033",
+        "addr:postcode": "10900",
+        "addr:province": "กรุงเทพมหานคร",
+        "addr:street": "ถนนพหลโยธิน",
+        "addr:subdistrict": "ลาดยาว",
+        "building": "apartments",
+        "building:levels": "8",
+        "name": "อาคาร F",
+        "name:th": "อาคาร F"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1445360140,
+      "center": {
+        "lat": 13.8387378,
+        "lon": 100.5733951
+      },
+      "tags": {
+        "addr:district": "จตุจักร",
+        "addr:housenumber": "2033",
+        "addr:postcode": "10900",
+        "addr:province": "กรุงเทพมหานคร",
+        "addr:street": "ถนนพหลโยธิน",
+        "addr:subdistrict": "ลาดยาว",
+        "building": "apartments",
+        "building:levels": "8",
+        "name": "อาคาร G",
+        "name:th": "อาคาร G"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1445360141,
+      "center": {
+        "lat": 13.8388723,
+        "lon": 100.5741316
+      },
+      "tags": {
+        "addr:district": "จตุจักร",
+        "addr:housenumber": "2033",
+        "addr:postcode": "10900",
+        "addr:province": "กรุงเทพมหานคร",
+        "addr:street": "ถนนพหลโยธิน",
+        "addr:subdistrict": "ลาดยาว",
+        "building": "apartments",
+        "building:levels": "8",
+        "name": "อาคาร C",
+        "name:th": "อาคาร C"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1445360142,
+      "center": {
+        "lat": 13.8385799,
+        "lon": 100.5741972
+      },
+      "tags": {
+        "addr:district": "จตุจักร",
+        "addr:housenumber": "2033",
+        "addr:postcode": "10900",
+        "addr:province": "กรุงเทพมหานคร",
+        "addr:street": "ถนนพหลโยธิน",
+        "addr:subdistrict": "ลาดยาว",
+        "building": "apartments",
+        "building:levels": "8",
+        "name": "อาคาร B",
+        "name:th": "อาคาร B"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1447361849,
+      "center": {
+        "lat": 13.8427932,
+        "lon": 100.5810962
+      },
+      "tags": {
+        "addr:housenumber": "18",
+        "building": "apartments",
+        "check_date": "2025-11-02",
+        "name": "บ้านมะพร้าวอพาร์ทเม้น",
+        "name:en": "Baan Ma Prao Apartment",
+        "name:th": "บ้านมะพร้าวอพาร์ทเม้น"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1447615482,
+      "center": {
+        "lat": 13.8389793,
+        "lon": 100.5844813
+      },
+      "tags": {
+        "building": "apartments"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1447615483,
+      "center": {
+        "lat": 13.8390686,
+        "lon": 100.5851234
+      },
+      "tags": {
+        "building": "apartments"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1447615484,
+      "center": {
+        "lat": 13.8387977,
+        "lon": 100.5850952
+      },
+      "tags": {
+        "building": "apartments"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1447615485,
+      "center": {
+        "lat": 13.8390535,
+        "lon": 100.5828263
+      },
+      "tags": {
+        "building": "apartments"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1447615486,
+      "center": {
+        "lat": 13.8389072,
+        "lon": 100.5831146
+      },
+      "tags": {
+        "building": "apartments"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1447615487,
+      "center": {
+        "lat": 13.8391327,
+        "lon": 100.5836074
+      },
+      "tags": {
+        "building": "apartments"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1447615488,
+      "center": {
+        "lat": 13.8389724,
+        "lon": 100.5839034
+      },
+      "tags": {
+        "building": "apartments"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1471743140,
+      "center": {
+        "lat": 13.8780266,
+        "lon": 100.5723494
+      },
+      "tags": {
+        "addr:district": "หลักสี่",
+        "addr:postcode": "10210",
+        "addr:province": "กรุงเทพมหานคร",
+        "addr:street": "ซอยแจ้งวัฒนะ 5",
+        "addr:subdistrict": "ทุ่งสองห้อง",
+        "building": "apartments",
+        "building:levels": "5",
+        "name": "อาคาร 1",
+        "name:th": "อาคาร 1"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1471743149,
+      "center": {
+        "lat": 13.8776866,
+        "lon": 100.572356
+      },
+      "tags": {
+        "addr:district": "หลักสี่",
+        "addr:postcode": "10210",
+        "addr:province": "กรุงเทพมหานคร",
+        "addr:street": "ซอยแจ้งวัฒนะ 5",
+        "addr:subdistrict": "ทุ่งสองห้อง",
+        "building": "apartments",
+        "building:levels": "5",
+        "name": "อาคาร 2",
+        "name:th": "อาคาร 2"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1471743150,
+      "center": {
+        "lat": 13.8774052,
+        "lon": 100.5723417
+      },
+      "tags": {
+        "addr:district": "หลักสี่",
+        "addr:postcode": "10210",
+        "addr:province": "กรุงเทพมหานคร",
+        "addr:street": "ซอยแจ้งวัฒนะ 5",
+        "addr:subdistrict": "ทุ่งสองห้อง",
+        "building": "apartments",
+        "building:levels": "5",
+        "name": "อาคาร 3",
+        "name:th": "อาคาร 3"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1471743153,
+      "center": {
+        "lat": 13.8770602,
+        "lon": 100.572285
+      },
+      "tags": {
+        "addr:district": "หลักสี่",
+        "addr:postcode": "10210",
+        "addr:province": "กรุงเทพมหานคร",
+        "addr:street": "ซอยแจ้งวัฒนะ 5",
+        "addr:subdistrict": "ทุ่งสองห้อง",
+        "building": "apartments",
+        "building:levels": "5",
+        "name": "อาคาร 4",
+        "name:th": "อาคาร 4"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1471743156,
+      "center": {
+        "lat": 13.8767568,
+        "lon": 100.5722655
+      },
+      "tags": {
+        "addr:district": "หลักสี่",
+        "addr:postcode": "10210",
+        "addr:province": "กรุงเทพมหานคร",
+        "addr:street": "ซอยแจ้งวัฒนะ 5",
+        "addr:subdistrict": "ทุ่งสองห้อง",
+        "building": "apartments",
+        "building:levels": "5",
+        "name": "อาคาร 5",
+        "name:th": "อาคาร 5"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1471743159,
+      "center": {
+        "lat": 13.8764312,
+        "lon": 100.5722643
+      },
+      "tags": {
+        "addr:district": "หลักสี่",
+        "addr:postcode": "10210",
+        "addr:province": "กรุงเทพมหานคร",
+        "addr:street": "ซอยแจ้งวัฒนะ 5",
+        "addr:subdistrict": "ทุ่งสองห้อง",
+        "building": "apartments",
+        "building:levels": "5",
+        "name": "อาคาร 6",
+        "name:th": "อาคาร 6"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1471743162,
+      "center": {
+        "lat": 13.8761269,
+        "lon": 100.5728956
+      },
+      "tags": {
+        "addr:district": "หลักสี่",
+        "addr:postcode": "10210",
+        "addr:province": "กรุงเทพมหานคร",
+        "addr:street": "ซอยแจ้งวัฒนะ 5",
+        "addr:subdistrict": "ทุ่งสองห้อง",
+        "building": "apartments",
+        "building:levels": "5",
+        "name": "อาคาร 7",
+        "name:th": "อาคาร 7"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1471743163,
+      "center": {
+        "lat": 13.876098,
+        "lon": 100.5738879
+      },
+      "tags": {
+        "addr:district": "หลักสี่",
+        "addr:postcode": "10210",
+        "addr:province": "กรุงเทพมหานคร",
+        "addr:street": "ซอยแจ้งวัฒนะ 5",
+        "addr:subdistrict": "ทุ่งสองห้อง",
+        "building": "apartments",
+        "building:levels": "5",
+        "name": "อาคาร 8",
+        "name:th": "อาคาร 8"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1471743164,
+      "center": {
+        "lat": 13.8764385,
+        "lon": 100.5739843
+      },
+      "tags": {
+        "addr:district": "หลักสี่",
+        "addr:postcode": "10210",
+        "addr:province": "กรุงเทพมหานคร",
+        "addr:street": "ซอยแจ้งวัฒนะ 5",
+        "addr:subdistrict": "ทุ่งสองห้อง",
+        "building": "apartments",
+        "building:levels": "5",
+        "name": "อาคาร 9",
+        "name:th": "อาคาร 9"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1471743165,
+      "center": {
+        "lat": 13.8767458,
+        "lon": 100.5741589
+      },
+      "tags": {
+        "addr:district": "หลักสี่",
+        "addr:postcode": "10210",
+        "addr:province": "กรุงเทพมหานคร",
+        "addr:street": "ซอยแจ้งวัฒนะ 5",
+        "addr:subdistrict": "ทุ่งสองห้อง",
+        "building": "apartments",
+        "building:levels": "5",
+        "name": "อาคาร 10",
+        "name:th": "อาคาร 10"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1471743167,
+      "center": {
+        "lat": 13.8771007,
+        "lon": 100.5743364
+      },
+      "tags": {
+        "addr:district": "หลักสี่",
+        "addr:postcode": "10210",
+        "addr:province": "กรุงเทพมหานคร",
+        "addr:street": "ซอยแจ้งวัฒนะ 5",
+        "addr:subdistrict": "ทุ่งสองห้อง",
+        "building": "apartments",
+        "building:levels": "5",
+        "name": "อาคาร 11",
+        "name:th": "อาคาร 11"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1471743169,
+      "center": {
+        "lat": 13.8773979,
+        "lon": 100.5742746
+      },
+      "tags": {
+        "addr:district": "หลักสี่",
+        "addr:postcode": "10210",
+        "addr:province": "กรุงเทพมหานคร",
+        "addr:street": "ซอยแจ้งวัฒนะ 5",
+        "addr:subdistrict": "ทุ่งสองห้อง",
+        "building": "apartments",
+        "building:levels": "5"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1471743170,
+      "center": {
+        "lat": 13.8779785,
+        "lon": 100.574775
+      },
+      "tags": {
+        "addr:district": "หลักสี่",
+        "addr:postcode": "10210",
+        "addr:province": "กรุงเทพมหานคร",
+        "addr:street": "ซอยแจ้งวัฒนะ 5",
+        "addr:subdistrict": "ทุ่งสองห้อง",
+        "building": "apartments",
+        "building:levels": "5",
+        "name": "อาคาร 13",
+        "name:th": "อาคาร 13"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1471743171,
+      "center": {
+        "lat": 13.8780029,
+        "lon": 100.5734763
+      },
+      "tags": {
+        "addr:district": "หลักสี่",
+        "addr:postcode": "10210",
+        "addr:province": "กรุงเทพมหานคร",
+        "addr:street": "ซอยแจ้งวัฒนะ 5",
+        "addr:subdistrict": "ทุ่งสองห้อง",
+        "building": "apartments",
+        "building:levels": "5",
+        "name": "อาคาร 12",
+        "name:th": "อาคาร 12"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1494287043,
+      "center": {
+        "lat": 13.885236,
+        "lon": 100.5917463
+      },
+      "tags": {
+        "building": "apartments",
+        "building:levels": "9"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1494287049,
+      "center": {
+        "lat": 13.8827259,
+        "lon": 100.5884638
+      },
+      "tags": {
+        "building": "apartments"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1509466408,
+      "center": {
+        "lat": 13.840347,
+        "lon": 100.5872359
+      },
+      "tags": {
+        "building": "apartments"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1546667792,
+      "center": {
+        "lat": 13.8475766,
+        "lon": 100.5499908
+      },
+      "tags": {
+        "building": "apartments"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1546667793,
+      "center": {
+        "lat": 13.8476892,
+        "lon": 100.549821
+      },
+      "tags": {
+        "building": "apartments"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1546667794,
+      "center": {
+        "lat": 13.8477849,
+        "lon": 100.5496308
+      },
+      "tags": {
+        "building": "apartments"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1546667795,
+      "center": {
+        "lat": 13.8478649,
+        "lon": 100.5494651
+      },
+      "tags": {
+        "building": "apartments"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1546667796,
+      "center": {
+        "lat": 13.8480418,
+        "lon": 100.5491266
+      },
+      "tags": {
+        "building": "apartments"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1546667797,
+      "center": {
+        "lat": 13.8479619,
+        "lon": 100.5492923
+      },
+      "tags": {
+        "building": "apartments"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1546667798,
+      "center": {
+        "lat": 13.8481561,
+        "lon": 100.5489458
+      },
+      "tags": {
+        "building": "apartments"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1546667802,
+      "center": {
+        "lat": 13.8460616,
+        "lon": 100.5496591
+      },
+      "tags": {
+        "building": "apartments"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1546667803,
+      "center": {
+        "lat": 13.8459488,
+        "lon": 100.5498774
+      },
+      "tags": {
+        "building": "apartments"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1546667804,
+      "center": {
+        "lat": 13.845866,
+        "lon": 100.5500266
+      },
+      "tags": {
+        "building": "apartments"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1546667805,
+      "center": {
+        "lat": 13.8456685,
+        "lon": 100.5503839
+      },
+      "tags": {
+        "building": "apartments"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1546667806,
+      "center": {
+        "lat": 13.8457514,
+        "lon": 100.5502347
+      },
+      "tags": {
+        "building": "apartments"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1546667807,
+      "center": {
+        "lat": 13.8454793,
+        "lon": 100.550751
+      },
+      "tags": {
+        "building": "apartments"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1546667808,
+      "center": {
+        "lat": 13.8455623,
+        "lon": 100.5506018
+      },
+      "tags": {
+        "building": "apartments"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1546667809,
+      "center": {
+        "lat": 13.8452827,
+        "lon": 100.5511275
+      },
+      "tags": {
+        "building": "apartments"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1546667810,
+      "center": {
+        "lat": 13.8453655,
+        "lon": 100.5509784
+      },
+      "tags": {
+        "building": "apartments"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1546667811,
+      "center": {
+        "lat": 13.8450906,
+        "lon": 100.5514779
+      },
+      "tags": {
+        "building": "apartments"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1546667812,
+      "center": {
+        "lat": 13.8451733,
+        "lon": 100.5513288
+      },
+      "tags": {
+        "building": "apartments"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1546667813,
+      "center": {
+        "lat": 13.8448932,
+        "lon": 100.5518514
+      },
+      "tags": {
+        "building": "apartments"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1546667814,
+      "center": {
+        "lat": 13.8449759,
+        "lon": 100.5517023
+      },
+      "tags": {
+        "building": "apartments"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1546667815,
+      "center": {
+        "lat": 13.8447896,
+        "lon": 100.552042
+      },
+      "tags": {
+        "building": "apartments"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1546667817,
+      "center": {
+        "lat": 13.8446221,
+        "lon": 100.5523596
+      },
+      "tags": {
+        "building": "apartments"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1546667818,
+      "center": {
+        "lat": 13.8445329,
+        "lon": 100.5525037
+      },
+      "tags": {
+        "building": "apartments"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1546667819,
+      "center": {
+        "lat": 13.8443967,
+        "lon": 100.5527677
+      },
+      "tags": {
+        "building": "apartments"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1546667820,
+      "center": {
+        "lat": 13.8443126,
+        "lon": 100.552926
+      },
+      "tags": {
+        "building": "apartments"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1546667827,
+      "center": {
+        "lat": 13.847554,
+        "lon": 100.5502566
+      },
+      "tags": {
+        "building": "apartments"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1562195823,
+      "center": {
+        "lat": 13.8549521,
+        "lon": 100.5850672
+      },
+      "tags": {
+        "addr:housenumber": "2410/2",
+        "addr:postcode": "10900",
+        "addr:street": "ถนนพหลโยธิน",
+        "amenity": "university",
+        "education": "university",
+        "internet_access": "yes",
+        "internet_access:fee": "customers",
+        "name": "มหาวิทยาลัยศรีปทุม",
+        "name:en": "Sripatum University",
+        "name:th": "มหาวิทยาลัยศรีปทุม",
+        "short_name": "SPU",
+        "website": "https://www.spu.ac.th/",
+        "wikidata": "Q1627659",
+        "wikipedia": "th:มหาวิทยาลัยศรีปทุม"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1580176167,
+      "center": {
+        "lat": 13.8215616,
+        "lon": 100.5426856
+      },
+      "tags": {
+        "building": "apartments",
+        "name": "อาคาร A",
+        "name:th": "อาคาร A"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1580176168,
+      "center": {
+        "lat": 13.8218161,
+        "lon": 100.5423646
+      },
+      "tags": {
+        "building": "apartments",
+        "name": "อาคาร C",
+        "name:th": "อาคาร C"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1580176169,
+      "center": {
+        "lat": 13.8215424,
+        "lon": 100.5422652
+      },
+      "tags": {
+        "building": "apartments",
+        "name": "อาคาร B",
+        "name:th": "อาคาร B"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 2840322,
+      "center": {
+        "lat": 13.8706193,
+        "lon": 100.5510391
+      },
+      "tags": {
+        "addr:street": "Pracha Chuen Road",
+        "amenity": "university",
+        "name": "มหาวิทยาลัยธุรกิจบัณฑิตย์",
+        "name:en": "Dhurakij Pundit University",
+        "phone": "+6629547300",
+        "type": "multipolygon",
+        "website": "https://www.dpu.ac.th/",
+        "wikidata": "Q1132082",
+        "wikipedia": "en:Dhurakij Pundit University"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 20052804,
+      "center": {
+        "lat": 13.881363,
+        "lon": 100.5732336
+      },
+      "tags": {
+        "amenity": "university",
+        "education": "university",
+        "name": "ราชวิทยาลัยจุฬาภรณ์",
+        "name:en": "Chulabhorn Royal Academy",
+        "name:th": "ราชวิทยาลัยจุฬาภรณ์",
+        "office": "research",
+        "type": "multipolygon",
+        "wikidata": "Q25541103",
+        "wikipedia": "th:ราชวิทยาลัยจุฬาภรณ์"
+      }
+    }
+  ]
+}

@@ -31,7 +31,7 @@
       '<a class="brand" href="index.html"><img class="brand-mark" src="assets/hornaidee-logo.svg" width="40" height="40" alt="">หอไหนดี</a>' +
       '<nav class="main-nav" aria-label="เมนูหลัก"><a ' + (page === 'home' ? 'aria-current="page" class="active"' : '') + ' href="index.html">หน้าแรก</a>' +
       '<a ' + (page === 'search' ? 'aria-current="page" class="active"' : '') + ' href="search.html">ค้นหาหอพัก</a>' +
-      '<a ' + (['reviews', 'write-review'].includes(page) ? 'aria-current="page" class="active"' : '') + ' href="dormReview.html">รีวิว</a></nav>' +
+      '</nav>' +
       '<div class="header-actions"><span class="campus-pill" id="header-university">' + escape(currentUniversity?.shortName || 'ค้นหาหอใกล้มหาวิทยาลัย') + '</span>' +
       '<a class="login" href="login.html">เข้าสู่ระบบ</a>' +
       '<a class="header-avatar" href="profile.html" aria-label="โปรไฟล์ตัวอย่าง" title="ดูโปรไฟล์ตัวอย่าง" ' + (page === 'profile' ? 'aria-current="page"' : '') + '><span aria-hidden="true">อพ</span></a></div></div></div>'
@@ -43,90 +43,57 @@
   if (typeof document === 'undefined') return
 
   renderLayout()
-  // First entry from any page: assemble the mark, then hand it to that page's brand.
-  function createBrandIntro() {
-    if (typeof document.createElement !== 'function') return null
-    const template = document.createElement('template')
-    template.innerHTML = `<div id="brand-intro" class="brand-intro" hidden aria-hidden="true">
-    <div class="brand-intro-backdrop"></div>
-    <div class="brand-intro-logo">
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 96" fill="none">
-        <path class="intro-pin" fill="#2449d8" d="M40 2C18.5 2 2 18.8 2 40c0 22.5 23 43.5 38 54 15-10.5 38-31.5 38-54C78 18.8 61.5 2 40 2Z"/>
-        <path class="intro-building" fill="#fff" d="m14 34 35-14 18 13v6l-4-2v30l-6 7V33l-8-6v48L34 86 19 72V39l-5 2v-7Z"/>
-        <g fill="#ffcf52">
-          <rect class="intro-window" x="25" y="38" width="8" height="10" rx="1.5"/>
-          <rect class="intro-window" x="38" y="38" width="8" height="10" rx="1.5"/>
-          <rect class="intro-window" x="25" y="55" width="8" height="10" rx="1.5"/>
-        </g>
-      </svg>
-    </div>
-  </div>`
-    const node = template.content.firstElementChild
-    document.body.appendChild(node)
-    return node
-  }
-  const intro = document.getElementById('brand-intro') || createBrandIntro()
+  const reducedMotion = root.matchMedia?.('(prefers-reduced-motion: reduce)')
   let introActive = false
+
   function startBrandIntro() {
-    if (!intro || typeof intro.animate !== 'function') return
+    if (reducedMotion?.matches || typeof document.createElement !== 'function') return
     try { if (root.sessionStorage.getItem('hornaidee-brand-intro-seen') === '1') return } catch {}
-    const target = document.querySelector('.brand .brand-mark')
-    const logo = intro.querySelector('.brand-intro-logo')
-    if (!target || !logo) return
-    const animations = []
-    const blocked = Array.from(document.body.children).filter(node => node !== intro && !node.inert)
-    let finished = false
+
+    const intro = document.createElement('div')
+    if (typeof intro.animate !== 'function') return
+    intro.className = 'brand-intro'
+    intro.setAttribute('aria-hidden', 'true')
+    intro.innerHTML = '<img src="assets/hornaidee-logo.svg" width="80" height="96" alt="">'
+    const blocked = Array.from(document.body.children).filter(node => !node.inert)
+    let animation
     const finish = () => {
-      if (finished) return
-      finished = true
+      if (!introActive) return
+      introActive = false
       clearTimeout(watchdog)
-      animations.forEach(animation => animation.cancel())
+      root.removeEventListener('pagehide', finish)
+      reducedMotion?.removeEventListener?.('change', onMotionChange)
+      animation?.cancel()
       intro.remove()
       blocked.forEach(node => { node.inert = false })
-      delete document.documentElement.dataset.brandIntro
-      introActive = false
       try { root.sessionStorage.setItem('hornaidee-brand-intro-seen', '1') } catch {}
       document.dispatchEvent(new Event('hornaidee:intro-done'))
     }
-    const watchdog = setTimeout(finish, 5000)
-    const play = (node, frames, options) => {
-      const animation = node.animate(frames, { fill: 'both', easing: 'cubic-bezier(.22,1,.36,1)', ...options })
-      animations.push(animation)
-      return animation.finished
-    }
+    const onMotionChange = () => { if (reducedMotion.matches) finish() }
     introActive = true
-    document.documentElement.dataset.brandIntro = 'assembling'
-    intro.hidden = false
     blocked.forEach(node => { node.inert = true })
-    const ready = document.fonts?.ready || Promise.resolve()
-    void (async () => {
-      await Promise.all([
-        play(intro.querySelector('.intro-pin'), [{ opacity: 0, transform: 'translateY(12px) scale(.6)' }, { opacity: 1, transform: 'none' }], { duration: 650 }),
-        play(intro.querySelector('.intro-building'), [{ opacity: 0, transform: 'translateY(18px)' }, { opacity: 1, transform: 'none' }], { duration: 550, delay: 280 }),
-        ...Array.from(intro.querySelectorAll('.intro-window'), (node, i) => play(node, [{ opacity: 0, transform: 'translateY(6px)' }, { opacity: 1, transform: 'none' }], { duration: 300, delay: 650 + i * 120 })),
-      ])
-      await Promise.race([ready, new Promise(resolve => setTimeout(resolve, 500))])
-      if (typeof target.decode === 'function') await Promise.race([target.decode().catch(() => {}), new Promise(resolve => setTimeout(resolve, 500))])
-      if (finished) return
-      const from = logo.getBoundingClientRect()
-      const to = target.getBoundingClientRect()
-      if (!to.width || !to.height) return finish()
-      document.documentElement.dataset.brandIntro = 'moving'
-      document.dispatchEvent(new Event('hornaidee:intro-releasing'))
-      await Promise.all([
-        play(logo, [{ transform: 'translate(0, 0) scale(1)' }, { transform: `translate(${to.x + to.width / 2 - from.x - from.width / 2}px, ${to.y + to.height / 2 - from.y - from.height / 2}px) scale(${to.width / from.width}, ${to.height / from.height})` }], { duration: 850 }),
-        play(intro.querySelector('.brand-intro-backdrop'), [{ opacity: 1 }, { opacity: 0 }], { duration: 650 }),
-      ])
-      finish()
-    })().catch(finish)
+    document.body.appendChild(intro)
+    const watchdog = setTimeout(finish, 500)
     root.addEventListener('pagehide', finish, { once: true })
+    reducedMotion?.addEventListener?.('change', onMotionChange)
+    try {
+      animation = intro.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 240, easing: 'cubic-bezier(.22,1,.36,1)', fill: 'both' })
+      animation.finished.then(finish, finish)
+    } catch {
+      finish()
+    }
   }
   startBrandIntro()
-  // Motion is always enabled for this site, as requested. Content stays visible without browser animation support.
-  if (document.documentElement) document.documentElement.dataset.motion = 'full'
-  if (typeof root.matchMedia === 'function' && document.documentElement && typeof root.IntersectionObserver === 'function') {
+  if (document.documentElement) document.documentElement.dataset.motion = reducedMotion?.matches ? 'reduced' : 'full'
+  reducedMotion?.addEventListener?.('change', () => {
+    document.documentElement.dataset.motion = reducedMotion.matches ? 'reduced' : 'full'
+  })
+
+  if (!reducedMotion?.matches && typeof root.matchMedia === 'function' && typeof root.IntersectionObserver === 'function' && typeof root.MutationObserver === 'function') {
     const observed = new WeakSet()
+    const activeAnimations = new Set()
     const observer = new root.IntersectionObserver(entries => {
+      if (reducedMotion?.matches) return
       for (const entry of entries) {
         if (!entry.isIntersecting) continue
         const node = entry.target
@@ -146,12 +113,17 @@
           { opacity: 0, transform: from },
           { opacity: 1, transform: 'none' },
         ], { duration: 800, delay, easing: 'cubic-bezier(.22,1,.36,1)', fill: 'backwards' })
-        animation.onfinish = () => { node.dataset.revealState = 'done' }
-        animation.oncancel = () => { node.dataset.revealState = 'idle' }
+        activeAnimations.add(animation)
+        const release = () => {
+          activeAnimations.delete(animation)
+          node.dataset.revealState = 'done'
+        }
+        animation.onfinish = release
+        animation.oncancel = release
       }
     }, { threshold: .08, rootMargin: '0px 0px -16px 0px' })
     function scan() {
-      if (introActive && document.documentElement.dataset.brandIntro !== 'moving') return
+      if (introActive || reducedMotion?.matches) return
       for (const node of document.querySelectorAll('[data-reveal]')) {
         if (observed.has(node)) continue
         observed.add(node)
@@ -159,9 +131,16 @@
         observer.observe(node)
       }
     }
-    new root.MutationObserver(() => scan()).observe(document.body, { childList: true, subtree: true })
+    const mutations = new root.MutationObserver(scan)
+    mutations.observe(document.body, { childList: true, subtree: true })
+    reducedMotion?.addEventListener?.('change', () => {
+      if (!reducedMotion.matches) return
+      observer.disconnect()
+      mutations.disconnect()
+      for (const animation of activeAnimations) animation.cancel()
+      for (const node of document.querySelectorAll('[data-reveal-state="pending"]')) node.dataset.revealState = 'done'
+    })
     document.addEventListener('hornaidee:intro-done', scan, { once: true })
-    document.addEventListener('hornaidee:intro-releasing', scan, { once: true })
     scan()
   }
   if (!document.getElementById('info-dialog')) document.body.insertAdjacentHTML('beforeend',

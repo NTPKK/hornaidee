@@ -1,0 +1,473 @@
+{
+  "checked_at": "2026-11-18",
+  "images": [
+    {
+      "id": "renthub-62664-kmutt",
+      "url_sha256": "6a4589645ea28f8d80e2f250d745794085a368757868ec490efd5823c8f0c1e8",
+      "sha256": "52101022b954c69a47089f49e34896bff129ce818904563eae0755aa794b0a09",
+      "reason": "visible_watermark_or_overlay"
+    },
+    {
+      "id": "renthub-39390-kmutt",
+      "url_sha256": "8a485349f195cd7ef9bfdceb84145c5acfbdf6230f2b7fa84f5c952824c3187a",
+      "sha256": "8f5f72f3d7e05a53d3b9117852aa8a488e45b22bad9222a178ae8abe110b1ae7",
+      "reason": "visible_watermark_or_overlay"
+    },
+    {
+      "id": "renthub-53335-kmutt",
+      "url_sha256": "a5cd240aa55a4637c291af874d48bc69707f90d3e23dfd2df2f6d61db6652c0d",
+      "sha256": "dc7c1f22eeb7dc30211ec8b67c95845d5f8602c1d4275dfbda5351b2f818463b",
+      "reason": "visible_watermark_or_overlay"
+    },
+    {
+      "id": "renthub-67423-ku",
+      "url_sha256": "ddda31034443b5a5f376c559524804c14e87db89a4d00df3e80444fbcd930904",
+      "sha256": "cc63c55c3d68f39bf0f3eaea092af086fcd60a83d7b9d5052788d89860bb3f42",
+      "reason": "visible_watermark_or_overlay"
+    },
+    {
+      "id": "renthub-67314-ku",
+      "url_sha256": "61de8a9c6e9cd09a7a2166bcf78a51fd07c536eaaefd48965706534cc1473ba2",
+      "sha256": "07611d99e7b6b8b830b6b413bcf927bfd71dc01479f6b95eedeeaaf4a567e872",
+      "reason": "visible_watermark_or_overlay"
+    },
+    {
+      "id": "renthub-36658-ku",
+      "url_sha256": "c9e4a9257745f3bf6f1910c20b39c0ea9710082db3a26e7f041f961a9254c0e3",
+      "sha256": "70f3ef1d57ccb635785aea8712c7c77f720079dcdd608d50e0964273ff827caf",
+      "reason": "visible_watermark_or_overlay"
+    },
+    {
+      "id": "renthub-48136-ku",
+      "url_sha256": "0871825e53167d3ba1704759ba444f2e0dc86c3d35e6e06e2864caf62b6f2a27",
+      "sha256": "ede6f15f6c58c7e1a4bffac87bea6a08288db6c29ffb89671d5b2c330e4cea3c",
+      "reason": "visible_watermark_or_overlay"
+    },
+    {
+      "id": "renthub-23953-ku",
+      "url_sha256": "13620cc8fa4ac3c20d5d7a51dca7907f1a19d600da188d2d5613f2cfc59f5d78",
+      "sha256": "60fba6676cda533d66adde9dda700290432fe89ea5cc1cb23b28a8112c48f3ad",
+      "reason": "visible_watermark_or_overlay"
+    },
+    {
+      "id": "renthub-11156-ku",
+      "url_sha256": "81277eb591dd51efcfeca0ff2aa96d756e0520dbcfaa8c7d6a4ec1d86d66eadf",
+      "sha256": "12a29ab940c9eb61b93d5e2b325f1894276c567c20b79c55c3f06729f67001ad",
+      "reason": "visible_watermark_or_overlay"
+    },
+    {
+      "id": "renthub-28190-ku",
+      "url_sha256": "43b580f58ea742ca624c2fcbb7ae3897c389b28c19abb82cd1337afe9eaa71c0",
+      "sha256": "f8b0e16b17dbefdf07d5b06f455f14c89151111259dee9fb0c57c8db794ca4ce",
+      "reason": "visible_watermark_or_overlay"
+    },
+    {
+      "id": "renthub-12458-ku",
+      "url_sha256": "e1b78aa4743547765f9b5e5b49139c3bf1fa3db4724b3297da85aba2e9ddec08",
+      "sha256": "6c6fb48be1c36d35e088c7ce6cbed712aee4d0f2b92deb7b72e11b5700cfbd58",
+      "reason": "visible_watermark_or_overlay"
+    },
+    {
+      "id": "propertyhub-4824-ku",
+      "url_sha256": "fb382da391bd3b2e9cf6c3826f24431354b27127a1aa2989ef0adbee7ec848f2",
+      "sha256": "3072ccd8156e917c0863c942118782dc61fe11710d3ed06281cea74ed766c62a",
+      "reason": "visible_watermark_or_overlay"
+    },
+    {
+      "id": "propertyhub-3250-ku",
+      "url_sha256": "7a90bc0bd2e8860e7dd898144a47ab1f52dff10a4914a909b9d1a13960765c69",
+      "sha256": "e3a96c1817af5845d563293412cdd5a33ff2c4ec13ef3c869ea7e4d4de5529df",
+      "reason": "visible_watermark_or_overlay"
+    },
+    {
+      "id": "propertyhub-4476-ku",
+      "url_sha256": "5d905618bcf1a5c55c545c753a70f911dd7126c0f610bf6b90e05739fd0a18a8",
+      "sha256": "f53636b5d9797e1e4d773b85b8517611887480e0cb7a069bef047f0b9b538724",
+      "reason": "visible_watermark_or_overlay"
+    },
+    {
+      "id": "propertyhub-2753-ku",
+      "url_sha256": "15b48e29ac2f805a96ae5ad15218884bcccb7d90018eaa4bcc60448dd18c336b",
+      "sha256": "e514d2c7ef1da9d876a369cc40d794bfdf03a653456cf2a0dcdf144e3554ca09",
+      "reason": "visible_watermark_or_overlay"
+    },
+    {
+      "id": "propertyhub-3805-ku",
+      "url_sha256": "4222b1e8aca455e3f98ca9674bd29d9025b332246944c42951144474f350a3f8",
+      "sha256": "df0345666e9c6d8ab5b4382c69ca511511c8d1e0d0a4a6b6c672033428e49682",
+      "reason": "visible_watermark_or_overlay"
+    },
+    {
+      "id": "propertyhub-4906-ku",
+      "url_sha256": "8a929a1b29482da1e805386c83d47ceabaa618d2dad988a2fb79caa47f6b0893",
+      "sha256": "7480ae7579fb290be13f8982f6694edcca2c15c5e01c985bfc9858cbd407950e",
+      "reason": "visible_watermark_or_overlay"
+    },
+    {
+      "id": "propertyhub-3703-ku",
+      "url_sha256": "d70e2a88733b803b1c516a052f34785347cd8e7fcd604eb974198901a707d8ee",
+      "sha256": "2850ff7eca2a5acc9ab6d2821f88858e54de0b658c9c609dea7623b265f13c2a",
+      "reason": "visible_watermark_or_overlay"
+    },
+    {
+      "id": "propertyhub-4563-ku",
+      "url_sha256": "4d9e3c2ee4d49e084247fa51462d32343c608f407ff42b51ff42d4e186397029",
+      "sha256": "08a31bd34cdab9520cc8a9fedeeff3a5d9f71b365d0f6142eb499259d8b7b7ee",
+      "reason": "visible_watermark_or_overlay"
+    },
+    {
+      "id": "propertyhub-3808-ku",
+      "url_sha256": "13cfddb758811385153e03defaa880f395dbfe8d4dd671cc2a32982d8c4faa75",
+      "sha256": "f4c17d44e92143614e94e481fe4e76dc8fb1bf6def0b29a668ab697e99c6534e",
+      "reason": "visible_watermark_or_overlay"
+    },
+    {
+      "id": "propertyhub-3514-ku",
+      "url_sha256": "c13c44b9f40b76142bdd6973f425afe06996330127bdda1494873a5dc832c648",
+      "sha256": "7f8357b96029611b7aada92e7450c6f93839e6045f01549dcc348779fe1b3444",
+      "reason": "visible_watermark_or_overlay"
+    },
+    {
+      "id": "propertyhub-388-ku",
+      "url_sha256": "0b550708b785b106b6b1b28139dfff63e0fc92aaa8e1bba2118a475a6824b53a",
+      "sha256": "f44c0b4af047a71857433841ff0f7c46cbc3d70f14bae779dff91c18a6e1c377",
+      "reason": "visible_watermark_or_overlay"
+    },
+    {
+      "id": "propertyhub-3302-ku",
+      "url_sha256": "8b5d37f8f292ce5dfd66e9e6d991ab3af812596ab8b1b5b141aec87f4c90b919",
+      "sha256": "cf4ec4369d9e68546dbed8407c24e42ef76e8c83bb4e3aa4045a6c23af78e515",
+      "reason": "visible_watermark_or_overlay"
+    },
+    {
+      "id": "propertyhub-327-ku",
+      "url_sha256": "13334d196dcd54b68471697917e22d014248a32c9ec027ecf2467961ad3e3282",
+      "sha256": "b25b711447da85ef4fceb5174f99b5a17a132d6a15feb138a5d004653d0f2056",
+      "reason": "visible_watermark_or_overlay"
+    },
+    {
+      "id": "propertyhub-2899-ku",
+      "url_sha256": "dd19a01e7ef1a504df6f1fccf7108d638147aa064f25b846c6e81ab5a47a5dec",
+      "sha256": "5e4c5510b8a7d1697e38b77c574a480da293eba1787eb3d876d1c487c76f7a0f",
+      "reason": "visible_watermark_or_overlay"
+    },
+    {
+      "id": "propertyhub-4277-ku",
+      "url_sha256": "d7d5313b162e180e3861205534356092b57a799823821f208805b53b1cc8e56a",
+      "sha256": "4bc011d9893bd3491f7f61f05592c22707d5277da45e5ad183fa31734e4fc462",
+      "reason": "visible_watermark_or_overlay"
+    },
+    {
+      "id": "renthub-48136-ku",
+      "url_sha256": "3032142f0aa335a52328b941a9bf096921839ab450d711a3124de3ab52e70f3d",
+      "sha256": "6aad9b95e8e8622a1449ca39643f01f0c155686d459a207c3c729cbc9d5fd891",
+      "reason": "visible_watermark_or_overlay"
+    },
+    {
+      "id": "renthub-48136-ku",
+      "url_sha256": "74372ae416f6d6577bcccb15a66d3901a07f5425b10248332fc2e89213af584e",
+      "sha256": "74c51fa62222132fb9427d1cc7d9102d9cc771aba863bf2ae925d99c4f287535",
+      "reason": "visible_watermark_or_overlay"
+    },
+    {
+      "id": "renthub-48136-ku",
+      "url_sha256": "16f4cbe2e0398a1ca1dac8fc8daab9b3ad6ed6fd58c5e4c653100b8b4fc4269f",
+      "sha256": "403bbf5fddb1d1043b15d123da473f2e5282d11167ae01fe224bc1df24a35605",
+      "reason": "visible_watermark_or_overlay"
+    },
+    {
+      "id": "renthub-48136-ku",
+      "url_sha256": "4dde437f7c5bbee5997318991b84b4a24ea5609a4edcc7d67cbb2ed65b0d982c",
+      "sha256": "3ac976477ee58f711ba2e8ef35e39528871aab1db3c137db36cce2bf2c865082",
+      "reason": "visible_watermark_or_overlay"
+    },
+    {
+      "id": "propertyhub-11200-kmutt",
+      "url_sha256": "ef50fa5b9340d3124957b2c8eaf1e45de3227ee1705ba9c916c1f62b7763abf0",
+      "sha256": "e587dc5d9777455c4b356a1f0bd0905067413153ab5451393dc2a0a58bef52e3",
+      "reason": "visible_watermark_or_overlay"
+    },
+    {
+      "id": "propertyhub-11200-kmutt",
+      "url_sha256": "22e422914e0d34174b5cd853f6ac80e15ecfc74d69ee6e6f3271ae9909282e1e",
+      "sha256": "d987e1f13d55ae501c5e1a5683bd8b7753619327766d97f3078ed454222681cf",
+      "reason": "visible_watermark_or_overlay"
+    },
+    {
+      "id": "propertyhub-11200-kmutt",
+      "url_sha256": "eefecbbce0915ae047898167a1d349f5213c223e84a9a4acf7307927f63505b2",
+      "sha256": "70ef232c130f9001cb91d16045a01098f4a2191beae7818710a259f10718b16b",
+      "reason": "visible_watermark_or_overlay"
+    },
+    {
+      "id": "propertyhub-11200-kmutt",
+      "url_sha256": "81b4390a49444110e4be34534994cb726ddb6372633e9ac7ff1c152d0fa3d8dd",
+      "sha256": "0ce9bc3bec068fe130bcd38ec123f76cfb6777e625596ce0d012e2d7221f21a3",
+      "reason": "visible_watermark_or_overlay"
+    },
+    {
+      "id": "propertyhub-4277-ku",
+      "url_sha256": "d0719cc764feecdd85cc75b2b261cb53d82b96824e6739c78dfe7f60ead005d7",
+      "sha256": "47b82a5d7f1191ce18b5c3af4d726645ae8e3f23de69ed1fe243e15c64dad38b",
+      "reason": "visible_watermark_or_overlay"
+    },
+    {
+      "id": "propertyhub-4277-ku",
+      "url_sha256": "f5050dfeeef6a8d2f85c7a43b81e85e0fe4436985d0ff0dc868ff23fa21e456a",
+      "sha256": "9aa046ee7d55505c6553990fc7b1b311b49298c6232a63842e25fd31d069fb67",
+      "reason": "visible_watermark_or_overlay"
+    },
+    {
+      "id": "propertyhub-4277-ku",
+      "url_sha256": "5d2dcc9c81fe3d7819724bea0ebe61ba9c493bbcca467c4d4e3172ce60b4cc8b",
+      "sha256": "8e379dc1498531a547940725f16fb90f4d303ad9544de0e17c0176f5e048c8b8",
+      "reason": "visible_watermark_or_overlay"
+    },
+    {
+      "id": "propertyhub-4277-ku",
+      "url_sha256": "7acbf0fb23e9d3815312b467e33ed60dd37eb333348a2d0346d266e6fbe1a2cf",
+      "sha256": "258284b7900cb05c6b4b2fcca07be651cc244c09315e97234117ad94ed0f51fa",
+      "reason": "visible_watermark_or_overlay"
+    },
+    {
+      "id": "renthub-67423-ku",
+      "url_sha256": "3bb35e4c49513f7c038657082d2835a95187457e3f16a7675f6bf5a207dbff25",
+      "sha256": "42125160c60d7e4eab99b4bf51a4051171c77874429c3ce9433e116a54a30a79",
+      "reason": "visible_watermark_or_overlay"
+    },
+    {
+      "id": "renthub-67423-ku",
+      "url_sha256": "d05aae17ddacbc7ec27c1917cc0d01fd795fce6234cc77e69555475cd505eea9",
+      "sha256": "1376c1772c20426ad3cae7e215ea133ea0c5544de88e651ada10e9a8a4a785e3",
+      "reason": "visible_watermark_or_overlay"
+    },
+    {
+      "id": "renthub-67423-ku",
+      "url_sha256": "7b4313e3c74e805f791d3e956892cc2f80888f3526277ec8a644f6a066fe8f81",
+      "sha256": "f8474044c5cefb5c20595edf2e28cec42ada479965ef4a5b00486a64a3fd3f02",
+      "reason": "visible_watermark_or_overlay"
+    },
+    {
+      "id": "renthub-67423-ku",
+      "url_sha256": "f49732295a661cc668fe65e16be3034c784054c4ae581a363640d17e679bb524",
+      "sha256": "fc583ecd9e40bf7d0605e2f3c99bb1a72d293f2f37f189b8e9a9582d3f0959b3",
+      "reason": "visible_watermark_or_overlay"
+    },
+    {
+      "id": "renthub-67314-ku",
+      "url_sha256": "b626dd88c1932168fbd6a09b95a18e8a058bd394e7c5afa34f2de641f839b742",
+      "sha256": "b481d874eacc862d8fe3852f82e55455ed8c8cd4b2051772456adff430d113d3",
+      "reason": "visible_watermark_or_overlay"
+    },
+    {
+      "id": "renthub-67314-ku",
+      "url_sha256": "89bb7d8e8a8d88a63fec24c97f219b58e21dfb0da7b9eac349cc9f42d362d192",
+      "sha256": "8e0778f14f21d2b712313d97af46a26344b2401f7fbae6bc20c2bbfd0d02e2a0",
+      "reason": "visible_watermark_or_overlay"
+    },
+    {
+      "id": "renthub-67314-ku",
+      "url_sha256": "e34e812d5f3915d86d9c0c9eeefb40b0a5ce20a4198677364dac7f4a58783310",
+      "sha256": "5e96c2a89637394582059fabf6e9aa09ef15d479ef1fb26c0b8eaaa2d2e2f5d3",
+      "reason": "visible_watermark_or_overlay"
+    },
+    {
+      "id": "renthub-67314-ku",
+      "url_sha256": "ea42583d44247757fc2c6c0569616295a0d0b29b17f51be6c22df4a3b7012474",
+      "sha256": "7e689f7b378d27097a77a4b745a14c0c8d5483e8eeec17b373ed7089c2f97052",
+      "reason": "visible_watermark_or_overlay"
+    },
+    {
+      "id": "renthub-57717-kmutt",
+      "url_sha256": "a597d6f76b785f38eac88787415d1d94f18bb3d28a6c77e5ccda0f80e7bbf72b",
+      "sha256": "1509a4ed813354adaa31f837c5b657aeb8b4858c167d2c9536a88106e0c7701d",
+      "reason": "visible_watermark_or_overlay"
+    },
+    {
+      "id": "renthub-57717-kmutt",
+      "url_sha256": "1d9beb87fe6d1f35776b40dc75fbfe9ab844237963e8b026789a47ba9f777b08",
+      "sha256": "ef1c260187d8770c222aa712c2dbf079652815417c02ee6ab2658c3118933a4e",
+      "reason": "visible_watermark_or_overlay"
+    },
+    {
+      "id": "renthub-57717-kmutt",
+      "url_sha256": "c3e4c832fa09b4400f1c8c8fa4e38706b185103927063f15cbe7b3434b6c4450",
+      "sha256": "10c85ccd752efcf24014ac694ba13c1f19568a6d4afb6d84c341881faae203e8",
+      "reason": "visible_watermark_or_overlay"
+    },
+    {
+      "id": "renthub-57717-kmutt",
+      "url_sha256": "0aec12c564bc37a33330d3e82d18d82749876f2e82c350b7a5ee037649dc8802",
+      "sha256": "98c82b0701bd86df147ee228d407479591539ad9d10084cb87a4309933f1c5d7",
+      "reason": "visible_watermark_or_overlay"
+    },
+    {
+      "id": "propertyhub-4824-ku",
+      "url_sha256": "796f239b752f1f365e187772231a1fa8ef3a4d3c3b79f9ca64f576e8546699e0",
+      "sha256": "a8d15a2becb1b9c056e43e6585e8af548b508127d0f93e3efafd93e08fd01e72",
+      "reason": "visible_project_logo_overlay"
+    },
+    {
+      "id": "propertyhub-215-ku",
+      "url_sha256": "93d044b3cbc030e1141347e97f0af3380ded7d9995fe361a1d6ee9cad39b89ff",
+      "sha256": "df90e0bce267a77336408a8e16576a0aacb0a77553a9a47a35582430d8193c95",
+      "reason": "faint_PropertyHub_watermark_visible_at_original_resolution"
+    },
+    {
+      "id": "propertyhub-4618-ku",
+      "url_sha256": "6abc9efe8ecc1a4057f0b7b01fb0628dd1e7dddc78a4e43c02d208cb6a8f120a",
+      "sha256": "3a900d6eb10684675374d74e1388634c941fe462e4834044ff094415c32d2e38",
+      "reason": "faint_PropertyHub_watermark_visible_at_original_resolution"
+    },
+    {
+      "id": "propertyhub-4618-ku",
+      "url_sha256": "cb1ffa61e6f9fa0669f3c3babeb32e9f559e38685b5a93244b0d6d12109379bb",
+      "sha256": "33cc9bf51b91c4d660ad5af03e3fdc4718833340e7f0d3ff8e56ac0c7f4da495",
+      "reason": "watermark_logo_or_overlaid_text_visible_in_original"
+    },
+    {
+      "id": "propertyhub-4618-ku",
+      "url_sha256": "5c367dc4d79f40ada3c49b2edf1854b516877f759353a60e5150fc6ce1f7eac9",
+      "sha256": "41c981e4c98c15e605c67a47c1884b1f979b726acba0060e53dea4476ef1739b",
+      "reason": "watermark_logo_or_overlaid_text_visible_in_original"
+    },
+    {
+      "id": "propertyhub-4618-ku",
+      "url_sha256": "2209b5ad651078e340c89021b7d015733749eba47e6faef174277a7e5d35ea3e",
+      "sha256": "c1c11c45923a97be41e485a4eefd607a58e3d0962999129a2d036f6df3af4285",
+      "reason": "watermark_logo_or_overlaid_text_visible_in_original"
+    },
+    {
+      "id": "propertyhub-4618-ku",
+      "url_sha256": "6b7f33b8a7da0de16346392821ed31600380a4561ac8320baf872aa8b0b9546a",
+      "sha256": "462d769040c3e3e821e39b7a7b35b9cc3de9a2e12a381c7779aa0dfeaa16b599",
+      "reason": "watermark_logo_or_overlaid_text_visible_in_original"
+    },
+    {
+      "id": "propertyhub-4618-ku",
+      "url_sha256": "d40128dbb326f85baf4c0bb5711be881d3072470bb4dde7c1fe43bf77414751e",
+      "sha256": "127ffa19e3151eae46b7d88e66c7a9050db0980e3f945416c26d4ddc6f6534eb",
+      "reason": "watermark_logo_or_overlaid_text_visible_in_original"
+    },
+    {
+      "id": "propertyhub-4618-ku",
+      "url_sha256": "08010b3f7dd6340e49fcd56f2ae0257d087c263c370912cbea1e7dc172f00f7b",
+      "sha256": "b6baea3527b8998f8716b3bf65747424f8f483141a1c8a0db28415ddd2d083fd",
+      "reason": "watermark_logo_or_overlaid_text_visible_in_original"
+    },
+    {
+      "id": "propertyhub-4618-ku",
+      "url_sha256": "4505512cfc167eda3447582ae773c1cc860c13aee37905f04a0d2d70027e337c",
+      "sha256": "aec426af09b777f295ca78c3f262e40e31868dfe62515f1406634efdc6252792",
+      "reason": "watermark_logo_or_overlaid_text_visible_in_original"
+    },
+    {
+      "id": "propertyhub-4618-ku",
+      "url_sha256": "dd3242e382cd08b968c92974506ed43f8fc68c7b11fde53bbaf451b758263d78",
+      "sha256": "7527eb89b5fef56e38fc507af855c5ef8aae9bba447b19a6d620fcb6ecc8cbf8",
+      "reason": "watermark_logo_or_overlaid_text_visible_in_original"
+    },
+    {
+      "id": "propertyhub-4618-ku",
+      "url_sha256": "06ed2c3031b29ff070e51068fa83af7869a5e7353252b99aac45aa558da659de",
+      "sha256": "b1571ad4c02d57600f66d70ecb077d0fa3c325a7a025e04362bbbffa013323a4",
+      "reason": "watermark_logo_or_overlaid_text_visible_in_original"
+    },
+    {
+      "id": "propertyhub-4618-ku",
+      "url_sha256": "8336fcee82720d04770c7373f961031bab77ecd244ae8cf7e2d88ee7baa4b1da",
+      "sha256": "01f44fc404af0a26a8503ab029065d322aa02e6316c83b0638bb49ffb8966bff",
+      "reason": "watermark_logo_or_overlaid_text_visible_in_original"
+    },
+    {
+      "id": "propertyhub-4618-ku",
+      "url_sha256": "26be02d5523aab2056eae1f40c1e697f615eee1d5d0285d1490312c68f4855fb",
+      "sha256": "1b878a503f3fca0441d29a86deba87cf28914ca2c96526600313d1486175ed0e",
+      "reason": "watermark_logo_or_overlaid_text_visible_in_original"
+    },
+    {
+      "id": "propertyhub-4618-ku",
+      "url_sha256": "b99b9e9c452f0d3cd9bbb8ed958c0c330cb34ae452fbc7ef60282c1ed10408ad",
+      "sha256": "9189d1cbbc7c02e00afcb6869cd583fd9f406e9f7b30d7393f2d786f6319381b",
+      "reason": "watermark_logo_or_overlaid_text_visible_in_original"
+    },
+    {
+      "id": "propertyhub-4618-ku",
+      "url_sha256": "061dce1c445f5ec62fd703361ab237843a8eecb2ab08fe9ed86b7fdc8dfc4217",
+      "sha256": "4e530546b4c5f21d463490439d3750e0ebe453f96723774fc45e2e70399c114d",
+      "reason": "watermark_logo_or_overlaid_text_visible_in_original"
+    },
+    {
+      "id": "propertyhub-4618-ku",
+      "url_sha256": "f7125209e610f58e90d46ed5deb1b39240e76de2ad85e9ef34db8433960dcdd6",
+      "sha256": "b06bf17ec3b7b8f86da25a0d732d25a1bc60c7aae81a293312a3fd1715fe016c",
+      "reason": "watermark_logo_or_overlaid_text_visible_in_original"
+    },
+    {
+      "id": "propertyhub-4618-ku",
+      "url_sha256": "180c4a7ad535326cf8493be3699e3440c7eef68481102e8b34d332f7ac6432f8",
+      "sha256": "4f13ffcf2504c24c4713c30f208556f506b37a0cb082f44faa46759a741f2c11",
+      "reason": "watermark_logo_or_overlaid_text_visible_in_original"
+    },
+    {
+      "id": "propertyhub-4618-ku",
+      "url_sha256": "276a397ebe4e8ec63913954f23dd1eb85846ec3accfd7d5556027df8c8770be9",
+      "sha256": "4a022d43a45071ced422218af9c431a753d6939d3137d8be600b89d51f39267d",
+      "reason": "watermark_logo_or_overlaid_text_visible_in_original"
+    },
+    {
+      "id": "propertyhub-4618-ku",
+      "url_sha256": "25fa26292184ad93686b8f2893d50385e253177ed610cab650543d7251e92495",
+      "sha256": "2bd2ffdcc2880e9d77355ab7061a8a1b06873f02c688293b7bf60864777cdd24",
+      "reason": "watermark_logo_or_overlaid_text_visible_in_original"
+    },
+    {
+      "id": "propertyhub-4618-ku",
+      "url_sha256": "500be3779e31d0336903b58f3efed1e4db0d88ed795019a36c1c99d20b82af6e",
+      "sha256": "06e353240f6a20359e8eb61dc5aa6115f9f6446abe11fd92ab56c0a97d450880",
+      "reason": "watermark_logo_or_overlaid_text_visible_in_original"
+    },
+    {
+      "id": "propertyhub-4618-ku",
+      "url_sha256": "0c2a1a384b0083e773cbe881ec64f852718e14161cfe4776f30a020165525f85",
+      "sha256": "7c639f294fe0500e43c95e8658b06ed28cb546d7a3b192f33f243e408e498c20",
+      "reason": "watermark_logo_or_overlaid_text_visible_in_original"
+    },
+    {
+      "id": "propertyhub-4618-ku",
+      "url_sha256": "5c68b5d6b940bf52cfb40bd75696216d6f928017d2112d6a6824923031e6c59b",
+      "sha256": "22bc0e6fa303b4273bb93e0f3104ae369ed77a1a63dd46a84b0d556998c0c04c",
+      "reason": "watermark_logo_or_overlaid_text_visible_in_original"
+    },
+    {
+      "id": "propertyhub-4618-ku",
+      "url_sha256": "7933675acbb1e0a0704e7a12644238ebe1d2a94522a4a7c62e1f077e42a29771",
+      "sha256": "102612d7dd62ffaf2b83d7cee1cc6d6d755a2bfb1c4df7b4af48c6279d52d463",
+      "reason": "watermark_logo_or_overlaid_text_visible_in_original"
+    },
+    {
+      "id": "propertyhub-4618-ku",
+      "url_sha256": "f97ad8dd047bd01cda9975a279ee85bbda275dd33350c2906eb8ef88766fc3ed",
+      "sha256": "1f84ec25b3b4dcb77364cd7bb41e76780fa1ad2f76d7021f0462fc2cf7dbf026",
+      "reason": "watermark_logo_or_overlaid_text_visible_in_original"
+    },
+    {
+      "id": "propertyhub-4618-ku",
+      "url_sha256": "9a0a9f0a50f57d3040ef7fdb8b3fa81310d013ea7d3caf1e5b380dc7356a5011",
+      "sha256": "6ab0b7372272df99e1c61dd3c1da4d2095da799c2ce259d1a3cda78f2854f85c",
+      "reason": "watermark_logo_or_overlaid_text_visible_in_original"
+    },
+    {
+      "id": "propertyhub-4618-ku",
+      "url_sha256": "3f99662a1e8a9496e43feb95406787071f2f65588527b659d561df008bba1a25",
+      "sha256": "45ea56fe1c86045f65a077be8fbaef132a5e99a520e46bcbb1ea0df857fdf442",
+      "reason": "watermark_logo_or_overlaid_text_visible_in_original"
+    },
+    {
+      "id": "renthub-23953-ku",
+      "url_sha256": "d14ebf565a519dd04da472d6de77fa1661915a1be97b8290e44cdf56927f5294",
+      "sha256": "b50b062b8ada47e7bb38cc498cd333408082041f96afb4c3f48fbade767ede98",
+      "reason": "watermark_logo_or_overlaid_text_visible_in_original"
+    }
+  ]
+}

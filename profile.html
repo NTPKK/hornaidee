@@ -4,157 +4,90 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>โปรไฟล์ | หอไหนดี</title>
-  <link rel="stylesheet" href="style.css?v=20261116-intro-handoff">
-  <link rel="stylesheet" href="profile.css?v=20261116-always-motion">
+  <link rel="stylesheet" href="style.css?v=20261119-calm-loading">
+  <link rel="stylesheet" href="profile.css?v=20261119-profile-tabs">
 
-  <script src="script.js?v=20261116-intro-handoff" defer></script>
   <script src="supabase-config.js" defer></script>
+  <script src="script.js?v=20261119-calm-loading" defer></script>
+  <script src="profile.js?v=20261119-profile-tabs" defer></script>
   <script type="module" src="supabase-auth.js"></script>
 </head>
 <body data-page="profile">
   <a class="skip-link" href="#main-content">ข้ามไปยังเนื้อหา</a>
   <div class="profile-page-container">
- 
-    <!-- Navbar -->
     <header id="header"></header>
- 
-    <!-- Cover -->
-    <div class="cover-area">
-      <span class="cover-label">พื้นที่ของคนหาหอ</span>
-    </div>
- 
-    <!-- User info -->
-    <section class="user-info-section">
-      <div class="user-info-container">
-        <div class="user-avatar-large">อพ</div>
-        <div class="user-details-row">
+
+    <main id="main-content" class="profile-main container" tabindex="-1">
+      <section class="profile-summary" aria-labelledby="profile-name">
+        <div class="profile-identity">
+          <div class="user-avatar-large">—</div>
           <div class="user-text">
-            <h1>อิงฟ้า พรชัย</h1>
-            <p class="user-meta">@ingfa · นักศึกษา · โปรไฟล์ตัวอย่าง</p>
-          </div>
-          <a href="edit-profile.html" class="edit-profile-btn">แก้ไขโปรไฟล์</a>
-        </div>
-      </div>
-    </section>
- 
-    <!-- Stats & tabs -->
-    <section class="stats-and-tabs-section">
-      <div class="content-container">
-        <div class="stats-row">
-          <div class="stat-item">
-            <span class="stat-number">—</span>
-            <span class="stat-label">รีวิวที่เขียน</span>
-          </div>
-          <div class="stat-divider"></div>
-          <div class="stat-item">
-            <span class="stat-number">—</span>
-            <span class="stat-label">หอพักที่บันทึก</span>
-          </div>
-          <div class="stat-divider"></div>
-          <div class="stat-item">
-            <span class="stat-number">—</span>
-            <span class="stat-label">เข้าร่วมเมื่อ</span>
+            <p class="eyebrow">พื้นที่ของคนหาหอ</p>
+            <h1 id="profile-name">กำลังโหลดโปรไฟล์…</h1>
+            <p class="user-meta">ข้อมูลสมาชิกของคุณ</p>
           </div>
         </div>
- 
-        <nav class="profile-tabs">
-          <a href="#my-reviews" class="tab-item">รีวิวของฉัน</a>
-          <a href="#saved-dorms" class="tab-item">หอพักที่บันทึก</a>
-          <a href="#personal-info" class="tab-item">ข้อมูลส่วนตัว</a>
-        </nav>
-      </div>
-    </section>
- 
-    <!-- Main content -->
-    <main id="main-content" class="main-content"><p class="profile-notice" role="status">โปรไฟล์ตัวอย่าง · รายการด้านล่างใช้สาธิต ยังไม่เชื่อมบัญชีหรือข้อมูลที่บันทึกจริง</p>
- 
-      <!-- Recent reviews -->
-      <section id="my-reviews" class="reviews-list-section">
-        <div class="section-header">
-          <h2>รีวิวตัวอย่าง</h2>
-          <a href="#my-reviews" class="view-all-link">ดูทั้งหมด →</a>
-        </div>
- 
-        <div class="review-cards-container">
- 
-          <!-- Review 1: 5 stars -->
-          <article class="review-card" data-reveal="up">
-            <div class="rating-stars" role="img" aria-label="5 จาก 5 ดาว">
-              <svg class="star-icon active" viewBox="0 0 24 24" fill="#334155" aria-hidden="true"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-              <svg class="star-icon active" viewBox="0 0 24 24" fill="#334155" aria-hidden="true"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-              <svg class="star-icon active" viewBox="0 0 24 24" fill="#334155" aria-hidden="true"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-              <svg class="star-icon active" viewBox="0 0 24 24" fill="#334155" aria-hidden="true"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-              <svg class="star-icon active" viewBox="0 0 24 24" fill="#334155" aria-hidden="true"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+        <a href="edit-profile.html" class="button primary edit-profile-btn">แก้ไขโปรไฟล์</a>
+        <div class="profile-summary-footer">
+          <dl class="stats-row">
+            <div class="stat-item">
+              <dt>รีวิวที่เขียน</dt>
+              <dd class="stat-number">—</dd>
             </div>
-            <h3>บ้านสวนเรสซิเดนซ์</h3>
-            <p class="review-text">เดินไปเรียนสะดวก ห้องสะอาด และมีสิ่งอำนวยความสะดวกครบ</p>
-            <span class="review-date">ตัวอย่างรีวิว ไม่ใช่ประวัติผู้ใช้จริง</span>
-          </article>
- 
-          <!-- Review 2: 4 stars -->
-          <article class="review-card" data-reveal="up">
-            <div class="rating-stars" role="img" aria-label="4 จาก 5 ดาว">
-              <svg class="star-icon active" viewBox="0 0 24 24" fill="#334155" aria-hidden="true"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-              <svg class="star-icon active" viewBox="0 0 24 24" fill="#334155" aria-hidden="true"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-              <svg class="star-icon active" viewBox="0 0 24 24" fill="#334155" aria-hidden="true"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-              <svg class="star-icon active" viewBox="0 0 24 24" fill="#334155" aria-hidden="true"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-              <svg class="star-icon" viewBox="0 0 24 24" fill="none" stroke="#334155" stroke-width="2" aria-hidden="true"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+            <div class="stat-item">
+              <dt>หอพักที่บันทึก</dt>
+              <dd class="stat-number">—</dd>
             </div>
-            <h3>กรีนเฮาส์ 24</h3>
-            <p class="review-text">ค่าเช่าเหมาะสม ทำเลดี มีร้านอาหารใกล้หอ</p>
-            <span class="review-date">ตัวอย่างรีวิว ไม่ใช่ประวัติผู้ใช้จริง</span>
-          </article>
- 
+            <div class="stat-item">
+              <dt>เข้าร่วมเมื่อ</dt>
+              <dd class="stat-number">—</dd>
+            </div>
+          </dl>
+          <p class="profile-notice" role="status">กำลังโหลดข้อมูลบัญชีของคุณ…</p>
         </div>
       </section>
- 
-      <!-- Sidebar -->
-      <aside class="sidebar-section">
- 
-        <div id="saved-dorms" class="sidebar-card" data-reveal="up">
-          <h3>หอพักที่สนใจ · ตัวอย่าง</h3>
-          <div class="saved-dorms-list">
-            <div class="saved-dorm-item">
-              <div class="dorm-thumb">ภาพ</div>
-              <div class="dorm-meta">
-                <h4>บ้านสวนเรสซิเดนซ์</h4>
-                <p>รายการตัวอย่าง</p>
-              </div>
-            </div>
-            <div class="saved-dorm-item">
-              <div class="dorm-thumb">ภาพ</div>
-              <div class="dorm-meta">
-                <h4>เดอะคอร์เนอร์ เพลส</h4>
-                <p>รายการตัวอย่าง</p>
-              </div>
-            </div>
-            <div class="saved-dorm-item">
-              <div class="dorm-thumb">ภาพ</div>
-              <div class="dorm-meta">
-                <h4>กรีนเฮาส์ 24</h4>
-                <p>รายการตัวอย่าง</p>
-              </div>
-            </div>
+
+      <div class="profile-tabs" role="tablist" aria-label="เมนูโปรไฟล์">
+        <a href="#my-reviews" id="my-reviews-tab" class="tab-item" role="tab" aria-controls="my-reviews" aria-selected="true">รีวิวของฉัน</a>
+        <a href="#saved-dorms" id="saved-dorms-tab" class="tab-item" role="tab" aria-controls="saved-dorms" aria-selected="false" tabindex="-1">หอพักที่บันทึก</a>
+        <a href="#personal-info" id="personal-info-tab" class="tab-item" role="tab" aria-controls="personal-info" aria-selected="false" tabindex="-1">ข้อมูลส่วนตัว</a>
+      </div>
+
+      <div class="profile-content">
+        <section id="my-reviews" class="profile-panel" role="tabpanel" aria-labelledby="my-reviews-tab" tabindex="0">
+          <div class="profile-panel-heading">
+            <h2>รีวิวของฉัน</h2>
           </div>
-          <a href="search.html" class="sidebar-link">ค้นหาหอพักเพิ่ม →</a>
-        </div>
- 
-        <div id="personal-info" class="sidebar-card" data-reveal="up">
-          <h3>มหาวิทยาลัยของฉัน</h3>
-          <p class="university-name">
-            มหาวิทยาลัยเทคโนโลยีพระจอมเกล้าธนบุรี
-            <br>
-            บางมด · ข้อมูลตัวอย่าง
-          </p>
-          <a href="edit-profile.html" class="sidebar-link change-link">เปลี่ยนมหาวิทยาลัย</a>
-        </div>
- 
-      </aside>
+          <div class="review-cards-container">
+            <p class="profile-loading">กำลังโหลดรีวิว…</p>
+          </div>
+        </section>
+
+        <section id="saved-dorms" class="profile-panel" role="tabpanel" aria-labelledby="saved-dorms-tab" tabindex="0" hidden>
+          <div class="profile-panel-heading">
+            <h2>หอพักที่บันทึก</h2>
+            <a href="search.html" class="profile-link">ค้นหาหอพักเพิ่ม →</a>
+          </div>
+          <div class="saved-dorms-list">
+            <p class="profile-loading">กำลังโหลดรายการที่บันทึก…</p>
+          </div>
+        </section>
+
+        <section id="personal-info" class="profile-panel" role="tabpanel" aria-labelledby="personal-info-tab" tabindex="0" hidden>
+          <div class="profile-panel-heading">
+            <h2>ข้อมูลส่วนตัว</h2>
+          </div>
+          <dl class="profile-details">
+            <div><dt>ชื่อที่แสดง</dt><dd id="profile-detail-name">—</dd></div>
+            <div><dt>ชื่อผู้ใช้</dt><dd id="profile-detail-username">—</dd></div>
+            <div><dt>สถานะ</dt><dd id="profile-detail-status">—</dd></div>
+            <div><dt>มหาวิทยาลัย</dt><dd class="university-name">กำลังโหลด…</dd></div>
+          </dl>
+        </section>
+      </div>
     </main>
- 
-    <!-- Footer -->
+
     <footer id="footer"></footer>
- 
   </div>
 </body>
 </html>

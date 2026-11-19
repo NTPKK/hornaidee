@@ -3,71 +3,81 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#234f65">
+  <meta name="theme-color" content="#182f59">
   <title>แก้ไขโปรไฟล์ — หอไหนดี</title>
-  <link rel="stylesheet" href="style.css?v=20261116-intro-handoff">
-  <link rel="stylesheet" href="auth.css?v=20261116-always-motion">
-  <script src="catalog-data.js" defer></script>
-  <script src="script.js?v=20261116-intro-handoff" defer></script>
-  <script src="auth.js" defer></script>
+  <link rel="stylesheet" href="style.css?v=20261119-calm-loading">
+  <link rel="stylesheet" href="auth.css?v=20261119-edit-profile">
   <script src="supabase-config.js" defer></script>
-  <script type="module" src="supabase-auth.js"></script>
+  <script src="catalog-data.js" defer></script>
+  <script src="script.js?v=20261119-calm-loading" defer></script>
+  <script src="auth.js" defer></script>
+  <script type="module" src="supabase-auth.js?v=20261119-edit-profile"></script>
 </head>
 <body data-page="edit-profile">
   <a class="skip-link" href="#main-content">ข้ามไปยังเนื้อหา</a>
   <header id="header"></header>
-  <main id="main-content" class="container section profile-layout">
-    <nav class="side-menu" aria-label="เมนูโปรไฟล์">
-      <a href="edit-profile.html" aria-current="page">ข้อมูลส่วนตัว</a>
-      <a href="profile.html">โปรไฟล์สาธารณะ</a>
-      <a href="profile.html#saved-dorms">หอพักที่บันทึก</a>
-    </nav>
-    <section class="profile-card" data-reveal="up">
-      <p class="breadcrumb"><a href="profile.html">โปรไฟล์</a> › แก้ไขโปรไฟล์</p>
-      <h1>แก้ไขโปรไฟล์</h1>
-      <p class="muted">จัดการรูปโปรไฟล์ ข้อมูลส่วนตัว และมหาวิทยาลัยของคุณ</p>
-      <div class="avatar-row">
-        <span class="avatar avatar-lg" aria-hidden="true">อพ</span>
-        <div>
-          <h2>รูปโปรไฟล์</h2>
-          <p class="muted">เพิ่มรูปเพื่อให้เพื่อน ๆ จำรีวิวของคุณได้</p>
-          <button class="button" type="button" disabled title="ยังไม่เปิดใช้งาน">อัปโหลดรูป</button>
-        </div>
+  <main id="main-content" class="container edit-profile-main" tabindex="-1">
+    <div class="edit-profile-flow">
+      <header class="edit-profile-heading">
+        <a class="edit-profile-back" href="profile.html"><span aria-hidden="true">←</span> กลับไปยังโปรไฟล์</a>
+        <h1>แก้ไขโปรไฟล์</h1>
+      </header>
+      <div class="edit-profile-editor">
+        <section id="edit-profile-photo" class="edit-profile-photo" aria-labelledby="edit-profile-photo-title">
+          <span id="profile-avatar" class="edit-profile-avatar" aria-hidden="true">—</span>
+          <div class="edit-profile-photo-copy">
+            <h2 id="edit-profile-photo-title">รูปโปรไฟล์</h2>
+            <p id="avatar-hint">รองรับ JPG, PNG หรือ WebP ขนาดไม่เกิน 5 MB</p>
+          </div>
+          <button class="button" type="button" data-upload-avatar aria-describedby="avatar-hint" disabled>อัปโหลดรูป</button>
+          <input id="avatar-file" type="file" accept="image/jpeg,image/png,image/webp" aria-label="เลือกรูปโปรไฟล์" hidden>
+          <p class="form-status" role="status" hidden></p>
+        </section>
+        <form class="profile-form" data-auth="profile" method="post" novalidate>
+          <section class="edit-profile-section" aria-labelledby="edit-profile-display-title">
+            <h2 id="edit-profile-display-title">ข้อมูลที่แสดงบนโปรไฟล์</h2>
+            <div class="edit-profile-fields">
+              <label for="display">ชื่อที่แสดง
+                <input id="display" name="display" maxlength="80" required>
+              </label>
+              <div>
+                <label for="username">ชื่อผู้ใช้
+                  <input id="username" name="username" pattern="[a-z0-9_]{3,30}" autocapitalize="none" spellcheck="false" required aria-describedby="edit-profile-username-hint">
+                </label>
+                <p class="field-hint" id="edit-profile-username-hint">ใช้ a–z, 0–9 หรือ _ รวม 3–30 ตัวอักษร</p>
+              </div>
+            </div>
+          </section>
+          <section class="edit-profile-section" aria-labelledby="edit-profile-account-title">
+            <h2 id="edit-profile-account-title">ข้อมูลสมาชิก</h2>
+            <div class="edit-profile-fields">
+              <label for="university">มหาวิทยาลัย <span class="edit-profile-field-note">(ไม่บังคับ)</span>
+                <select id="university" name="university">
+                  <option value="">ไม่ระบุ</option>
+                  <option value="kmutt" selected>มหาวิทยาลัยเทคโนโลยีพระจอมเกล้าธนบุรี (บางมด/มจธ.)</option>
+                  <option value="ku">มหาวิทยาลัยเกษตรศาสตร์ (บางเขน)</option>
+                </select>
+              </label>
+              <label for="status">สถานะ
+                <select id="status" name="status">
+                  <option value="student" selected>นักศึกษา</option>
+                  <option value="general">ผู้ใช้งานทั่วไป</option>
+                </select>
+              </label>
+              <label class="edit-profile-email" for="email">อีเมล <span class="edit-profile-field-note">(อ่านอย่างเดียว)</span>
+                <input id="email" name="email" type="email" readonly>
+              </label>
+            </div>
+          </section>
+          <div class="edit-profile-actions">
+            <p class="form-status" role="status" hidden></p>
+            <button class="button primary" type="submit" disabled>บันทึกการเปลี่ยนแปลง</button>
+          </div>
+        </form>
       </div>
-      <p class="auth-notice">โปรไฟล์ตัวอย่าง · ยังไม่มีบัญชีจริงและยังไม่บันทึกข้อมูล</p>
-      <form class="profile-form" data-auth="profile" method="post" novalidate>
-        <div class="two-columns">
-          <label for="display">ชื่อที่แสดง
-            <input id="display" name="display" value="อิงฟ้า พรชัย" maxlength="80" required>
-          </label>
-          <label for="username">ชื่อผู้ใช้
-            <input id="username" name="username" value="ingfa" pattern="[a-z0-9_]{3,30}" required>
-          </label>
-        </div>
-        <label for="email">อีเมล
-          <input id="email" name="email" type="email" value="ingfa@example.com" readonly>
-        </label>
-        <div class="two-columns">
-          <label for="university">มหาวิทยาลัย
-            <select id="university" name="university">
-              <option value="">ไม่ระบุ</option>
-              <option value="kmutt" selected>มหาวิทยาลัยเทคโนโลยีพระจอมเกล้าธนบุรี (บางมด/มจธ.)</option>
-              <option value="ku">มหาวิทยาลัยเกษตรศาสตร์ (บางเขน)</option>
-            </select>
-          </label>
-          <label for="status">สถานะ
-            <select id="status" name="status">
-              <option value="student" selected>นักศึกษา</option>
-              <option value="general">ผู้ใช้งานทั่วไป</option>
-            </select>
-          </label>
-        </div>
-        <button class="button primary" type="submit" disabled>บันทึกการเปลี่ยนแปลง</button>
-        <p class="form-status" role="status" hidden></p>
-      </form>
-    </section>
+    </div>
   </main>
   <footer id="footer"></footer>
-<noscript><p class="noscript">เปิด JavaScript เพื่อทดลองฟอร์ม หน้านี้ยังไม่เชื่อมระบบสมาชิกจริง</p></noscript>
+<noscript><p class="noscript">เปิด JavaScript เพื่อใช้ระบบสมาชิก</p></noscript>
 </body>
 </html>
