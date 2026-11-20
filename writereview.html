@@ -5,9 +5,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>เขียนรีวิวหอพัก | หอไหนดี</title>
   <link rel="stylesheet" href="writereview.css">
-  <script src="catalog-data.js" defer></script>
-  <script src="catalog-config.js" defer></script>
-  <script src="catalog-api.js" defer></script>
   <script src="writeReview.js" defer></script>
 </head>
 <body>
@@ -16,14 +13,14 @@
 
   <header class="site-header">
     <div class="header-left">
-      <a href="index.html" class="brand">
+      <a href="/" class="brand">
         <span class="brand-logo">ห</span>
         <span class="brand-name">หอไหนดี</span>
       </a>
 
       <nav>
         <ul>
-          <li><a href="index.html">หน้าแรก</a></li>
+          <li><a href="/">หน้าแรก</a></li>
           <li><a href="search.html">ค้นหาหอพัก</a></li>
           <li><a href="dormReview.html" aria-current="page">รีวิว</a></li>
         </ul>
@@ -31,10 +28,8 @@
     </div>
 
     <div class="header-right">
-      <p class="university">
-        มหาวิทยาลัยเทคโนโลยีพระจอมเกล้าธนบุรี (บางมด)
-      </p>
-      <a href="login.html" class="login-link">เข้าสู่ระบบ</a>
+      <p class="university">กำลังโหลด...</p>
+      <a href="index.html" class="login-link">เข้าสู่ระบบ</a>
       <a href="profile.html" class="user-avatar" aria-label="โปรไฟล์ของฉัน">อพ</a>
     </div>
   </header>
@@ -45,7 +40,7 @@
 
       <nav class="dormDetail">
         <ol>
-          <li><a href="dorm.html?id=baansuan">บ้านสวนเรสซิเดนซ์</a></li>
+          <li><a id="dorm-link" href="#">กำลังโหลด...</a></li>
           <li aria-current="page">เขียนรีวิว</li>
         </ol>
       </nav>
@@ -56,22 +51,14 @@
       </header>
 
       <section class="dorm-summary" aria-label="หอพักที่รีวิว">
-        <figure class="dorm-thumb">
-          <figcaption>ภาพหอพัก</figcaption>
-        </figure>
-        <div>
-          <h2>บ้านสวนเรสซิเดนซ์</h2>
-          <p>หอพัก · <data value="0.5">0.5 กม.</data> จาก มจธ.</p>
-        </div>
+        <strong id="summary-dorm-name">กำลังโหลดข้อมูลหอพัก...</strong>
+        <p id="summary-dorm-meta"></p>
       </section>
 
-      <form class="review-form" action="writereview.html" method="post">
+      <form class="review-form">
 
         <fieldset class="field">
           <legend>คะแนนโดยรวม <span class="required">(จำเป็น)</span></legend>
-          
-
-          <!-- ใช้ event bubbling เดี๋ยวมาแก้ -->
 
           <!-- ดาวเรียงจาก 5 → 1 ใน DOM แล้วใช้ CSS กลับทิศ เพื่อให้ไฮไลต์ได้ด้วย CSS ล้วน -->
           <div class="star-rating">
@@ -99,19 +86,14 @@
         </div>
 
         <div class="field">
-          <label for="review-body">รายละเอียดรีวิว <span class="required">(จำเป็น)</span></label>
-          <textarea id="review-body" name="body" rows="6" required
-                    placeholder="เล่าเรื่องทำเล ความสะอาด ราคา หรือสิ่งอำนวยความสะดวกที่ได้ใช้จริง"></textarea>
-        </div>
-
-        <div class="consent">
-          <input type="checkbox" id="consent" name="consent" required>
-          <label for="consent">ฉันยืนยันว่ารีวิวนี้มาจากประสบการณ์จริงและยอมรับแนวทางการรีวิว</label>
+          <label for="review-comment">รายละเอียดรีวิว <span class="required">(จำเป็น)</span></label>
+          <textarea id="review-comment" name="comment_text" rows="5" required
+                    placeholder="เล่าประสบการณ์การเข้าพัก เช่น บรรยากาศ ห้องพัก การเดินทาง หรือค่าใช้จ่าย"></textarea>
         </div>
 
         <footer class="form-actions">
-          <a href="dorm.html?id=baansuan" class="back-link">← กลับไปรายละเอียดหอพัก</a>
-          <button type="submit" class="btn-primary" disabled>เผยแพร่รีวิว</button>
+          <a id="cancel-link" href="dormReview.html">ยกเลิก</a>
+          <button type="submit" class="btn-primary">เผยแพร่รีวิว</button>
         </footer>
 
       </form>

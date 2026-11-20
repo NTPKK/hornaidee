@@ -1,53 +1,83 @@
-// Integration boundary; persistence and session are provided by teammates.
-(async function () {
-  'use strict';
-  const form = document.querySelector('.review-form');
-  const submit = form.querySelector('[type="submit"]');
-  const feedback = document.createElement('p');
-  feedback.setAttribute('role', 'status');
-  form.append(feedback);
-  let dorm;
-  form.addEventListener('submit', async event => {
-    event.preventDefault();
-    if (submit.disabled) return;
-    const data = Object.fromEntries(new FormData(form));
-    const rating = Number(data.rating);
-    if (!Number.isInteger(rating) || rating < 1 || rating > 5 || !String(data.body || '').trim() || !data.consent) {
-      feedback.textContent = 'กรุณาเลือกดาว กรอกรายละเอียด และยืนยันประสบการณ์';
-      return;
-    }
-    const api = globalThis.Hornaidee.integrations || {};
-    if (!dorm || typeof api.checkLogin !== 'function' || typeof api.submitReview !== 'function') {
-      feedback.textContent = 'ยังไม่เชื่อมระบบสมาชิกและการบันทึกรีวิว ข้อความยังไม่ถูกเผยแพร่';
-      return;
-    }
-    submit.disabled = true;
-    try {
-      if (await api.checkLogin() !== true) {
-        feedback.textContent = 'กรุณาเข้าสู่ระบบก่อนเขียนรีวิว';
-        return;
-      }
-      await api.submitReview({ dormId: dorm.id, rating, title: String(data.title || '').trim(), body: data.body.trim(), experienceConfirmed: true });
-      location.href = 'dormReview.html?' + new URLSearchParams({ id: dorm.id });
-    } catch (_) {
-      feedback.textContent = 'ส่งรีวิวไม่สำเร็จ กรุณาลองใหม่ ข้อความยังอยู่ในฟอร์ม';
-    } finally { submit.disabled = false; }
-  });
-  submit.disabled = true;
+const API = "http://localhost:3000";
+const form = document.querySelector(".review-form");
+
+const urlParams = new URLSearchParams(window.location.search);
+const dormId = urlParams.get("id") || 1;
+const userId = urlParams.get("user_id") || localStorage.getItem("user_id") || 1;
+
+// ส่งฟอร์มบันทึกรีวิวลง Database
+form.addEventListener("submit", async (e) => {
+  e.preventDefault();
+  const data = Object.fromEntries(new FormData(form));
+  data.dorm_id = dormId;
+  data.user_id = userId;
+  data.rating = Number(data.rating);
+
   try {
-    const app = globalThis.Hornaidee;
-    const data = app.catalogConfig?.mode === 'supabase' ? await app.catalogApi.createReader(app.catalogConfig).load() : app;
-    const id = new URLSearchParams(location.search).get('id');
-    dorm = data.dorms.find(item => item.id === id);
-    if (!dorm) throw new Error('Missing dorm');
-    document.getElementById('page-title').textContent = 'เขียนรีวิว ' + dorm.name;
-    document.querySelector('.dorm-summary h2').textContent = dorm.name;
-    document.querySelector('.dorm-summary p').textContent = 'หอพักที่เลือก · ตรวจสอบรายละเอียดก่อนเผยแพร่';
-    for (const link of document.querySelectorAll('.dormDetail a, .back-link')) link.href = 'dorm.html?' + new URLSearchParams({ id: dorm.id });
-    document.querySelector('.dormDetail a').textContent = dorm.name;
-    feedback.textContent = 'ระบบบันทึกรีวิวยังรอเชื่อมกับงานสมาชิกและฐานข้อมูล';
-    submit.disabled = false;
-  } catch (_) {
-    feedback.textContent = 'โหลดข้อมูลหอไม่สำเร็จ กรุณากลับไปเลือกหอจากหน้าค้นหา';
+    const res = await fetch(`${API}/writereview`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(data),
+    });
+    const result = await res.json();
+    if (!res.ok) throw new Error(result.message);
+
+    location.href = `dormReview.html?id=${dormId}`;
+  } catch (err) {
+    alert(err.message || "ส่งรีวิวไม่สำเร็จ");
   }
-})();
+});
+
+// ดึงข้อมูลหอพักจาก Database มาแสดง
+async function loadDormInfo() {
+  try {
+    const response = await fetch(`${API}/dorm/${dormId}`);
+    if (!response.ok) throw new Error("ไม่พบข้อมูลหอพัก");
+    const dorm = await response.json();
+
+    const id = dorm.dorm_id || dormId;
+
+    const dormLink = document.getElementById("dorm-link");
+    dormLink.textContent = dorm.name;
+    dormLink.href = `dormReview.html?id=${id}`;
+
+    const summaryName = document.getElementById("summary-dorm-name");
+    const summaryMeta = document.getElementById("summary-dorm-meta");
+    if (summaryName) summaryName.textContent = dorm.name;
+    if (summaryMeta) {
+      const priceText = dorm.price ? `฿${Number(dorm.price).toLocaleString()} / เดือน` : "";
+      const distText = dorm.distance_km ? `${dorm.distance_km} กม. จาก มจธ.` : "";
+      summaryMeta.textContent = [distText, priceText].filter(Boolean).join(" · ");
+    }
+
+    const cancelLink = document.getElementById("cancel-link");
+    if (cancelLink) cancelLink.href = `dormReview.html?id=${id}`;
+
+  } catch (error) {
+    console.error("เกิดข้อผิดพลาด:", error);
+    document.getElementById("dorm-link").textContent = "ไม่พบชื่อหอพัก";
+    const summaryName = document.getElementById("summary-dorm-name");
+    if (summaryName) summaryName.textContent = "ไม่พบข้อมูลหอพัก";
+  }
+}
+
+// ดึงชื่อมหาวิทยาลัยจากตาราง profile 
+async function loadUserUniversity() {
+  const uniElement = document.querySelector(".university");
+  if (!uniElement) return;
+
+  try {
+    const response = await fetch(`${API}/profile/${userId}`);
+    if (!response.ok) throw new Error("ไม่พบข้อมูลโปรไฟล์");
+    const profile = await response.json();
+
+    uniElement.textContent = profile.university_name || profile.university_id || "";
+  } catch (error) {
+    console.error("โหลดข้อมูลมหาวิทยาลัยไม่สำเร็จ:", error);
+    uniElement.textContent = "";
+  }
+}
+
+// เรียกทำงานทั้ง 2 ฟังก์ชันเมื่อเปิดหน้าเว็บ
+loadDormInfo();
+loadUserUniversity();

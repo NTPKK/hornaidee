@@ -1,5 +1,4 @@
-// Integration with the shared catalog; keep the original rendering functions.
-let mockDorm;
+const API = "http://localhost:3000";
 
 /* ===================== Helpers ===================== */
 const $ = (id) => document.getElementById(id);
@@ -22,7 +21,7 @@ const formatDate = (iso) =>
 /* ===================== Render ===================== */
 function getDormInfo(dorm) {
   $("dormname").textContent = dorm.name;
-  $("dormname").href = `dorm.html?id=${encodeURIComponent(dorm.id)}`;
+  $("dormname").href = `/dorms/${dorm.id}`;
   $("page-title").textContent = `รีวิว${dorm.name}`;
 
   $("dorm-card").innerHTML = `
@@ -32,12 +31,12 @@ function getDormInfo(dorm) {
         : `<figcaption>ภาพหอพัก</figcaption>`}
     </figure>
     <h2 id="dorm-card-title" class="dorm-name">${esc(dorm.name)}</h2>
-    <p class="dorm-meta">${dorm.type === 'condo' ? 'คอนโด' : 'หอพัก'}</p>
+    <p class="dorm-meta">หอพัก · ${dorm.distance_km} กม. จาก มจธ.</p>
     <p class="price">
       <strong>฿${dorm.price.toLocaleString()}</strong> <small>/ เดือน</small>
     </p>
-    <a href="writereview.html?id=${encodeURIComponent(dorm.id)}" class="btn btn-primary">เขียนรีวิว</a>
-    <a href="dorm.html?id=${encodeURIComponent(dorm.id)}" class="btn btn-outline">ดูข้อมูลหอพัก</a>`;
+    <a href="writereview.html" class="btn btn-primary">เขียนรีวิว</a>
+    <a href="/dorms/${dorm.id}" class="btn btn-outline">ดูข้อมูลหอพัก</a>`;
 }
 
 function getSummary(reviews) {
@@ -47,7 +46,7 @@ function getSummary(reviews) {
     total ? Math.round((reviews.filter((r) => r.rating === star).length / total) * 100) : 0;
 
   $("score").innerHTML = `
-    <strong>${total ? avg.toFixed(1) : '–'}</strong>
+    <strong>${avg.toFixed(1)}</strong>
     ${Stars(Math.round(avg))}
     <small>จาก ${total} รีวิว</small>`;
 
@@ -81,7 +80,7 @@ function getReviews(reviews, sort) {
               <small>ผู้เช่าพัก · ${esc(mockDorm.name)}</small>
             </address>
           </div>
-          <time class="review-date" datetime="${esc(r.created_at)}">${formatDate(r.created_at)}</time>
+          <time class="review-date" datetime="${r.created_at}">${formatDate(r.created_at)}</time>
         </header>
         ${Stars(r.rating)}
         <h3 class="review-title">${esc(r.title)}</h3>
@@ -92,36 +91,25 @@ function getReviews(reviews, sort) {
 /* ===================== Init ===================== */
 async function init() {
   try {
-    const app = globalThis.Hornaidee;
-    const live = app.catalogConfig?.mode === 'supabase';
-    const data = live ? await app.catalogApi.createReader(app.catalogConfig).load() : app;
-    const id = new URLSearchParams(location.search).get('id');
-    if (!id) {
-      $('page-title').textContent = 'เลือกหอพักเพื่อดูรีวิว';
-      $('review-list').innerHTML = '<li><a href="search.html">ค้นหาหอพัก</a></li>';
-      return;
-    }
-    const dorm = data.dorms.find(d => d.id === id);
-    if (!dorm) throw new Error('ไม่พบหอพักนี้');
-    mockDorm = { ...dorm, price: dorm.min, image_url: '' };
-    getDormInfo(mockDorm);
-    if (live) {
-      $('page-title').textContent = 'รีวิว ' + dorm.name;
-      $('list-title').textContent = 'ยังไม่เชื่อมข้อมูลรีวิวจากฐานข้อมูล';
-      $('score').textContent = '–';
-      return;
-    }
-    const reviews = dorm.reviews.map(r => ({ rating: r.rating, title: '', body: r.text, author_name: r.author, created_at: r.date + 'T12:00:00' }));
+    const res = await fetch(`${API}/dormreview`);
+    if (!res.ok) throw new Error(`โหลดรีวิวไม่สำเร็จ (${res.status})`);
+    const rows = await res.json();
+
+    // database ใช้ชื่อ comment_text และอาจไม่มี author_name จึงแปลงให้ตรงกับที่ฟังก์ชันแสดงผลใช้
+    const reviews = rows.map((r) => ({
+      ...r,
+      body: r.comment_text,
+      author_name: r.author_name || "ผู้ใช้",
+    }));
+
     getDormInfo(mockDorm);
     getSummary(reviews);
     getReviews(reviews, "newest");
-    $('page-title').textContent += ' · รีวิวตัวอย่าง ไม่ใช่ข้อมูลผู้พักจริง';
 
     $("sort").addEventListener("change", (e) => getReviews(reviews, e.target.value));
   } catch (err) {
     console.error(err);
-    $("page-title").textContent = "โหลดข้อมูลไม่สำเร็จ หรือไม่พบหอพัก";
-    $("review-list").innerHTML = '<li><a href="search.html">กลับไปค้นหาหอพัก</a></li>';
+    $("page-title").textContent = "โหลดข้อมูลไม่สำเร็จ";
   }
 }
 

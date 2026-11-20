@@ -6,20 +6,43 @@ const web = express();
 web.use(cors());
 web.use(express.json());
 
-// Legacy local API from review branch, not used by the static/Supabase pages.
-// Requires separately installed express/cors/pg and DATABASE_URL to run.
-if (!process.env.DATABASE_URL) throw new Error('Set DATABASE_URL before running the legacy review server');
-const pool = new Pool({ connectionString: process.env.DATABASE_URL });
+// อย่าลืมเปลี่ยน [YOUR-DATABASE-PASSWORD] เป็นรหัสผ่านจริง (และลบวงเล็บเหลี่ยมออก)
+const pool = new Pool({
+    connectionString: "postgresql://postgres:[YOUR-DATABASE-PASSWORD]@db.dlcjxzoogubtjjseynsr.supabase.co:5432/postgres",
+    ssl: {
+        rejectUnauthorized: false
+    }
+});
 
 pool.query("SELECT NOW()")
   .then((result) => console.log("เชื่อมต่อ database สำเร็จ:", result.rows[0].now))
   .catch((err) => console.error("เชื่อมต่อ database ไม่สำเร็จ:", err.message));
 
-// แสดงรีวิว
-web.get('/dormreview', async(req,res) => {
-   try{
-    const result = await pool.query('SELECT * FROM review ORDER BY created_at');
-    res.json(result.rows); // PostgreSQL จะเก็บข้อมูลผลลัพธ์ไว้ใน property ชื่อ .rows
+// ดึงข้อมูลหอพักตาม dorm_id (สำหรับหน้าเขียนรีวิวและหน้าแสดงรายละเอียดหอพัก)
+web.get('/dorm/:id', async (req, res) => {
+  const { id } = req.params;
+  try {
+    const result = await pool.query('SELECT * FROM dorm WHERE dorm_id = $1', [id]);
+    if (result.rows.length > 0) {
+      res.json(result.rows[0]);
+    } else {
+      res.status(404).json({ message: 'ไม่พบข้อมูลหอพัก' });
+    }
+  } catch (err) {
+    console.error(err);
+    res.status(500).json({ message: 'ดึงข้อมูลหอพักไม่สำเร็จ' });
+  }
+});
+
+// แสดงรีวิวทั้งหมดของหอพักนั้นๆ
+web.get('/dormreview/:dorm_id', async (req, res) => {
+  const { dorm_id } = req.params;
+  try {
+    const result = await pool.query(
+      'SELECT * FROM review WHERE dorm_id = $1 ORDER BY created_at DESC',
+      [dorm_id]
+    );
+    res.json(result.rows);
   } catch (err) {
     console.error(err);
     res.status(500).json({ message: 'ดึงข้อมูลไม่สำเร็จ' });
@@ -27,46 +50,43 @@ web.get('/dormreview', async(req,res) => {
 });
 
 // เขียนรีวิว
-web.post('/writereview',async(req,res) => {
-    const{title,rating,comment_text} = req.body
-    try{
-        const sql='INSERT INTO review(title,rating,comment_text) VALUES ($1,$2,$3)';
-        await pool.query(sql,[title,rating,comment_text]);
+web.post('/writereview', async (req, res) => {
+  const { title, rating, comment_text, dorm_id, user_id } = req.body;
+  try {
+    const sql = 'INSERT INTO review (title, rating, comment_text, dorm_id, user_id) VALUES ($1, $2, $3, $4, $5)';
+    await pool.query(sql, [title, rating, comment_text, dorm_id, user_id]);
 
-        res.json({
-            status:'success',
-            message:'ขอบคุณสำหรับการรีวิว'
-        });
-    }
-    catch(err){
-        console.error(err);
-        res.status(500).json({ status: 'error', message: 'บันทึกข้อมูลไม่สำเร็จ' });
-    };
+    res.json({
+      status: 'success',
+      message: 'ขอบคุณสำหรับการรีวิว'
+    });
+  } catch (err) {
+    console.error(err);
+    res.status(500).json({ status: 'error', message: 'บันทึกข้อมูลไม่สำเร็จ' });
+  }
 });
 
 // แก้รีวิว
-web.put('/writereview/:id',async(req,res) => {
-    const {id} = req.params;
-    const{title,rating,comment_text} = req.body;
-    try{
-        const sql='UPDATE review SET title =$1, rating =$2 , comment_text = $3 WHERE id = $4';
-        await pool.query(sql,[title,rating,comment_text,id]);
+web.put('/writereview/:id', async (req, res) => {
+  const { id } = req.params;
+  const { title, rating, comment_text } = req.body;
+  try {
+    const sql = 'UPDATE review SET title = $1, rating = $2, comment_text = $3 WHERE id = $4';
+    await pool.query(sql, [title, rating, comment_text, id]);
 
-        res.json({
-            status:'success',
-            message:'แก้ไขข้อมูลเรียบร้อยแล้ว'
-        });
-    }
-    catch(err){
-        console.error(err);
-        res.status(500).json({ status: 'error', message: 'แก้ไขข้อมูลไม่สำเร็จ' });
-    };
+    res.json({
+      status: 'success',
+      message: 'แก้ไขข้อมูลเรียบร้อยแล้ว'
+    });
+  } catch (err) {
+    console.error(err);
+    res.status(500).json({ status: 'error', message: 'แก้ไขข้อมูลไม่สำเร็จ' });
+  }
 });
 
 // ลบรีวิว
 web.delete('/profile/:id', async (req, res) => {
-  const { id } = req.params; // รับ ID ของแถวที่จะลบจาก URL
-
+  const { id } = req.params;
   try {
     const sql = 'DELETE FROM review WHERE id = $1';
     await pool.query(sql, [id]);
@@ -78,11 +98,11 @@ web.delete('/profile/:id', async (req, res) => {
   }
 });
 
-// ตัวอย่าง: ดึงคะแนนเฉลี่ยแยกตาม id_r เช่น /review/average/5
+// ดึงคะแนนเฉลี่ยแยกตาม dorm_id
 web.get('/review/average/:id_r', async (req, res) => {
   const { id_r } = req.params;
   try {
-    const sql = 'SELECT AVG(rating) AS average_rating FROM review WHERE id_dorm = $1';
+    const sql = 'SELECT AVG(rating) AS average_rating FROM review WHERE dorm_id = $1';
     const result = await pool.query(sql, [id_r]);
     
     let avgRating = result.rows[0].average_rating || 0;
@@ -93,36 +113,71 @@ web.get('/review/average/:id_r', async (req, res) => {
       average_rating: parseFloat(avgRating).toFixed(1)
     });
   } catch (err) {
+    console.error(err);
     res.status(500).json({ message: 'เกิดข้อผิดพลาด' });
   }
 });
 
-// API ดึงสถิติหน้าโปรไฟล์ (จำนวนรีวิวที่เขียน และ จำนวนหอพักที่บันทึก)
+// API ดึงสถิติหน้าโปรไฟล์
 web.get('/profile/stats/:userId', async (req, res) => {
   const { userId } = req.params;
 
   try {
-    // 1. นับจำนวนรีวิวของ user
     const reviewSql = 'SELECT COUNT(*) AS total_reviews FROM review WHERE user_id = $1';
     const reviewResult = await pool.query(reviewSql, [userId]);
 
-    // 2. นับจำนวนหอพักที่ผู้ใช้นี้บันทึกไว้ (สมมติว่ามีตาราง saved_dorms)
     const savedSql = 'SELECT COUNT(*) AS total_saved FROM dorm WHERE user_id = $1';
     const savedResult = await pool.query(savedSql, [userId]);
 
-    // 3. ส่งตัวเลขกลับไปให้หน้าเว็บ
     res.json({
       status: 'success',
       reviews: reviewResult.rows[0].total_reviews,
       savedDorms: savedResult.rows[0].total_saved
     });
-
   } catch (err) {
     console.error(err);
     res.status(500).json({ status: 'error', message: 'ดึงข้อมูลสถิติไม่สำเร็จ' });
   }
 });
 
-web.listen(3000, () => {
-  console.log('เปิดเซิร์ฟเวอร์แล้ว: http://localhost:3000');
+// ดึงรีวิวและค่า rating จากตาราง profile
+web.get('/profile-reviews/:dorm_id', async (req, res) => {
+  const { dorm_id } = req.params;
+  try {
+    const result = await pool.query(
+      'SELECT * FROM profile WHERE dorm_id = $1 ORDER BY created_at DESC',
+      [dorm_id]
+    );
+    res.json(result.rows);
+  } catch (err) {
+    console.error(err);
+    res.status(500).json({ message: 'ดึงข้อมูลรีวิวจาก profile ไม่สำเร็จ' });
+  }
 });
+
+// ดึงรีวิวจากตาราง review พร้อมเชื่อมชื่อหอพัก (dorm) และ university_id (profile)
+web.get('/dormreview/:dorm_id', async (req, res) => {
+  const { dorm_id } = req.params;
+  try {
+    const sql = `
+      SELECT 
+        r.*, 
+        p.university_id, 
+        d.name AS dorm_name
+      FROM review r
+      LEFT JOIN profile p ON r.user_id = p.user_id
+      LEFT JOIN dorm d ON r.dorm_id = d.dorm_id
+      WHERE r.dorm_id = $1
+      ORDER BY r.created_at DESC
+    `;
+    const result = await pool.query(sql, [dorm_id]);
+    res.json(result.rows);
+  } catch (err) {
+    console.error(err);
+    res.status(500).json({ message: 'ดึงข้อมูลรีวิวไม่สำเร็จ' });
+  }
+});
+
+web.listen(3000, () => {
+  console.log('เปิดเซิร์ฟเวอร์แล้ว');
+}); 

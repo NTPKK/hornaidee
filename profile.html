@@ -5,7 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>โปรไฟล์ | หอไหนดี</title>
   <link rel="stylesheet" href="profile.css">
-
+  <script src="profile.js"></script>
+  <script src="server.js"></script>
 </head>
 <body>
   <div class="profile-page-container">
@@ -18,8 +19,8 @@
           <span class="logo-text">หอไหนดี</span>
         </div>
         <nav class="nav-links">
-          <a href="index.html">หน้าแรก</a>
-          <a href="search.html">ค้นหาหอพัก</a>
+          <a href="#home">หน้าแรก</a>
+          <a href="#search">ค้นหาหอพัก</a>
           <a href="dormReview.html" class="active">รีวิว</a>
         </nav>
       </div>
@@ -28,7 +29,7 @@
         <div class="location-badge">
           มหาวิทยาลัยเทคโนโลยีพระจอมเกล้าธนบุรี (บางมด)
         </div>
-        <a href="login.html" class="login-link">เข้าสู่ระบบ</a>
+        <a href="#login" class="login-link">เข้าสู่ระบบ</a>
         <div class="user-avatar">
           <a href="profile.html">อพ</a>
         </div>
@@ -49,7 +50,7 @@
             <h1><span class="skeleton-text short"></span></h1>
             <p class="user-meta"><span class="skeleton-text long"></span></p>
           </div>
-          <a href="edit-profile.html" class="edit-profile-btn">แก้ไขโปรไฟล์</a>
+          <button type="button" class="edit-profile-btn">แก้ไขโปรไฟล์</button>
         </div>
       </div>
     </section>
@@ -83,7 +84,7 @@
     </section>
  
     <!-- Main content -->
-    <main class="main-content"><p role="status">หน้าโปรไฟล์ต้นแบบ · ข้อมูลประกอบ ยังไม่เชื่อมบัญชีจริง</p>
+    <main class="main-content">
  
       <!-- Recent reviews -->
       <section class="reviews-list-section">
@@ -96,32 +97,8 @@
  
           <!-- Review 1: 5 stars -->
           <article class="review-card">
-            <div class="rating-stars" role="img" aria-label="5 จาก 5 ดาว">
-              <svg class="star-icon active" viewBox="0 0 24 24" fill="#334155" aria-hidden="true"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-              <svg class="star-icon active" viewBox="0 0 24 24" fill="#334155" aria-hidden="true"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-              <svg class="star-icon active" viewBox="0 0 24 24" fill="#334155" aria-hidden="true"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-              <svg class="star-icon active" viewBox="0 0 24 24" fill="#334155" aria-hidden="true"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-              <svg class="star-icon active" viewBox="0 0 24 24" fill="#334155" aria-hidden="true"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-            </div>
-            <h3><span class="skeleton-text medium"></span></h3>
-            <p class="review-text">เดินไปเรียนสะดวก ห้องสะอาด และมีสิ่งอำนวยความสะดวกครบ</p>
-            <span class="review-date">12 ก.ย. 2026</span>
+            <p class="review-text"></p>
           </article>
- 
-          <!-- Review 2: 4 stars -->
-          <article class="review-card">
-            <div class="rating-stars" role="img" aria-label="4 จาก 5 ดาว">
-              <svg class="star-icon active" viewBox="0 0 24 24" fill="#334155" aria-hidden="true"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-              <svg class="star-icon active" viewBox="0 0 24 24" fill="#334155" aria-hidden="true"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-              <svg class="star-icon active" viewBox="0 0 24 24" fill="#334155" aria-hidden="true"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-              <svg class="star-icon active" viewBox="0 0 24 24" fill="#334155" aria-hidden="true"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-              <svg class="star-icon" viewBox="0 0 24 24" fill="none" stroke="#334155" stroke-width="2" aria-hidden="true"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-            </div>
-            <h3><span class="skeleton-text medium"></span></h3>
-            <p class="review-text">ค่าเช่าเหมาะสม ทำเลดี มีร้านอาหารใกล้หอ</p>
-            <span class="review-date">18 ส.ค. 2026</span>
-          </article>
- 
         </div>
       </section>
  
@@ -131,39 +108,15 @@
         <div class="sidebar-card">
           <h3>หอพักที่บันทึกไว้</h3>
           <div class="saved-dorms-list">
-            <div class="saved-dorm-item">
-              <div class="dorm-thumb">ภาพ</div>
-              <div class="dorm-meta">
-                <h4><span class="skeleton-text medium"></span></h4>
-                <p><span class="skeleton-text short"></span></p>
-              </div>
-            </div>
-            <div class="saved-dorm-item">
-              <div class="dorm-thumb">ภาพ</div>
-              <div class="dorm-meta">
-                <h4><span class="skeleton-text medium"></span></h4>
-                <p><span class="skeleton-text short"></span></p>
-              </div>
-            </div>
-            <div class="saved-dorm-item">
-              <div class="dorm-thumb">ภาพ</div>
-              <div class="dorm-meta">
-                <h4><span class="skeleton-text medium"></span></h4>
-                <p><span class="skeleton-text short"></span></p>
-              </div>
-            </div>
           </div>
+          
           <a href="search.html" class="sidebar-link">ค้นหาหอพักเพิ่ม →</a>
         </div>
  
         <div class="sidebar-card">
           <h3>มหาวิทยาลัยของฉัน</h3>
           <p class="university-name">
-            <span class="skeleton-text long"></span>
-            <br>
-            <span class="skeleton-text medium"></span>
-          </p>
-          <a href="edit-profile.html" class="sidebar-link change-link">เปลี่ยนมหาวิทยาลัย</a>
+            <!-- ดึงมาจาก database -->
         </div>
  
       </aside>
