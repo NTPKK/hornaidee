@@ -109,12 +109,15 @@ export async function updateProfile(values) {
   return data
 }
 
-export async function uploadAvatar(file) {
-  const user = await requireAuth()
-  if (!user) return null
-  if (!file) return null
+function validateAvatarFile(file) {
   if (!['image/jpeg', 'image/png', 'image/webp'].includes(file.type)) throw new Error('รองรับเฉพาะไฟล์ JPG, PNG หรือ WEBP')
   if (file.size > 5 * 1024 * 1024) throw new Error('รูปโปรไฟล์ต้องมีขนาดไม่เกิน 5 MB')
+}
+
+export async function uploadAvatar(file) {
+  const user = await requireAuth()
+  if (!user || !file) return null
+  validateAvatarFile(file)
   const ext = ({ 'image/jpeg': 'jpg', 'image/png': 'png', 'image/webp': 'webp' })[file.type]
   const path = `${user.id}/avatar-${Date.now()}.${ext}`
   const { error: uploadError } = await supabase.storage.from('avatars').upload(path, file, { upsert: true, contentType: file.type })
@@ -396,23 +399,28 @@ async function initProfilePage() {
   const upload = $('#avatar-file')
   const uploadButton = $('[data-upload-avatar]')
   const photo = $('#edit-profile-photo')
-  if (!uploadButton || !upload || !photo || !avatar) return
+  if (!uploadButton || !upload || !photo || !avatar || !app.cropAvatar) return
   uploadButton.disabled = false
   uploadButton.addEventListener('click', () => upload.click())
   upload.addEventListener('change', async () => {
     const file = upload.files?.[0]
     if (!file || uploadButton.disabled) return
     uploadButton.disabled = true
-    showStatus(photo, 'กำลังอัปโหลดรูปโปรไฟล์…')
     try {
-      const url = await uploadAvatar(file)
+      validateAvatarFile(file)
+      const cropped = await app.cropAvatar(file)
+      if (!cropped) return
+      showStatus(photo, 'กำลังอัปโหลดรูปโปรไฟล์…')
+      const url = await uploadAvatar(cropped)
       if (!url) return
       avatar.innerHTML = `<img src="${escapeHtml(url)}" alt="รูปโปรไฟล์" class="profile-avatar-image">`
       showStatus(photo, 'อัปโหลดรูปโปรไฟล์เรียบร้อยแล้ว', 'success')
+      void renderHeaderAuth().catch(console.error)
     } catch (error) { showStatus(photo, thaiError(error), 'error') }
     finally {
       uploadButton.disabled = false
       upload.value = ''
+      uploadButton.focus()
     }
   })
 }

@@ -621,11 +621,25 @@
       function updateRecommendations() {
         const values = readFilters(new URLSearchParams({ university: form.elements.university.value }))
         const university = getUniversity(values.university)
-        const recommendations = filterDorms(dorms, values).slice(0, 3)
-        document.getElementById('recommended').innerHTML = recommendations.length ? recommendations.map((dorm) => card(dorm, values)).join('') : '<p>ยังไม่มีหอพักสำหรับมหาวิทยาลัยนี้</p>'
-        document.getElementById('recommended-description').textContent = university ? (live ? 'หอพักใกล้ ' : 'ข้อมูลตัวอย่างใกล้ ') + university.name : (live ? 'หอพักจากทุกมหาวิทยาลัย' : 'ลองสำรวจหอพักตัวอย่างจากทุกมหาวิทยาลัย')
-        hydrateImages()
-        document.getElementById('view-all').href = searchPath(values)
+        const nearby = filterDorms(dorms, values)
+        const hasPhoto = dorm => galleryPhotos(dorm).length > 0
+        let pictured = nearby.filter(hasPhoto)
+        let recommendationValues = values
+        if (university && !pictured.length) {
+          const allValues = { ...values, university: '' }
+          pictured = filterDorms(dorms, allValues).filter(hasPhoto)
+          if (pictured.length) recommendationValues = allValues
+        }
+        const recommendations = (pictured.length ? pictured : nearby).slice(0, 3)
+        const grid = document.getElementById('recommended')
+        grid.dataset.count = recommendations.length
+        grid.innerHTML = recommendations.length ? recommendations.map(dorm => card(dorm, recommendationValues)).join('') : '<p>ยังไม่มีหอพักสำหรับมหาวิทยาลัยนี้</p>'
+        const description = document.getElementById('recommended-description')
+        if (recommendationValues !== values) description.textContent = 'ที่พักที่มีรูปจากมหาวิทยาลัยอื่น'
+        else if (university) description.textContent = (live ? 'หอพักใกล้ ' : 'ข้อมูลตัวอย่างใกล้ ') + university.name
+        else description.textContent = live ? 'หอพักจากทุกมหาวิทยาลัย' : 'ลองสำรวจหอพักตัวอย่างจากทุกมหาวิทยาลัย'
+        hydrateImages(grid)
+        document.getElementById('view-all').href = searchPath(recommendationValues)
         app.catalogMap.renderUniversityMap(university)
         document.getElementById('header-university').textContent = university?.shortName || 'ค้นหาหอใกล้มหาวิทยาลัย'
 

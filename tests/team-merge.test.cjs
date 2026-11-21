@@ -134,6 +134,7 @@ test('eligible members can submit from the protected form after validation', asy
   const page = await writePage({ mapped: true })
   assert.equal(page.form.hidden, false)
   assert.equal(page.submit.disabled, false)
+  assert.equal(page.feedback.textContent, '')
   page.fields.consent = ''
   await page.form.submit({ preventDefault() {} })
   assert.deepEqual(page.writes, [])

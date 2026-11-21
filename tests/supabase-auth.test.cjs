@@ -7,7 +7,7 @@ const vm = require('node:vm')
 function load({
   forms = [], userResult = { data: { user: null }, error: null }, signIn, oauth, session = null,
   href = 'https://example.org/login.html', social = null, fetchSettings, database = {}, elements = {}, selects = [],
-  resetPasswordForEmail, updateUser, sessionError = null, configureClient
+  resetPasswordForEmail, updateUser, sessionError = null, configureClient, cropAvatar
 } = {}) {
   const sdk = { ...database, auth: {
     getUser: async () => userResult,
@@ -35,6 +35,7 @@ function load({
   const root = path.join(__dirname, '..')
   vm.runInContext(fs.readFileSync(path.join(root, 'member-data.js'), 'utf8'), ctx)
   vm.runInContext(fs.readFileSync(path.join(root, 'auth.js'), 'utf8').replace("if (typeof document === 'undefined') return", 'return'), ctx)
+  if (cropAvatar) ctx.Hornaidee.cropAvatar = cropAvatar
   const src = fs.readFileSync(path.join(root, 'supabase-auth.js'), 'utf8')
     .replace(/^import .*$/gm, '').replace(/\bexport /g, '')
   vm.runInContext(src, ctx)
@@ -288,7 +289,7 @@ test('Edit Profile binds account fields and keeps photo feedback separate from s
   const submit = { dataset: {}, disabled: true, textContent: 'บันทึกการเปลี่ยนแปลง' }
   const avatar = { textContent: '—', innerHTML: '' }
   const upload = { addEventListener(type, handler) { this[type] = handler }, click() { this.clicked = true } }
-  const uploadButton = { disabled: true, addEventListener(type, handler) { this[type] = handler } }
+  const uploadButton = { disabled: true, addEventListener(type, handler) { this[type] = handler }, focus() {} }
   const form = {
     dataset: { auth: 'profile' },
     get values() { return Object.fromEntries(Object.entries(fields).map(([name, input]) => [name, input.value])) },
@@ -301,10 +302,17 @@ test('Edit Profile binds account fields and keeps photo feedback separate from s
     addEventListener(type, handler) { this[type] = handler },
   }
   const updates = []
+  const original = { type: 'image/jpeg', size: 20 }
+  const cropped = { type: 'image/jpeg', size: 5 }
+  let confirmCrop = false
   let finishUpload
   load({
     href: 'https://example.org/edit-profile.html',
     forms: [form], selects: [fields.university], userResult: { data: { user }, error: null },
+    cropAvatar: async file => {
+      assert.equal(file, original)
+      return confirmCrop ? cropped : null
+    },
     elements: {
       'form[data-auth="profile"]': form, '#profile-avatar': avatar, '#avatar-file': upload,
       '[data-upload-avatar]': uploadButton, '#edit-profile-photo': { querySelector: () => photoStatus },
@@ -328,7 +336,7 @@ test('Edit Profile binds account fields and keeps photo feedback separate from s
         return {
           upload: (key, file) => {
             assert.match(key, /^editor\/avatar-\d+\.jpg$/)
-            assert.equal(file.type, 'image/jpeg')
+            assert.equal(file, cropped)
             return new Promise(resolve => { finishUpload = resolve })
           },
           getPublicUrl: () => ({ data: { publicUrl: 'https://example.org/avatar.jpg' } }),
@@ -361,7 +369,12 @@ test('Edit Profile binds account fields and keeps photo feedback separate from s
   await upload.change()
   assert.equal(photoStatus.dataset.state, 'error')
   assert.equal(avatar.innerHTML, '')
-  upload.files = [{ type: 'image/jpeg', size: 1 }]
+  upload.files = [original]
+  await upload.change()
+  assert.equal(finishUpload, undefined)
+  assert.equal(uploadButton.disabled, false)
+  assert.equal(updates.length, 1)
+  confirmCrop = true
   const pending = upload.change()
   assert.equal(uploadButton.disabled, true)
   await new Promise(resolve => setImmediate(resolve))

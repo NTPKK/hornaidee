@@ -44,6 +44,9 @@
 .recommended-section { padding-block: 48px; }
 /* Cards use document flow rather than coordinates, so long Thai text wraps. */
 .cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; }
+@media (min-width: 651px) {
+  #recommended[data-count="2"] { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
 .card { display: flex; flex-direction: column; min-width: 0; overflow: hidden; background: #fff; border: 1px solid var(--border); border-radius: 16px; transition: border-color .16s, box-shadow .16s; }
 .card:hover { border-color: #a6bdc7; box-shadow: var(--shadow-card); }
 .card-image-link { display: block; flex-shrink: 0; height: 180px; overflow: hidden; }

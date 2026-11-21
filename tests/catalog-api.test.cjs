@@ -146,14 +146,18 @@ test('restores favorite state on page load without creating a write', async () =
   assert.equal(b.attrs['aria-pressed'], 'true')
   assert.equal(b.disabled, false)
 })
-async function renderLiveDetails(dorm, hostname = '', localListings = []) {
+async function renderLiveCatalog({ page, search, dorms, hostname, localListings = [], universities }) {
   const nodes = {}
-  const element = () => ({ innerHTML: '', textContent: '', setAttribute() {}, removeAttribute() {}, prepend() {}, addEventListener() {} })
+  const element = () => ({
+    innerHTML: '', textContent: '', dataset: {}, nextElementSibling: {},
+    getAttribute: () => null, setAttribute() {}, removeAttribute() {}, prepend() {}, addEventListener() {}, querySelectorAll: () => [],
+  })
+  nodes['home-search'] = { ...element(), elements: { university: { ...element(), value: 'u' }, q: {} } }
   const document = {
-    body: { dataset: { page: 'dorm' } },
+    body: { dataset: { page } },
     createElement: element,
     getElementById: id => nodes[id] ||= element(),
-    querySelector: () => null,
+    querySelector: selector => selector === '.stats' ? element() : null,
     querySelectorAll: () => [],
     addEventListener() {},
   }
@@ -162,9 +166,9 @@ async function renderLiveDetails(dorm, hostname = '', localListings = []) {
     assert.equal(url, 'outputs/rental-photos/reviewed-local-previews.js')
     return { ok: true, json: async () => localListings }
   }
-  const sandbox = { URL, URLSearchParams, AbortSignal, fetch: fetchPreview, location: { search: '?id=real&university=u', hostname }, Hornaidee: {
+  const sandbox = { URL, URLSearchParams, AbortSignal, fetch: fetchPreview, location: { search, hostname }, Hornaidee: {
     dorms: [], universities: [], amenityNames: {}, integrations: {}, catalogConfig: { mode: 'supabase' },
-    catalogApi: { ...app().catalogApi, createReader: () => ({ load: async () => ({ dorms: [dorm], universities: [{ id: 'u', name: 'U', shortName: 'U' }], amenityNames: { wifi: '<Wi-Fi>' } }) }) },
+    catalogApi: { ...app().catalogApi, createReader: () => ({ load: async () => ({ dorms, universities, amenityNames: { wifi: '<Wi-Fi>' } }) }) },
   } }
   vm.createContext(sandbox)
   vm.runInContext(fs.readFileSync(path.join(__dirname, '..', 'script.js'), 'utf8'), sandbox)
@@ -172,9 +176,47 @@ async function renderLiveDetails(dorm, hostname = '', localListings = []) {
   for (const file of ['catalog-map.js', 'catalog.js']) {
     vm.runInContext(fs.readFileSync(path.join(__dirname, '..', file), 'utf8'), sandbox)
   }
-  await new Promise(resolve => setImmediate(resolve))
+  await sandbox.Hornaidee.catalogReady
+  return nodes
+}
+async function renderLiveDetails(dorm, hostname = '', localListings = []) {
+  const nodes = await renderLiveCatalog({
+    page: 'dorm', search: '?id=real&university=u', dorms: [dorm], hostname, localListings,
+    universities: [{ id: 'u', name: 'U', shortName: 'U' }],
+  })
   return nodes['dorm-details'].innerHTML
 }
+
+test('home chooses displayable photos, with an accurately labeled cross-campus fallback', async () => {
+  const base = { type: 'dorm', min: null, max: null, amenities: [], reviews: [] }
+  const withoutPhoto = { ...base, id: 'a', name: 'No photo', distances: { u: 0.1 }, images: [] }
+  const previewOnly = { ...base, id: 'b', name: 'Local photo', distances: { u: 0.2 }, images: [],
+    sourceMetadata: { photos: [{ local_preview_path: 'outputs/rental-photos/preview.jpg', reuse_status: 'not_verified', watermark_review: 'not_visible' }] },
+  }
+  const stored = { ...base, id: 'c', name: 'Stored photo', distances: { v: 0.5 },
+    images: [{ storage_path: 'real/front.jpg', alt_text: 'Exterior' }],
+  }
+  const catalog = { page: 'home', search: '?university=u', dorms: [withoutPhoto, previewOnly, stored],
+    universities: [{ id: 'u', name: 'Campus U', shortName: 'U' }, { id: 'v', name: 'Campus V', shortName: 'V' }],
+  }
+  const hosted = await renderLiveCatalog({ ...catalog, hostname: 'example.com' })
+  assert.match(hosted.recommended.innerHTML, /data-image-path="real\/front.jpg"/)
+  assert.match(hosted.recommended.innerHTML, /0.5 กม\. จาก V/)
+  assert.doesNotMatch(hosted.recommended.innerHTML, /No photo|Local photo|data-source-preview/)
+  assert.equal(hosted['recommended-description'].textContent, 'ที่พักที่มีรูปจากมหาวิทยาลัยอื่น')
+  assert.equal(hosted['view-all'].href, 'search.html')
+  assert.equal(hosted['header-university'].textContent, 'U')
+
+  const local = await renderLiveCatalog({ ...catalog, hostname: 'localhost' })
+  assert.match(local.recommended.innerHTML, /data-source-preview/)
+  assert.doesNotMatch(local.recommended.innerHTML, /Stored photo|No photo/)
+  assert.equal(local['view-all'].href, 'search.html?university=u')
+
+  const noPublishedPhotos = await renderLiveCatalog({ ...catalog, dorms: [withoutPhoto, previewOnly], hostname: 'example.com' })
+  assert.match(noPublishedPhotos.recommended.innerHTML, /No photo/)
+  assert.doesNotMatch(noPublishedPhotos.recommended.innerHTML, /data-source-preview/)
+  assert.equal(noPublishedPhotos['view-all'].href, 'search.html?university=u')
+})
 test('listing details keep price ranges and localhost-only photos without source notes', async () => {
   const dorm = {id:'real',name:'Project',type:'condo',address:'District',description:'Description',min:11000,max:12000,distances:{u:0.8},amenities:[],images:[],reviews:[],sourceMetadata:{
     source_type:'rental_listing',source_url:'https://propertyhub.in.th/projects/example',price_scope:'observed_listing_range',checked_at:'2026-11-18',

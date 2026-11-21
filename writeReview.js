@@ -56,8 +56,8 @@
     }
     document.querySelector('.dorm-summary h2').textContent = dorm.name;
     document.querySelector('.dorm-summary').hidden = false;
+    feedback.textContent = '';
     form.append(feedback);
-    feedback.textContent = 'รีวิวจะเผยแพร่ในชื่อบัญชีที่คุณเข้าสู่ระบบ';
     form.hidden = false;
     submit.disabled = false;
   } catch (_) {
