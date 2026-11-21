@@ -63,6 +63,7 @@
     avatar.textContent = profile.display_name.slice(0, 2)
     if (profile.avatar_url) {
       const img = document.createElement('img')
+      img.referrerPolicy = 'no-referrer'
       img.src = profile.avatar_url
       img.alt = 'รูปโปรไฟล์ของคุณ'
       avatar.replaceChildren(img)

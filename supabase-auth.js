@@ -151,7 +151,7 @@ async function renderHeaderAuth() {
       avatar.setAttribute('aria-label', 'โปรไฟล์ของคุณ')
       avatar.title = 'ดูโปรไฟล์ของคุณ'
       avatar.innerHTML = profile?.avatar_url
-        ? `<img src="${escapeHtml(profile.avatar_url)}" alt="" width="40" height="40">`
+        ? `<img src="${escapeHtml(profile.avatar_url)}" alt="" width="40" height="40" referrerpolicy="no-referrer">`
         : `<span aria-hidden="true">${escapeHtml(String(label).slice(0, 2))}</span>`
     }
     $('[data-register-link]', actions)?.remove()
@@ -277,7 +277,7 @@ async function completeOAuthLogin(group) {
   const returnTo = getReturnTo()
   const query = oauthCallback.searchParams
   const fragment = new URLSearchParams(oauthCallback.hash.slice(1))
-  const failed = [query, fragment].some(params => params.has('error') || params.has('error_code'))
+  const failed = [query, fragment].find(params => params.has('error') || params.has('error_code') || params.has('error_description'))
   if (!failed && (fragment.has('access_token') || query.has('code'))) {
     try {
       const { data, error } = await supabase.auth.getSession()
@@ -292,7 +292,14 @@ async function completeOAuthLogin(group) {
   const loginUrl = new URL('login.html', location.href)
   loginUrl.searchParams.set('returnTo', returnTo)
   history.replaceState(history.state, '', loginUrl)
-  showStatus(group, 'เข้าสู่ระบบผ่านบัญชีอื่นไม่สำเร็จหรือถูกยกเลิก กรุณาลองอีกครั้งหรือใช้อีเมล', 'error')
+  const reason = failed?.get('error_description') || ''
+  let message = 'เข้าสู่ระบบผ่านบัญชีอื่นไม่สำเร็จหรือถูกยกเลิก กรุณาลองอีกครั้งหรือใช้อีเมล'
+  if (/error getting user email/i.test(reason)) {
+    message = 'บัญชีนี้ไม่ได้ให้สิทธิ์เข้าถึงอีเมล กรุณาอนุญาตอีเมลหรือเลือกวิธีอื่น'
+  } else if (/database error saving new user/i.test(reason)) {
+    message = 'สร้างบัญชีไม่สำเร็จ กรุณาลองใหม่อีกครั้ง'
+  }
+  showStatus(group, message, 'error')
 }
 
 function initOAuthButtons() {
@@ -323,7 +330,9 @@ function initOAuthButtons() {
         const redirectTo = new URL('login.html', location.href)
         redirectTo.searchParams.set('oauth', '1')
         redirectTo.searchParams.set('returnTo', getReturnTo())
-        const { error } = await supabase.auth.signInWithOAuth({ provider, options: { redirectTo: redirectTo.href } })
+        const options = { redirectTo: redirectTo.href }
+        if (provider === 'google') options.queryParams = { prompt: 'select_account' }
+        const { error } = await supabase.auth.signInWithOAuth({ provider, options })
         if (error) throw error
       } catch {
         showStatus(group, `เริ่มเข้าสู่ระบบด้วย ${name} ไม่สำเร็จ กรุณาลองอีกครั้งหรือใช้อีเมล`, 'error')
@@ -393,7 +402,7 @@ async function initProfilePage() {
     if (email) email.value = user.email || ''
     if (avatar) {
       avatar.textContent = profile.display_name?.slice(0, 2) || '—'
-      if (profile.avatar_url) avatar.innerHTML = `<img src="${escapeHtml(profile.avatar_url)}" alt="รูปโปรไฟล์" class="profile-avatar-image">`
+      if (profile.avatar_url) avatar.innerHTML = `<img src="${escapeHtml(profile.avatar_url)}" alt="รูปโปรไฟล์" class="profile-avatar-image" referrerpolicy="no-referrer">`
     }
   } catch (error) { showStatus(form, thaiError(error), 'error'); throw error }
   const upload = $('#avatar-file')

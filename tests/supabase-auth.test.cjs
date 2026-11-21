@@ -214,11 +214,12 @@ test('both account pages start Google and Facebook OAuth with a safe return dest
     assert.equal(social.feedback.hidden, true)
   }
   assert.deepEqual(calls.map(call => call.provider), ['google', 'facebook', 'google', 'facebook'])
-  for (const { options } of calls) {
+  for (const { provider, options } of calls) {
     const callback = new URL(options.redirectTo)
     assert.equal(callback.origin + callback.pathname, 'https://example.org/login.html')
     assert.equal(callback.searchParams.get('oauth'), '1')
     assert.equal(callback.searchParams.get('returnTo'), 'dorm.html?id=test#reviews')
+    assert.equal(options.queryParams?.prompt, provider === 'google' ? 'select_account' : undefined)
   }
 })
 
@@ -260,6 +261,14 @@ test('OAuth callback redirects a restored session and keeps cancelled sign-in on
   assert.equal(cancelled.location.redirect, undefined)
   assert.equal(cancelled.history.cleanedUrl.href, 'https://example.org/login.html?returnTo=index.html')
   assert.equal(social.feedback.dataset.state, 'error')
+
+  const noEmail = socialGroup('login')
+  const denied = load({
+    href: 'https://example.org/login.html?oauth=1#error_description=Error+getting+user+email',
+    social: noEmail, session,
+  })
+  assert.equal(denied.location.redirect, undefined)
+  assert.match(noEmail.feedback.textContent, /สิทธิ์เข้าถึงอีเมล/)
 
   const email = load({
     href: 'https://example.org/login.html?returnTo=profile.html#access_token=test&type=signup',

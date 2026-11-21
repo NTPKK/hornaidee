@@ -94,7 +94,7 @@ test('review migration drops only rental review gates and the schema retains own
     assert.match(schema, new RegExp('create policy reviews_' + action + '_own'))
   }
   const favorite = /create policy favorites_rental_listing_insert[^;]+;/
-  assert.equal(schema.match(favorite)?.[0], migration.match(favorite)?.[0])
+  assert.equal(schema.match(favorite)?.[0].replace(/\r\n/g, '\n'), migration.match(favorite)?.[0].replace(/\r\n/g, '\n'))
   assert.ok(schema.match(favorite))
   assert.doesNotMatch(reviewMigration, /public\.favorites|disable row level security/)
 })
