@@ -1,4 +1,3 @@
-
 * {
   box-sizing: border-box;
 }
@@ -194,7 +193,7 @@ nav a[aria-current="page"] {
 .dormDetail li + li::before {
   content: "›";
   margin-right: 6px;
-   color: #5E7188;
+  color: #5E7188;
 }
 
 .card-header {
@@ -217,34 +216,16 @@ nav a[aria-current="page"] {
 /* --- Dorm summary -------------------------------------------------------- */
 .dorm-summary {
   display: flex;
-  align-items: center;
-  gap: 14px;
+  flex-direction: column;
+  justify-content: center;
+  gap: 4px;
   margin-bottom: 22px;
-  padding: 10px 12px;
+  padding: 12px 14px;
   border: 1px solid #D7E3F2;
   border-radius: 11px;
 }
 
-.dorm-thumb {
-  display: flex;
-  flex-shrink: 0;
-  align-items: center;
-  justify-content: center;
-  width: 77px;
-  height: 62px;
-  border: 1px solid #D7E3F2;
-  border-radius: 8px;
-  color: #6A7C92;
-  font-size: 10px;
-  /* ภาพอาคารจำลองด้วย CSS: เสา 2 ต้น + ประตูกลาง บนพื้นไล่สี */
-  background:
-    linear-gradient(#CDDEF4, #CDDEF4) 12px 100% / 4px 16px no-repeat,
-    linear-gradient(#9FBBE0, #9FBBE0) 50% 100% / 12px 16px no-repeat,
-    linear-gradient(#CDDEF4, #CDDEF4) calc(100% - 12px) 100% / 4px 16px no-repeat,
-    linear-gradient(180deg, #F1F6FC, #D7E3F2);
-}
-
-.dorm-summary h2 {
+.dorm-summary strong {
   color: #16345A;
   font-size: 14px;
   font-weight: 700;
@@ -253,7 +234,7 @@ nav a[aria-current="page"] {
 
 .dorm-summary p {
   color: #5E7188;
-  font-size: 11px;
+  font-size: 12px;
 }
 
 /* --- Form ---------------------------------------------------------------- */
@@ -327,14 +308,13 @@ nav a[aria-current="page"] {
 .star-rating {
   position: relative;
   display: flex;
-  flex-direction: row-reverse;   /* DOM: 5 → 1, แสดงผล: 1 → 5 */
+  flex-direction: row-reverse;
   justify-content: flex-end;
   gap: 10px;
   margin-top: 6px;
   margin-left: 2px;
 }
 
-/* ซ่อนวงกลม radio แต่ยังโฟกัสด้วยคีย์บอร์ดและ screen reader ได้ */
 .star-rating input {
   position: absolute;
   width: 1px;
@@ -369,6 +349,13 @@ nav a[aria-current="page"] {
   align-items: center;
   gap: 10px;
   font-size: 12px;
+}
+
+.consent label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
 }
 
 .consent input {

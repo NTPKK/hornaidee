@@ -2,13 +2,14 @@
    Profile Page
    ========================================================================== */
 
-/* --- Design Tokens ------------------------------------------------------- */
-
-/* --- Base ---------------------------------------------------------------- */
 body {
+  margin: 0;
   background-color: #FFFFFF;
   color: #16345A;
+  font-family: "Sarabun", "Noto Sans Thai", system-ui, sans-serif;
 }
+
+a { color: inherit; }
 
 .profile-page-container {
   display: flex;
@@ -34,7 +35,8 @@ body {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 16px 40px;
+  min-height: 64px;
+  padding: 0 40px;
   background-color: #FFFFFF;
   border-bottom: 1px solid #D7E3F2;
 }
@@ -42,13 +44,15 @@ body {
 .navbar-left {
   display: flex;
   align-items: center;
-  gap: 40px;
+  align-self: stretch;
+  gap: 48px;
 }
 
 .navbar-right {
   display: flex;
   align-items: center;
-  gap: 16px;
+  gap: 12px;
+  min-width: 0;
 }
 
 .logo {
@@ -78,11 +82,16 @@ body {
 
 .nav-links {
   display: flex;
+  align-self: stretch;
   gap: 24px;
 }
 
 .nav-links a {
-  color: #5E7188;
+  display: flex;
+  align-items: center;
+  margin-bottom: -1px;
+  border-bottom: 2px solid transparent;
+  color: #16345A;
   font-size: 15px;
   font-weight: 500;
   text-decoration: none;
@@ -90,18 +99,25 @@ body {
 
 .nav-links a:hover,
 .nav-links a.active {
-  color: #16345A;
+  border-bottom-color: #2367D1;
+  color: #2367D1;
 }
 
 .location-badge {
   display: flex;
+  flex: 0 1 240px;
   align-items: center;
   gap: 6px;
+  min-width: 0;
   padding: 8px 16px;
-  background-color: #EAF4FF;
+  overflow: hidden;
+  background-color: #FFFFFF;
+  border: 1px solid #CDDEF4;
   border-radius: 20px;
-  color: #5E7188;
+  color: #3D5876;
   font-size: 13px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 
 .pin-icon {
@@ -110,23 +126,38 @@ body {
 }
 
 .login-link {
-  color: #16345A;
+  flex-shrink: 0;
+  color: #2367D1;
   font-size: 15px;
   font-weight: 600;
   text-decoration: none;
+  white-space: nowrap;
 }
 
 .user-avatar {
   display: flex;
+  flex-shrink: 0;
   align-items: center;
   justify-content: center;
   width: 36px;
   height: 36px;
-  background-color: #D7E3F2;
-  color: #3D5876;
+  background-color: #FFF0AC;
   border-radius: 50%;
+  box-shadow: 0 0 0 2px #FFFFFF, 0 0 0 3px #CDDEF4;
+  color: #2367D1;
   font-size: 14px;
   font-weight: 600;
+}
+
+.user-avatar a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  color: inherit;
+  text-decoration: none;
 }
 
 /* --- Cover --------------------------------------------------------------- */
@@ -172,7 +203,7 @@ body {
   border: 4px solid #FFFFFF;
   border-radius: 50%;
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
-  color: #3D5876;
+  color: #2367D1;
   font-size: 32px;
   font-weight: 700;
 }
@@ -204,19 +235,23 @@ body {
 }
 
 .edit-profile-btn {
+  display: inline-block;
   padding: 8px 16px;
   background-color: #FFFFFF;
   border: 1px solid #CDDEF4;
   border-radius: 20px;
-  color: #3D5876;
+  color: #16345A;
   font-size: 13px;
   font-weight: 600;
+  text-decoration: none;
   white-space: nowrap;
   cursor: pointer;
 }
 
 .edit-profile-btn:hover {
   background-color: #F4F8FD;
+  border-color: #2367D1;
+  color: #2367D1;
 }
 
 /* --- Stats & Tabs -------------------------------------------------------- */
@@ -300,12 +335,14 @@ body {
 }
 
 .section-header h2 {
+  margin-top: 0;
+  margin-bottom: 0;
   color: #16345A;
   font-size: 18px;
 }
 
 .view-all-link {
-  color: #3D5876;
+  color: #2367D1;
   font-size: 14px;
   text-decoration: none;
 }
@@ -329,10 +366,18 @@ body {
 }
 
 .review-card h3 {
+  margin-top: 0;
   min-height: 20px;
   margin-bottom: 12px;
   color: #16345A;
   font-size: 16px;
+}
+
+.review-subtitle {
+  margin: 0 0 8px;
+  color: #3D5876;
+  font-size: 14px;
+  font-weight: 600;
 }
 
 .rating-stars {
@@ -348,6 +393,10 @@ body {
 
 .star-icon.active {
   fill: #2367D1;
+}
+
+.star-icon:not(.active) {
+  stroke: #2367D1;
 }
 
 .review-text {
@@ -379,6 +428,7 @@ body {
 }
 
 .sidebar-card h3 {
+  margin-top: 0;
   margin-bottom: 16px;
   color: #16345A;
   font-size: 15px;
@@ -411,6 +461,11 @@ body {
   font-size: 10px;
 }
 
+.dorm-meta {
+  flex: 1;
+  min-width: 0;
+}
+
 .dorm-meta h4 {
   min-height: 16px;
   margin-bottom: 4px;
@@ -426,7 +481,7 @@ body {
 
 .sidebar-link {
   display: inline-block;
-  color: #3D5876;
+  color: #2367D1;
   font-size: 13px;
   text-decoration: underline;
 }
@@ -464,101 +519,10 @@ body {
   text-decoration: underline;
 }
 
-/* ==========================================================================
-   ปรับให้เข้ากับโทนฟ้าของหน้าอื่น (ไม่ใช้ตัวแปร)
-   ========================================================================== */
-body {
-  margin: 0;
-  background-color: #FFFFFF;
-  color: #16345A;
-  font-family: "Sarabun", "Noto Sans Thai", system-ui, sans-serif;
-}
-
-a { color: inherit; }
-
-/* Navbar */
-.navbar {
-  min-height: 64px;
-  padding: 0 40px;
-  border-bottom: 1px solid #D7E3F2;
-}
-.navbar-left { align-self: stretch; gap: 48px; }
-.navbar-right { gap: 12px; min-width: 0; }
-
-.logo-icon { background-color: #2367D1; }
-.logo-text { color: #16345A; }
-
-.nav-links { align-self: stretch; }
-.nav-links a {
-  display: flex;
-  align-items: center;
-  margin-bottom: -1px;
-  border-bottom: 2px solid transparent;
-  color: #16345A;
-}
-.nav-links a:hover { color: #2367D1; }
-.nav-links a.active {
-  border-bottom-color: #2367D1;
-  color: #2367D1;
-}
-
-.location-badge {
-  flex: 0 1 240px;
-  min-width: 0;
-  overflow: hidden;
-  background-color: #FFFFFF;
-  border: 1px solid #CDDEF4;
-  color: #3D5876;
-  text-overflow: ellipsis;
-  white-space: nowrap;
-}
-.login-link { flex-shrink: 0; color: #2367D1; white-space: nowrap; }
-
-.user-avatar {
-  flex-shrink: 0;
-  background-color: #FFF0AC;
-  box-shadow: 0 0 0 2px #FFFFFF, 0 0 0 3px #CDDEF4;
-  color: #2367D1;
-}
-.user-avatar a {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 100%;
-  height: 100%;
-  border-radius: 50%;
-  color: inherit;
-  text-decoration: none;
-}
-
-/* ภาพโปรไฟล์ใหญ่ */
-.user-avatar-large { color: #2367D1; }
-
-/* ปุ่มแก้ไขโปรไฟล์ (ใช้ได้ทั้ง <button> และ <a>) */
-.edit-profile-btn {
-  display: inline-block;
-  color: #16345A;
-  text-decoration: none;
-}
-.edit-profile-btn:hover { border-color: #2367D1; color: #2367D1; }
-
-/* Tabs / ดาว / ลิงก์ */
-.tab-item.active { color: #16345A; }
-.star-icon:not(.active) { stroke: #2367D1; }
-.view-all-link,
-.sidebar-link { color: #2367D1; }
-.change-link { color: #5E7188; }
-
-/* แก้ skeleton ของหอพักที่บันทึกไม่แสดง + ระยะหัวข้อ */
-.dorm-meta { flex: 1; min-width: 0; }
-.sidebar-card h3,
-.review-card h3,
-.section-header h2 { margin-top: 0; }
-.section-header h2 { margin-bottom: 0; }
-
 @media (max-width: 900px) {
   .nav-links { display: none; }
 }
+
 @media (max-width: 560px) {
   .location-badge { display: none; }
 }

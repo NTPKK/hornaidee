@@ -5,12 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>โปรไฟล์ | หอไหนดี</title>
   <link rel="stylesheet" href="profile.css">
-  <script src="profile.js"></script>
-  <script src="server.js"></script>
+  <script src="profile.js" defer></script>
 </head>
 <body>
   <div class="profile-page-container">
- 
+
     <!-- Navbar -->
     <header class="navbar">
       <div class="navbar-left">
@@ -19,62 +18,60 @@
           <span class="logo-text">หอไหนดี</span>
         </div>
         <nav class="nav-links">
-          <a href="#home">หน้าแรก</a>
-          <a href="#search">ค้นหาหอพัก</a>
+          <a href="index.html">หน้าแรก</a>
+          <a href="search.html">ค้นหาหอพัก</a>
           <a href="dormReview.html" class="active">รีวิว</a>
         </nav>
       </div>
- 
+
       <div class="navbar-right">
-        <div class="location-badge">
-          มหาวิทยาลัยเทคโนโลยีพระจอมเกล้าธนบุรี (บางมด)
-        </div>
-        <a href="#login" class="login-link">เข้าสู่ระบบ</a>
+        <div class="location-badge" id="header-university">กำลังโหลด...</div>
+        <a href="login.html" class="login-link">เข้าสู่ระบบ</a>
         <div class="user-avatar">
-          <a href="profile.html">อพ</a>
+          <a href="profile.html" id="header-avatar">อพ</a>
         </div>
       </div>
     </header>
- 
+
     <!-- Cover -->
     <div class="cover-area">
       <span class="cover-label">พื้นที่ภาพปก</span>
     </div>
- 
+
     <!-- User info -->
     <section class="user-info-section">
       <div class="user-info-container">
-        <div class="user-avatar-large">อพ</div>
+        <div class="user-avatar-large" id="profile-avatar-large">อพ</div>
         <div class="user-details-row">
           <div class="user-text">
-            <h1><span class="skeleton-text short"></span></h1>
-            <p class="user-meta"><span class="skeleton-text long"></span></p>
+            <h1 id="profile-name"><span class="skeleton-text short"></span></h1>
+            <p class="user-meta" id="profile-meta"><span class="skeleton-text long"></span></p>
           </div>
-          <button type="button" class="edit-profile-btn">แก้ไขโปรไฟล์</button>
+          <a href="edit-profile.html" class="edit-profile-btn" id="edit-profile-btn">แก้ไขโปรไฟล์</a>
         </div>
       </div>
     </section>
- 
+
     <!-- Stats & tabs -->
     <section class="stats-and-tabs-section">
       <div class="content-container">
         <div class="stats-row">
           <div class="stat-item">
-            <span class="stat-number">0</span>
+            <span class="stat-number" id="stat-reviews">0</span>
             <span class="stat-label">รีวิวที่เขียน</span>
           </div>
           <div class="stat-divider"></div>
           <div class="stat-item">
-            <span class="stat-number">0</span>
+            <span class="stat-number" id="stat-saved">0</span>
             <span class="stat-label">หอพักที่บันทึก</span>
           </div>
           <div class="stat-divider"></div>
           <div class="stat-item">
-            <span class="stat-number">0</span>
+            <span class="stat-number" id="stat-joined">-</span>
             <span class="stat-label">เข้าร่วมเมื่อ</span>
           </div>
         </div>
- 
+
         <nav class="profile-tabs">
           <a href="#my-reviews" class="tab-item active">รีวิวของฉัน</a>
           <a href="#saved-dorms" class="tab-item">หอพักที่บันทึก</a>
@@ -82,46 +79,41 @@
         </nav>
       </div>
     </section>
- 
+
     <!-- Main content -->
     <main class="main-content">
- 
+
       <!-- Recent reviews -->
-      <section class="reviews-list-section">
+      <section class="reviews-list-section" id="my-reviews">
         <div class="section-header">
           <h2>รีวิวล่าสุด</h2>
           <a href="#all-reviews" class="view-all-link">ดูทั้งหมด →</a>
         </div>
- 
-        <div class="review-cards-container">
- 
-          <!-- Review 1: 5 stars -->
+
+        <div class="review-cards-container" id="review-cards-container">
           <article class="review-card">
-            <p class="review-text"></p>
+            <p class="review-text"><span class="skeleton-text medium"></span></p>
           </article>
         </div>
       </section>
- 
+
       <!-- Sidebar -->
       <aside class="sidebar-section">
- 
-        <div class="sidebar-card">
+
+        <div class="sidebar-card" id="saved-dorms">
           <h3>หอพักที่บันทึกไว้</h3>
-          <div class="saved-dorms-list">
-          </div>
-          
+          <div class="saved-dorms-list" id="saved-dorms-list"></div>
           <a href="search.html" class="sidebar-link">ค้นหาหอพักเพิ่ม →</a>
         </div>
- 
+
         <div class="sidebar-card">
           <h3>มหาวิทยาลัยของฉัน</h3>
-          <p class="university-name">
-            <!-- ดึงมาจาก database -->
+          <p class="university-name" id="sidebar-university">กำลังโหลด...</p>
         </div>
- 
+
       </aside>
     </main>
- 
+
     <!-- Footer -->
     <footer class="footer">
       <div class="footer-left">
@@ -133,7 +125,7 @@
         <a href="#privacy">นโยบายความเป็นส่วนตัว</a>
       </div>
     </footer>
- 
+
   </div>
 </body>
 </html>

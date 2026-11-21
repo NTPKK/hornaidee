@@ -6,7 +6,6 @@
   <title>รีวิวหอพัก | หอไหนดี</title>
   <link rel="stylesheet" href="dormReview.css">
   <script src="dormReview.js" defer></script>
-  <script src="server.js" defer></script>
 </head>
 <body>
 
@@ -19,19 +18,17 @@
 
       <nav class="main-nav" aria-label="เมนูหลัก">
         <ul>
-          <li><a href="/">หน้าแรก</a></li>
-          <li><a href="/search">ค้นหาหอพัก</a></li>
-          <li><a href="/reviews" aria-current="page">รีวิว</a></li>
+          <li><a href="index.html">หน้าแรก</a></li>
+          <li><a href="search.html">ค้นหาหอพัก</a></li>
+          <li><a href="dormReview.html" aria-current="page">รีวิว</a></li>
         </ul>
       </nav>
     </div>
 
     <div class="header-right">
-      <p class="university">
-        <!--ดึงข้อมุลมาาจาาก database-->
-      </p>
-      <a href="/login" class="login-link">เข้าสู่ระบบ</a>
-      <a href="profile.html" class="user-avatar">อพ</a>
+      <p class="university" id="header-university">กำลังโหลดข้อมูล...</p>
+      <a href="login.html" class="login-link">เข้าสู่ระบบ</a>
+      <a href="profile.html" class="user-avatar" id="header-avatar">อพ</a>
     </div>
   </header>
 
@@ -70,7 +67,6 @@
         </header>
 
         <ol class="review-list" id="review-list"></ol>
-        <!-- ใส่รีวิวตรงนี้ -->
       </section>
     </section>
 
