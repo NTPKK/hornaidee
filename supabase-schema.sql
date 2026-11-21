@@ -18,17 +18,21 @@ drop policy if exists "Users can insert their own profile" on public.profiles;
 create policy "Users can insert their own profile" on public.profiles for insert to authenticated with check (auth.uid() = id);
 drop policy if exists "Users can update their own profile" on public.profiles;
 create policy "Users can update their own profile" on public.profiles for update to authenticated using (auth.uid() = id) with check (auth.uid() = id);
-
 create or replace function public.handle_new_user()
 returns trigger language plpgsql security definer set search_path = '' as $$
+declare
+  meta jsonb := coalesce(new.raw_user_meta_data, '{}'::jsonb);
 begin
-  insert into public.profiles (id, username, display_name, university, status)
+  -- รองรับทั้งสมัครด้วยอีเมล (username/display_name จากฟอร์ม)
+  -- และ Google/Facebook (full_name/name/picture จาก provider)
+  insert into public.profiles (id, username, display_name, university, status, avatar_url)
   values (
     new.id,
-    coalesce(nullif(new.raw_user_meta_data ->> 'username', ''), 'user_' || substr(new.id::text, 1, 12)),
-    coalesce(nullif(new.raw_user_meta_data ->> 'display_name', ''), 'สมาชิกใหม่'),
-    nullif(new.raw_user_meta_data ->> 'university', ''),
-    case when new.raw_user_meta_data ->> 'status' = 'general' then 'general' else 'student' end
+    coalesce(nullif(meta ->> 'username', ''), 'user_' || substr(replace(new.id::text, '-', ''), 1, 12)),
+    left(coalesce(nullif(meta ->> 'display_name', ''), nullif(meta ->> 'full_name', ''), nullif(meta ->> 'name', ''), 'สมาชิกใหม่'), 80),
+    nullif(meta ->> 'university', ''),
+    case when meta ->> 'status' = 'general' then 'general' else 'student' end,
+    coalesce(nullif(meta ->> 'avatar_url', ''), nullif(meta ->> 'picture', ''))
   ) on conflict (id) do nothing;
   return new;
 end;
