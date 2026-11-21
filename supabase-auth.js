@@ -42,6 +42,10 @@ const thaiError = (error) => {
   if (/email not confirmed/i.test(message)) return 'กรุณายืนยันอีเมลก่อนเข้าสู่ระบบ'
   if (/user already registered/i.test(message)) return 'อีเมลนี้สมัครสมาชิกแล้ว กรุณาเข้าสู่ระบบ'
   if (/password should be at least/i.test(message)) return 'รหัสผ่านต้องมีอย่างน้อย 6 ตัวอักษร'
+  if (/provider is not enabled|unsupported provider/i.test(message)) return 'ยังไม่ได้เปิดใช้การเข้าสู่ระบบด้วยบริการนี้ใน Supabase'
+  if (/access_denied|user denied|cancel/i.test(message)) return 'ยกเลิกการเข้าสู่ระบบ'
+  if (/error getting user email/i.test(message)) return 'บัญชีนี้ไม่ได้ให้สิทธิ์เข้าถึงอีเมล กรุณาอนุญาตอีเมลหรือใช้บริการอื่น'
+  if (/database error saving new user/i.test(message)) return 'สร้างบัญชีไม่สำเร็จ กรุณาลองใหม่อีกครั้ง'
   if (/duplicate key|unique constraint/i.test(message)) return 'ชื่อผู้ใช้นี้ถูกใช้แล้ว กรุณาเลือกชื่ออื่น'
   return message
 }
@@ -67,6 +71,21 @@ export async function signOut(options = {}) {
   const { error } = await supabase.auth.signOut()
   if (error) throw error
   location.href = options.redirectTo || 'index.html'
+}
+
+// เข้าสู่ระบบ/สมัครสมาชิกด้วย Google หรือ Facebook (บัญชีใหม่จะถูกสร้างอัตโนมัติ)
+export async function signInWithProvider(provider) {
+  if (!['google', 'facebook'].includes(provider)) throw new Error('ไม่รองรับบริการนี้')
+  const redirectTo = new URL('login.html', location.href)
+  redirectTo.searchParams.set('returnTo', getReturnTo())
+  const { error } = await supabase.auth.signInWithOAuth({
+    provider,
+    options: {
+      redirectTo: redirectTo.href,
+      queryParams: provider === 'google' ? { prompt: 'select_account' } : undefined
+    }
+  })
+  if (error) throw error
 }
 
 export async function getProfile(userId) {
@@ -112,7 +131,7 @@ export async function uploadAvatar(file) {
   return data.publicUrl
 }
 
-window.HornaideeAuth = Object.freeze({ supabase, getCurrentUser, requireAuth, signOut, getProfile, updateProfile, uploadAvatar })
+window.HornaideeAuth = Object.freeze({ supabase, getCurrentUser, requireAuth, signOut, signInWithProvider, getProfile, updateProfile, uploadAvatar })
 
 async function renderHeaderAuth() {
   const actions = $('.header-actions')
@@ -131,7 +150,7 @@ async function renderHeaderAuth() {
       avatar.setAttribute('aria-label', 'โปรไฟล์ของคุณ')
       avatar.title = 'ดูโปรไฟล์ของคุณ'
       avatar.innerHTML = profile?.avatar_url
-        ? `<img src="${escapeHtml(profile.avatar_url)}" alt="" width="40" height="40">`
+        ? `<img src="${escapeHtml(profile.avatar_url)}" alt="" width="40" height="40" referrerpolicy="no-referrer">`
         : `<span aria-hidden="true">${escapeHtml(String(label).slice(0, 2))}</span>`
     }
     $('[data-register-link]', actions)?.remove()
@@ -236,7 +255,7 @@ async function initProfilePage() {
     const email = $('[name="email"]', form)
     if (email) email.value = user.email || ''
     const avatar = $('#profile-avatar')
-    if (avatar && profile?.avatar_url) avatar.innerHTML = `<img src="${escapeHtml(profile.avatar_url)}" alt="รูปโปรไฟล์" class="profile-avatar-image">`
+    if (avatar && profile?.avatar_url) avatar.innerHTML = `<img src="${escapeHtml(profile.avatar_url)}" alt="รูปโปรไฟล์" class="profile-avatar-image" referrerpolicy="no-referrer">`
   } catch (error) { showStatus(form, thaiError(error), 'error') }
   const upload = $('#avatar-file')
   upload?.addEventListener('change', async () => {
@@ -256,8 +275,35 @@ document.addEventListener('click', async event => {
   try { await signOut() } catch (error) { button.disabled = false; alert(thaiError(error)) }
 })
 
+// ปุ่ม Google / Facebook (ใส่ data-oauth="google" หรือ "facebook" ที่ปุ่มใน login.html / register.html)
+document.addEventListener('click', async event => {
+  const button = event.target.closest('[data-oauth]')
+  if (!button) return
+  const form = button.closest('form')
+  button.disabled = true
+  try { await signInWithProvider(button.dataset.oauth) }
+  catch (error) { button.disabled = false; if (form) showStatus(form, thaiError(error), 'error') }
+})
+
+// Supabase ส่ง error กลับมาทาง URL เมื่อ login ด้วย provider ไม่สำเร็จ (อยู่ใน ? หรือ #)
+function showOAuthErrorFromUrl() {
+  const params = new URLSearchParams(String(location.search || '') + '&' + String(location.hash || '').replace(/^#/, ''))
+  const message = params.get('error_description') || params.get('error')
+  const form = $('form[data-auth]')
+  if (message && form) showStatus(form, thaiError({ message: message.replace(/\+/g, ' ') }), 'error')
+}
+
 bindAuthForms()
 preserveReturnToLinks()
+showOAuthErrorFromUrl()
 renderHeaderAuth().catch(console.error)
 initProfilePage().catch(error => console.error(error))
-supabase.auth.onAuthStateChange(() => renderHeaderAuth().catch(console.error))
+supabase.auth.onAuthStateChange((event, session) => {
+  // กลับมาจาก Google/Facebook (หรือลิงก์ยืนยันอีเมล) แล้วมี session → ไปหน้าที่ผู้ใช้ตั้งใจจะเข้า
+  const page = document.body?.dataset?.page
+  if (session?.user && (page === 'login' || page === 'register') && (event === 'SIGNED_IN' || event === 'INITIAL_SESSION')) {
+    location.replace(getReturnTo())
+    return
+  }
+  renderHeaderAuth().catch(console.error)
+})
