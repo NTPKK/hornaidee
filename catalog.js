@@ -511,9 +511,8 @@
 
       function showPhoto() {
         const { picture, preview } = photos[index]
-        const credit = photoCredit(dorm, picture)
-        description.textContent = preview ? 'รูปจาก ' + preview.source_name + ' · ตัวอย่างสำหรับตรวจในเครื่อง' : 'รูปหอพักจากฐานข้อมูล'
-        if (credit) description.innerHTML = escape(authorizedPhoto(dorm, picture).caption) + ' · ' + credit
+        description.hidden = !preview
+        description.textContent = preview ? 'รูปจาก ' + preview.source_name + ' · ตัวอย่างสำหรับตรวจในเครื่อง' : ''
         frame.innerHTML = photoMarkup(dorm, picture, preview)
         setZoom(1)
         if (position) position.textContent = 'ภาพที่ ' + (index + 1) + ' จาก ' + photos.length
@@ -560,6 +559,7 @@
       dialog.addEventListener('click', onClick)
       dialog.addEventListener('close', () => {
         stopPan()
+        description.hidden = false
         dialog.removeEventListener('keydown', onKey)
         dialog.removeEventListener('pointerdown', onPointerDown)
         dialog.removeEventListener('click', onClick)
@@ -592,13 +592,13 @@
       const rating = '<div class="card-rating">' + ratingMarkup(dorm) + '</div>'
       const action = '<a class="button card-link' + (row ? ' primary' : '') + '" href="' + path + '">ดูรายละเอียด</a>'
       const { picture, preview } = galleryPhotos(dorm)[0] || {}
-      const credit = photoCredit(dorm, picture)
+      const credit = row ? photoCredit(dorm, picture) : ''
       const attribution = credit ? '<p class="muted">เครดิตภาพ ' + credit + '</p>' : ''
       const content = row
         ? '<div class="result-card-info">' + title + '<div class="result-card-meta">' + type + rating + '</div>' + distance +
           '<div class="card-amenities">' + dorm.amenities.slice(0, 3).map((id) => '<span class="tag">' + escape(amenityNames[id] || id) + '</span>').join('') + '</div>' + attribution + '</div>' +
           '<div class="result-card-footer">' + pricing + action + '</div>'
-        : type + title + distance + pricing + rating + attribution + action
+        : type + title + distance + pricing + rating + action
       return '<article class="card' + (row ? ' row' : '') + '">' +
         '<a class="card-image-link" aria-label="ดูรายละเอียด ' + escape(dorm.name) + '" href="' + path + '">' + photoMarkup(dorm, picture, preview) + '</a>' +
         '<div class="card-body">' + content + '</div></article>'
@@ -622,24 +622,23 @@
         const values = readFilters(new URLSearchParams({ university: form.elements.university.value }))
         const university = getUniversity(values.university)
         const nearby = filterDorms(dorms, values)
+        const allValues = { ...values, university: '' }
+        const all = university ? filterDorms(dorms, allValues) : nearby
         const hasPhoto = dorm => galleryPhotos(dorm).length > 0
-        let pictured = nearby.filter(hasPhoto)
-        let recommendationValues = values
-        if (university && !pictured.length) {
-          const allValues = { ...values, university: '' }
-          pictured = filterDorms(dorms, allValues).filter(hasPhoto)
-          if (pictured.length) recommendationValues = allValues
-        }
-        const recommendations = (pictured.length ? pictured : nearby).slice(0, 3)
+        const nearbyPhotos = nearby.filter(hasPhoto)
+        const pictured = nearbyPhotos.length || !university ? nearbyPhotos : all.filter(hasPhoto)
+        const recommendations = [...new Set([...pictured, ...nearby, ...all])].slice(0, 3)
+        const includesOtherCampus = recommendations.some(dorm => !nearby.includes(dorm))
         const grid = document.getElementById('recommended')
-        grid.dataset.count = recommendations.length
-        grid.innerHTML = recommendations.length ? recommendations.map(dorm => card(dorm, recommendationValues)).join('') : '<p>ยังไม่มีหอพักสำหรับมหาวิทยาลัยนี้</p>'
+        grid.innerHTML = recommendations.length
+          ? recommendations.map(dorm => card(dorm, nearby.includes(dorm) ? values : allValues)).join('')
+          : '<p>ยังไม่มีหอพักสำหรับมหาวิทยาลัยนี้</p>'
         const description = document.getElementById('recommended-description')
-        if (recommendationValues !== values) description.textContent = 'ที่พักที่มีรูปจากมหาวิทยาลัยอื่น'
-        else if (university) description.textContent = (live ? 'หอพักใกล้ ' : 'ข้อมูลตัวอย่างใกล้ ') + university.name
+        if (university && nearby.length) description.textContent = (live ? 'หอพักใกล้ ' : 'ข้อมูลตัวอย่างใกล้ ') + university.name + (includesOtherCampus ? ' และมหาวิทยาลัยอื่น' : '')
+        else if (includesOtherCampus) description.textContent = live ? 'หอพักจากมหาวิทยาลัยอื่น' : 'หอพักตัวอย่างจากมหาวิทยาลัยอื่น'
         else description.textContent = live ? 'หอพักจากทุกมหาวิทยาลัย' : 'ลองสำรวจหอพักตัวอย่างจากทุกมหาวิทยาลัย'
         hydrateImages(grid)
-        document.getElementById('view-all').href = searchPath(recommendationValues)
+        document.getElementById('view-all').href = searchPath(includesOtherCampus ? allValues : values)
         app.catalogMap.renderUniversityMap(university)
         document.getElementById('header-university').textContent = university?.shortName || 'ค้นหาหอใกล้มหาวิทยาลัย'
 
@@ -849,7 +848,12 @@
       const action = (name, label, classes = '') => '<button type="button" class="button ' + classes + '" data-action="' + name + '" data-dorm-id="' + escape(dorm.id) + '">' + label + '</button>'
       const photos = galleryPhotos(dorm)
       const visiblePhotos = photos.slice(0, 5)
-      const credits = [...new Set(visiblePhotos.map(({ picture }) => photoCredit(dorm, picture)).filter(Boolean))]
+      const credits = photos.map(({ picture }, index) => {
+        const credit = photoCredit(dorm, picture)
+        if (!credit) return ''
+        const caption = authorizedPhoto(dorm, picture).caption
+        return '<li>ภาพที่ ' + (index + 1) + (caption ? ' · ' + escape(caption) : '') + ' · ' + credit + '</li>'
+      }).join('')
       const extra = photos.length - visiblePhotos.length
       const gallery = visiblePhotos.length ? visiblePhotos.map(({ picture, preview }, index) => {
         const number = index + 1
@@ -864,7 +868,7 @@
         '<div class="detail-top"><div><h1 class="page-title">' + escape(dorm.name) + '</h1><p class="muted detail-meta">⌖ ' + escape(distanceLabel(dorm, filters.university)) + ' · ' + typeLabel(dorm) + '</p></div>' +
         '<div class="detail-actions">' + (dorm.isMappedPlace ? '' : action('favorite', '♡ บันทึก')) + action('write-review', 'เขียนรีวิว') + '</div></div>' +
         '<div class="gallery" data-count="' + visiblePhotos.length + '" role="group" aria-label="รูปประกอบหอพัก">' + gallery + '</div>' +
-        (credits.length ? '<p class="muted">เครดิตภาพ ' + credits.join(' | ') + '</p>' : '') +
+        (credits ? '<details class="photo-sources muted"><summary>แหล่งที่มาของรูป</summary><ul>' + credits + '</ul></details>' : '') +
         '<div class="detail-layout"><div class="detail-content">' +
         '<section class="detail-section"><h2>เกี่ยวกับหอพัก</h2><p class="muted body-copy">' + escape(dorm.description?.trim() || 'ยังไม่มีข้อมูลรายละเอียดหอพัก') + '</p><div class="detail-tags"><span class="tag">' + typeLabel(dorm) + '</span>' +
         (university ? '<span class="tag">ใกล้ ' + escape(university.shortName) + '</span>' : '') +

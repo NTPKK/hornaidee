@@ -195,22 +195,29 @@ test('home chooses displayable photos, with an accurately labeled cross-campus f
   }
   const stored = { ...base, id: 'c', name: 'Stored photo', distances: { v: 0.5 },
     images: [{ storage_path: 'real/front.jpg', alt_text: 'Exterior' }],
+    sourceMetadata: { authorized_photos: { 'real/front.jpg': { reuse_status: 'verified', credit: 'Photo contributor' } } },
   }
-  const catalog = { page: 'home', search: '?university=u', dorms: [withoutPhoto, previewOnly, stored],
+  const secondStored = { ...stored, id: 'd', name: 'Second stored photo' }
+  const catalog = { page: 'home', search: '?university=u', dorms: [withoutPhoto, previewOnly, stored, secondStored],
     universities: [{ id: 'u', name: 'Campus U', shortName: 'U' }, { id: 'v', name: 'Campus V', shortName: 'V' }],
   }
   const hosted = await renderLiveCatalog({ ...catalog, hostname: 'example.com' })
-  assert.match(hosted.recommended.innerHTML, /data-image-path="real\/front.jpg"/)
-  assert.match(hosted.recommended.innerHTML, /0.5 กม\. จาก V/)
-  assert.doesNotMatch(hosted.recommended.innerHTML, /No photo|Local photo|data-source-preview/)
-  assert.equal(hosted['recommended-description'].textContent, 'ที่พักที่มีรูปจากมหาวิทยาลัยอื่น')
+  const cards = hosted.recommended.innerHTML.match(/<article[^>]*>.*?<\/article>/g)
+  assert.equal(cards.length, 3)
+  assert.match(cards[0], /data-image-path="real\/front.jpg"/)
+  assert.match(cards[0], /0.5 กม\. จาก V/)
+  assert.match(cards[1], /Second stored photo/)
+  assert.match(cards[2], /ยังไม่มีรูปหอพัก/)
+  assert.match(cards[2], /id=a&amp;university=u/)
+  assert.doesNotMatch(hosted.recommended.innerHTML, /Local photo|data-source-preview|เครดิตภาพ|Photo contributor/)
+  assert.equal(hosted['recommended-description'].textContent, 'หอพักใกล้ Campus U และมหาวิทยาลัยอื่น')
   assert.equal(hosted['view-all'].href, 'search.html')
   assert.equal(hosted['header-university'].textContent, 'U')
 
   const local = await renderLiveCatalog({ ...catalog, hostname: 'localhost' })
   assert.match(local.recommended.innerHTML, /data-source-preview/)
-  assert.doesNotMatch(local.recommended.innerHTML, /Stored photo|No photo/)
-  assert.equal(local['view-all'].href, 'search.html?university=u')
+  assert.match(local.recommended.innerHTML, /Local photo.*No photo.*Stored photo/)
+  assert.doesNotMatch(local.recommended.innerHTML, /Second stored photo/)
 
   const noPublishedPhotos = await renderLiveCatalog({ ...catalog, dorms: [withoutPhoto, previewOnly], hostname: 'example.com' })
   assert.match(noPublishedPhotos.recommended.innerHTML, /No photo/)
@@ -275,15 +282,19 @@ test('licensed gallery photos show their attribution, keep watermarked frames, a
       'real/photo-1.jpg': { ...approval, credit: 'Unsafe link', source_url: 'javascript:alert(1)' },
       'real/photo-2.jpg': { ...approval, credit: 'Unreviewed', reuse_status: 'not_verified' },
       'real/photo-3.jpg': { ...approval, credit: 'Map contributor', source_url: 'https://www.mapillary.com/app/?pKey=123' },
+      'real/photo-14.jpg': { ...approval, credit: 'Viewer only photo' },
+      'real/photo-15.jpg': { ...approval, credit: 'Outside viewer' },
     } },
   }
   const html = await renderLiveDetails(dorm, 'example.org')
   assert.match(html, /data-image-path="real\/photo-0\.jpg" data-preserve-frame/)
   assert.match(html, /class="gallery-more" aria-hidden="true">\+10/)
+  assert.match(html, /<details class="photo-sources muted"><summary>แหล่งที่มาของรูป<\/summary>/)
   assert.match(html, /href="https:\/\/example\.org\/photo"[^>]*>Photo by &lt;Member&gt;/)
   assert.match(html, /href="https:\/\/creativecommons\.org\/licenses\/by\/4\.0\/"[^>]*>CC BY 4\.0/)
   assert.match(html, /href="https:\/\/www\.mapillary\.com\/app\/\?pKey=123"[^>]*>Map contributor <img[^>]*alt="Mapillary"/)
-  assert.doesNotMatch(html, /javascript:|Unreviewed/)
+  assert.match(html, /ภาพที่ 15[^<]*<a[^>]*>Viewer only photo/)
+  assert.doesNotMatch(html, /javascript:|Unreviewed|Outside viewer/)
 })
 test('live details render database fields, escape text and distinguish unavailable reviews from zero reviews', async () => {
   const dorm = { id: 'real', name: '<Real Dorm>', type: 'dorm', address: 'Database address', description: 'Description', min: 1200, max: 1500, distances: { u: 0.4 }, amenities: ['wifi'], images: [], reviews: [], reviewsAvailable: false }
