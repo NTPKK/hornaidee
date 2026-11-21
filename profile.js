@@ -75,7 +75,7 @@
       <div class="rating-stars" role="img" aria-label="${r.rating} จาก 5 ดาว">${'★'.repeat(r.rating)}${'☆'.repeat(5 - r.rating)}</div>
       <h3><a href="dormReview.html?id=${encodeURIComponent(r.dorm_id)}">${escape(r.dorm?.name || 'ดูหอพัก')}</a></h3>
       ${r.title ? `<h4>${escape(r.title)}</h4>` : ''}<p class="review-text">${escape(r.body)}</p>
-      <span class="review-date">${new Date(r.created_at).toLocaleDateString('th-TH')}</span></article>`).join('') || `
+      <time class="review-date" datetime="${escape(r.created_at)}">${new Date(r.created_at).toLocaleDateString('th-TH', { day: 'numeric', month: 'short', year: 'numeric' })}</time></article>`).join('') || `
       <div class="profile-empty profile-empty-review">
         <span class="profile-empty-icon" aria-hidden="true">
           <svg viewBox="0 0 24 24"><path d="M20 16a2 2 0 0 1-2 2H9l-5 3V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2zM8 9h8m-8 4h5"/></svg>

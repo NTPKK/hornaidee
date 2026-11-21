@@ -111,12 +111,19 @@ async function writePage({ mapped = false, signedIn = true } = {}) {
   }
   vm.createContext(sandbox)
   vm.runInContext(fs.readFileSync(path.join(root, 'catalog-api.js'), 'utf8'), sandbox)
-  sandbox.Hornaidee.catalogApi.createReader = () => ({ getReviewDorm: async selectedId => {
+  sandbox.Hornaidee.catalogApi.createReader = () => ({ getReviewDorm: async (selectedId, { includeSummary }) => {
     assert.equal(selectedId, id)
-    return { id, name: 'ที่พัก', isMappedPlace: mapped }
+    assert.equal(includeSummary, true)
+    return { id, name: 'ที่พัก', catalog_status: mapped ? 'mapped' : 'rental_listing',
+      price_min: mapped ? null : 3500, price_max: mapped ? null : 4000,
+      dorm_universities: [
+        { distance_km: 2, university: { short_name: 'มหาวิทยาลัยอื่น' } },
+        { distance_km: 0.797, university: { short_name: 'มจธ. (บางมด)' } },
+      ],
+    }
   } })
   await vm.runInContext(fs.readFileSync(path.join(root, 'writeReview.js'), 'utf8'), sandbox)
-  return { form, submit, feedback, fields, writes, authChecks, location }
+  return { form, submit, feedback, fields, writes, authChecks, location, summary: nodes['.dorm-summary p'] }
 }
 
 test('direct write URLs require sign-in and preserve the selected property as return destination', async () => {
@@ -135,6 +142,7 @@ test('eligible members can submit from the protected form after validation', asy
   assert.equal(page.form.hidden, false)
   assert.equal(page.submit.disabled, false)
   assert.equal(page.feedback.textContent, '')
+  assert.equal(page.summary.textContent, 'อาคารพักอาศัยจากแผนที่ · 0.8 กม. จาก มจธ. (บางมด) · ยังไม่มีข้อมูลราคา')
   page.fields.consent = ''
   await page.form.submit({ preventDefault() {} })
   assert.deepEqual(page.writes, [])

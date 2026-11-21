@@ -89,9 +89,12 @@
         dorms: catalog, placesAvailable: true,
       }
     }
-    async function getReviewDorm(id) {
+    async function getReviewDorm(id, { includeSummary = false } = {}) {
       if (typeof id !== 'string' || !id.trim()) return null
-      const query = new URLSearchParams({ select: 'id,name', id: 'eq.' + id, limit: '2' })
+      const columns = includeSummary
+        ? 'id,name,type,catalog_status,price_min,price_max,dorm_universities!dorm_universities_dorm_id_fkey(distance_km,university:universities(short_name))'
+        : 'id,name'
+      const query = new URLSearchParams({ select: columns, id: 'eq.' + id, limit: '2' })
       const matches = await json('/rest/v1/dorms?' + query)
       if (!Array.isArray(matches) || matches.length > 1) throw new Error('ข้อมูลหอพักไม่ถูกต้อง')
       if (!matches.length) return null

@@ -33,8 +33,9 @@
     return;
   }
   try {
-    const id = new URLSearchParams(location.search).get('id');
-    dorm = await app.catalogApi.createReader(app.catalogConfig).getReviewDorm(id);
+    const params = new URLSearchParams(location.search);
+    const id = params.get('id') || params.get('dorm_id');
+    dorm = await app.catalogApi.createReader(app.catalogConfig).getReviewDorm(id, { includeSummary: true });
   } catch (_) {
     feedback.textContent = 'โหลดข้อมูลหอพักไม่สำเร็จ กรุณาโหลดหน้าอีกครั้ง';
     return;
@@ -55,6 +56,13 @@
       return;
     }
     document.querySelector('.dorm-summary h2').textContent = dorm.name;
+    const lodging = dorm.catalog_status === 'mapped' ? 'อาคารพักอาศัยจากแผนที่' : dorm.type === 'condo' ? 'คอนโด' : 'หอพัก';
+    const distances = (dorm.dorm_universities || []).filter(link => link.university?.short_name && Number.isFinite(link.distance_km));
+    const nearest = distances.sort((a, b) => a.distance_km - b.distance_km)[0];
+    const distance = nearest ? nearest.distance_km.toLocaleString('th-TH', { maximumFractionDigits: 2 }) + ' กม. จาก ' + nearest.university.short_name : '';
+    const price = dorm.price_min ?? dorm.price_max;
+    const rent = Number.isFinite(price) ? (dorm.price_min == null ? 'สูงสุด ' : 'เริ่ม ') + '฿' + price.toLocaleString('th-TH') + ' / เดือน' : 'ยังไม่มีข้อมูลราคา';
+    document.querySelector('.dorm-summary p').textContent = [lodging, distance, rent].filter(Boolean).join(' · ');
     document.querySelector('.dorm-summary').hidden = false;
     feedback.textContent = '';
     form.append(feedback);

@@ -96,7 +96,8 @@ async function init() {
   try {
     const app = globalThis.Hornaidee;
     const live = app.catalogConfig?.mode === 'supabase';
-    const id = new URLSearchParams(location.search).get('id');
+    const params = new URLSearchParams(location.search);
+    const id = params.get('id') || params.get('dorm_id');
     if (!id) {
       $('page-title').textContent = 'เลือกหอพักเพื่อดูรีวิว';
       $('review-description').textContent = 'ค้นหาหอที่สนใจ แล้วเปิดอ่านคะแนนและประสบการณ์ของหอนั้น';
@@ -108,7 +109,7 @@ async function init() {
     const data = live ? await app.catalogApi.createReader(app.catalogConfig).load({ includePlaces: true }) : app;
     const dorm = data.dorms.find(d => d.id === id);
     if (!dorm) throw new Error('ไม่พบหอพักนี้');
-    mockDorm = { ...dorm, price: dorm.min, image_url: '' };
+    mockDorm = { ...dorm, price: dorm.min ?? dorm.max, image_url: '' };
     getDormInfo(mockDorm);
     if (live && dorm.reviewsAvailable !== true) {
       $('review-description').textContent = 'โหลดรีวิวไม่สำเร็จ กรุณาโหลดหน้าอีกครั้ง';
