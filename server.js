@@ -5,11 +5,12 @@ const { Pool } = require("pg");
 const app = express();
 app.use(cors());
 app.use(express.json());
+Supabase
+password:
 
-// อย่าลืมเปลี่ยน [YOUR-DATABASE-PASSWORD] เป็นรหัสผ่านจริง (และลบวงเล็บเหลี่ยมออก)
 const pool = new Pool({
   connectionString:
-    "postgresql://postgres:[YOUR-DATABASE-PASSWORD]@db.dlcjxzoogubtjjseynsr.supabase.co:5432/postgres",
+    "postgresql://postgres:hMUCm$Ua3Z*JL,i@db.dlcjxzoogubtjjseynsr.supabase.co:5432/postgres",
   ssl: {
     rejectUnauthorized: false,
   },
