@@ -1,0 +1,1011 @@
+{
+  "added_links": 23,
+  "listings": [
+    {
+      "id": "loft-17-residence-kmutt",
+      "name": "Loft 17 Residence",
+      "source_url": "https://www.renthub.in.th/en/loft-17-residence-apartment-near-kmutt-university",
+      "source_name": "RentHub",
+      "scope": "property_listing_options",
+      "flags": {
+        "__typename": "AmenitiesType",
+        "hasPhone": false,
+        "hasAir": true,
+        "hasFan": false,
+        "hasTV": true,
+        "hasRefrigerator": true,
+        "hasFurniture": true,
+        "hasWaterHeater": true,
+        "hasInternet": true,
+        "allowPet": false,
+        "allowSmoking": false,
+        "hasKeyCardAccess": true,
+        "hasFingerPrintAccess": false,
+        "hasSecurity": true,
+        "hasCCTV": true,
+        "hasBicycleParking": true,
+        "hasParking": true,
+        "hasPool": false,
+        "hasFitness": true,
+        "hasLaundry": true,
+        "hasSalon": false,
+        "hasLift": true,
+        "hasShop": false,
+        "hasRestaurant": false,
+        "hasCableTV": false,
+        "hasEvCharger": false,
+        "hasSofa": false,
+        "hasDesk": false,
+        "hasKitchenStove": false
+      },
+      "bathroom_evidence": [],
+      "checked_at": "2026-11-22T11:18:29.424Z",
+      "identity": {
+        "id": "59275",
+        "name": "Loft 17 Residence |  apartment near KMUTT University",
+        "street": "Pracha Uthit 17 Yaek 6",
+        "houseNumber": "8"
+      },
+      "amenities": [
+        {
+          "id": "ac",
+          "source_fields": [
+            "hasAir"
+          ]
+        },
+        {
+          "id": "fridge",
+          "source_fields": [
+            "hasRefrigerator"
+          ]
+        },
+        {
+          "id": "wifi",
+          "source_fields": [
+            "hasInternet"
+          ]
+        },
+        {
+          "id": "laundry",
+          "source_fields": [
+            "hasLaundry"
+          ]
+        },
+        {
+          "id": "parking",
+          "source_fields": [
+            "hasParking"
+          ]
+        },
+        {
+          "id": "gym",
+          "source_fields": [
+            "hasFitness"
+          ]
+        },
+        {
+          "id": "keycard",
+          "source_fields": [
+            "hasKeyCardAccess"
+          ]
+        },
+        {
+          "id": "cctv",
+          "source_fields": [
+            "hasCCTV"
+          ]
+        },
+        {
+          "id": "security",
+          "source_fields": [
+            "hasSecurity"
+          ]
+        },
+        {
+          "id": "elevator",
+          "source_fields": [
+            "hasLift"
+          ]
+        },
+        {
+          "id": "waterheater",
+          "source_fields": [
+            "hasWaterHeater"
+          ]
+        },
+        {
+          "id": "furnished",
+          "source_fields": [
+            "hasFurniture"
+          ]
+        },
+        {
+          "id": "tv",
+          "source_fields": [
+            "hasTV"
+          ]
+        },
+        {
+          "id": "bicycle-parking",
+          "source_fields": [
+            "hasBicycleParking"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "propertyhub-the-cube-pracha-uthit-kmutt",
+      "name": "เดอะคิวบ์ ประชาอุทิศ (The Cube Pracha Uthit)",
+      "source_url": "https://propertyhub.in.th/projects/the-cube-pracha-uthit",
+      "source_name": "PropertyHub",
+      "scope": "project_common_facilities",
+      "flags": {
+        "cctv": true,
+        "lift": true,
+        "park": true,
+        "pool": true,
+        "shop": false,
+        "wifi": false,
+        "sauna": true,
+        "steam": false,
+        "fitness": true,
+        "jacuzzi": false,
+        "keycard": true,
+        "laundry": false,
+        "library": false,
+        "massage": false,
+        "parking": true,
+        "shuttle": false,
+        "stadium": false,
+        "allowPet": false,
+        "security": true,
+        "evCharger": false,
+        "playground": false,
+        "restaurant": false,
+        "fingerprint": false,
+        "meetingRoom": false,
+        "accessControl": false,
+        "bicycleParking": false,
+        "motorcycleParking": false
+      },
+      "bathroom_evidence": [],
+      "checked_at": "2026-11-22T11:18:31.397Z",
+      "identity": {
+        "id": "1803",
+        "name": "เดอะคิวบ์ ประชาอุทิศ",
+        "nameEnglish": "The Cube Pracha Uthit",
+        "slug": "the-cube-pracha-uthit"
+      },
+      "amenities": [
+        {
+          "id": "pool",
+          "source_fields": [
+            "pool"
+          ]
+        },
+        {
+          "id": "parking",
+          "source_fields": [
+            "parking"
+          ]
+        },
+        {
+          "id": "gym",
+          "source_fields": [
+            "fitness"
+          ]
+        },
+        {
+          "id": "keycard",
+          "source_fields": [
+            "keycard"
+          ]
+        },
+        {
+          "id": "cctv",
+          "source_fields": [
+            "cctv"
+          ]
+        },
+        {
+          "id": "security",
+          "source_fields": [
+            "security"
+          ]
+        },
+        {
+          "id": "elevator",
+          "source_fields": [
+            "lift"
+          ]
+        },
+        {
+          "id": "garden",
+          "source_fields": [
+            "park"
+          ]
+        },
+        {
+          "id": "sauna",
+          "source_fields": [
+            "sauna"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "renthub-47746-kmutt",
+      "name": "LOFT39",
+      "source_url": "https://www.renthub.in.th/loft39",
+      "source_name": "RentHub",
+      "scope": "property_listing_options",
+      "flags": {
+        "__typename": "AmenitiesType",
+        "hasPhone": false,
+        "hasAir": true,
+        "hasFan": false,
+        "hasTV": false,
+        "hasRefrigerator": false,
+        "hasFurniture": true,
+        "hasWaterHeater": true,
+        "hasInternet": true,
+        "allowPet": false,
+        "allowSmoking": false,
+        "hasKeyCardAccess": true,
+        "hasFingerPrintAccess": false,
+        "hasSecurity": false,
+        "hasCCTV": true,
+        "hasBicycleParking": false,
+        "hasParking": true,
+        "hasPool": false,
+        "hasFitness": false,
+        "hasLaundry": true,
+        "hasSalon": false,
+        "hasLift": false,
+        "hasShop": false,
+        "hasRestaurant": false,
+        "hasCableTV": true,
+        "hasEvCharger": false,
+        "hasSofa": false,
+        "hasDesk": false,
+        "hasKitchenStove": false
+      },
+      "bathroom_evidence": [],
+      "checked_at": "2026-11-22T11:18:36.403Z",
+      "identity": {
+        "id": "47746",
+        "name": "LOFT39",
+        "street": "สุขสวัสดิ์30 แยก10",
+        "houseNumber": "39"
+      },
+      "amenities": [
+        {
+          "id": "ac",
+          "source_fields": [
+            "hasAir"
+          ]
+        },
+        {
+          "id": "wifi",
+          "source_fields": [
+            "hasInternet"
+          ]
+        },
+        {
+          "id": "laundry",
+          "source_fields": [
+            "hasLaundry"
+          ]
+        },
+        {
+          "id": "parking",
+          "source_fields": [
+            "hasParking"
+          ]
+        },
+        {
+          "id": "keycard",
+          "source_fields": [
+            "hasKeyCardAccess"
+          ]
+        },
+        {
+          "id": "cctv",
+          "source_fields": [
+            "hasCCTV"
+          ]
+        },
+        {
+          "id": "waterheater",
+          "source_fields": [
+            "hasWaterHeater"
+          ]
+        },
+        {
+          "id": "furnished",
+          "source_fields": [
+            "hasFurniture"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "renthub-66678-kmutt",
+      "name": "กรีนไลฟ์เพลส (Greenlife Place)",
+      "source_url": "https://www.renthub.in.th/หอพัก-กรีนไลฟ์เพลส-greenlifeplace-บางมด-ใกล้-มจธ-เดินไปเรียนได้",
+      "source_name": "RentHub",
+      "scope": "property_listing_options",
+      "flags": {
+        "__typename": "AmenitiesType",
+        "hasPhone": true,
+        "hasAir": true,
+        "hasFan": false,
+        "hasTV": true,
+        "hasRefrigerator": true,
+        "hasFurniture": true,
+        "hasWaterHeater": false,
+        "hasInternet": true,
+        "allowPet": false,
+        "allowSmoking": false,
+        "hasKeyCardAccess": true,
+        "hasFingerPrintAccess": false,
+        "hasSecurity": true,
+        "hasCCTV": true,
+        "hasBicycleParking": true,
+        "hasParking": true,
+        "hasPool": false,
+        "hasFitness": false,
+        "hasLaundry": true,
+        "hasSalon": false,
+        "hasLift": true,
+        "hasShop": true,
+        "hasRestaurant": true,
+        "hasCableTV": true,
+        "hasEvCharger": false,
+        "hasSofa": false,
+        "hasDesk": true,
+        "hasKitchenStove": false
+      },
+      "bathroom_evidence": [],
+      "checked_at": "2026-11-22T11:18:40.190Z",
+      "identity": {
+        "id": "66678",
+        "name": "หอพัก กรีนไลฟ์เพลส greenlifeplace บางมด ใกล้ มจธ เดินไปเรียนได้",
+        "street": "ประชาอุทิศ42",
+        "houseNumber": "11/1"
+      },
+      "amenities": [
+        {
+          "id": "ac",
+          "source_fields": [
+            "hasAir"
+          ]
+        },
+        {
+          "id": "fridge",
+          "source_fields": [
+            "hasRefrigerator"
+          ]
+        },
+        {
+          "id": "wifi",
+          "source_fields": [
+            "hasInternet"
+          ]
+        },
+        {
+          "id": "laundry",
+          "source_fields": [
+            "hasLaundry"
+          ]
+        },
+        {
+          "id": "parking",
+          "source_fields": [
+            "hasParking"
+          ]
+        },
+        {
+          "id": "keycard",
+          "source_fields": [
+            "hasKeyCardAccess"
+          ]
+        },
+        {
+          "id": "cctv",
+          "source_fields": [
+            "hasCCTV"
+          ]
+        },
+        {
+          "id": "security",
+          "source_fields": [
+            "hasSecurity"
+          ]
+        },
+        {
+          "id": "elevator",
+          "source_fields": [
+            "hasLift"
+          ]
+        },
+        {
+          "id": "furnished",
+          "source_fields": [
+            "hasFurniture"
+          ]
+        },
+        {
+          "id": "tv",
+          "source_fields": [
+            "hasTV"
+          ]
+        },
+        {
+          "id": "bicycle-parking",
+          "source_fields": [
+            "hasBicycleParking"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "renthub-36658-ku",
+      "name": "พลอยจีน อพาร์ทเมนท์ ตึก 2–3",
+      "source_url": "https://www.renthub.in.th/พลอยจีน-อพาร์ทเมนท์-ตึก-2-3-หอสห-และ-หอสตรี",
+      "source_name": "RentHub",
+      "scope": "property_listing_options",
+      "flags": {
+        "__typename": "AmenitiesType",
+        "hasPhone": true,
+        "hasAir": true,
+        "hasFan": false,
+        "hasTV": false,
+        "hasRefrigerator": false,
+        "hasFurniture": true,
+        "hasWaterHeater": true,
+        "hasInternet": true,
+        "allowPet": false,
+        "allowSmoking": false,
+        "hasKeyCardAccess": true,
+        "hasFingerPrintAccess": false,
+        "hasSecurity": false,
+        "hasCCTV": true,
+        "hasBicycleParking": false,
+        "hasParking": true,
+        "hasPool": false,
+        "hasFitness": false,
+        "hasLaundry": true,
+        "hasSalon": false,
+        "hasLift": true,
+        "hasShop": false,
+        "hasRestaurant": false,
+        "hasCableTV": true,
+        "hasEvCharger": false,
+        "hasSofa": false,
+        "hasDesk": false,
+        "hasKitchenStove": false
+      },
+      "bathroom_evidence": [],
+      "checked_at": "2026-11-22T11:18:44.872Z",
+      "identity": {
+        "id": "36658",
+        "name": "พลอยจีน อพาร์ทเมนท์ ตึก 2-3 หอสห และ หอสตรี",
+        "street": "พหลโยธิน 34",
+        "houseNumber": "33"
+      },
+      "amenities": [
+        {
+          "id": "ac",
+          "source_fields": [
+            "hasAir"
+          ]
+        },
+        {
+          "id": "wifi",
+          "source_fields": [
+            "hasInternet"
+          ]
+        },
+        {
+          "id": "laundry",
+          "source_fields": [
+            "hasLaundry"
+          ]
+        },
+        {
+          "id": "parking",
+          "source_fields": [
+            "hasParking"
+          ]
+        },
+        {
+          "id": "keycard",
+          "source_fields": [
+            "hasKeyCardAccess"
+          ]
+        },
+        {
+          "id": "cctv",
+          "source_fields": [
+            "hasCCTV"
+          ]
+        },
+        {
+          "id": "elevator",
+          "source_fields": [
+            "hasLift"
+          ]
+        },
+        {
+          "id": "waterheater",
+          "source_fields": [
+            "hasWaterHeater"
+          ]
+        },
+        {
+          "id": "furnished",
+          "source_fields": [
+            "hasFurniture"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "renthub-45791-ku",
+      "name": "บ้านอักษรา ถนนงามวงศ์วาน หลักสี่",
+      "source_url": "https://www.renthub.in.th/บ้านอักษรา-ถนนงามวงศ์วาน-หลักสี่",
+      "source_name": "RentHub",
+      "scope": "property_listing_options",
+      "flags": {
+        "__typename": "AmenitiesType",
+        "hasPhone": false,
+        "hasAir": true,
+        "hasFan": false,
+        "hasTV": false,
+        "hasRefrigerator": false,
+        "hasFurniture": true,
+        "hasWaterHeater": true,
+        "hasInternet": true,
+        "allowPet": false,
+        "allowSmoking": false,
+        "hasKeyCardAccess": true,
+        "hasFingerPrintAccess": false,
+        "hasSecurity": false,
+        "hasCCTV": true,
+        "hasBicycleParking": false,
+        "hasParking": true,
+        "hasPool": false,
+        "hasFitness": false,
+        "hasLaundry": true,
+        "hasSalon": false,
+        "hasLift": true,
+        "hasShop": false,
+        "hasRestaurant": false,
+        "hasCableTV": true,
+        "hasEvCharger": false,
+        "hasSofa": false,
+        "hasDesk": false,
+        "hasKitchenStove": false
+      },
+      "bathroom_evidence": [],
+      "checked_at": "2026-11-22T11:18:48.945Z",
+      "identity": {
+        "id": "45791",
+        "name": "บ้านอักษรา ถนนงามวงศ์วาน หลักสี่",
+        "street": "งามวงศ์วาน 47 แยก 10",
+        "houseNumber": "31/43"
+      },
+      "amenities": [
+        {
+          "id": "ac",
+          "source_fields": [
+            "hasAir"
+          ]
+        },
+        {
+          "id": "wifi",
+          "source_fields": [
+            "hasInternet"
+          ]
+        },
+        {
+          "id": "laundry",
+          "source_fields": [
+            "hasLaundry"
+          ]
+        },
+        {
+          "id": "parking",
+          "source_fields": [
+            "hasParking"
+          ]
+        },
+        {
+          "id": "keycard",
+          "source_fields": [
+            "hasKeyCardAccess"
+          ]
+        },
+        {
+          "id": "cctv",
+          "source_fields": [
+            "hasCCTV"
+          ]
+        },
+        {
+          "id": "elevator",
+          "source_fields": [
+            "hasLift"
+          ]
+        },
+        {
+          "id": "waterheater",
+          "source_fields": [
+            "hasWaterHeater"
+          ]
+        },
+        {
+          "id": "furnished",
+          "source_fields": [
+            "hasFurniture"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "renthub-65462-ku",
+      "name": "เอ็น.ดี.เพลส อพาร์ทเม้นท์",
+      "source_url": "https://www.renthub.in.th/เอ็น-ดี-เพลส-อพาร์ทเม้นท์",
+      "source_name": "RentHub",
+      "scope": "property_listing_options",
+      "flags": {
+        "__typename": "AmenitiesType",
+        "hasPhone": false,
+        "hasAir": true,
+        "hasFan": false,
+        "hasTV": true,
+        "hasRefrigerator": true,
+        "hasFurniture": true,
+        "hasWaterHeater": true,
+        "hasInternet": false,
+        "allowPet": false,
+        "allowSmoking": false,
+        "hasKeyCardAccess": true,
+        "hasFingerPrintAccess": false,
+        "hasSecurity": true,
+        "hasCCTV": true,
+        "hasBicycleParking": true,
+        "hasParking": true,
+        "hasPool": false,
+        "hasFitness": false,
+        "hasLaundry": true,
+        "hasSalon": true,
+        "hasLift": true,
+        "hasShop": false,
+        "hasRestaurant": false,
+        "hasCableTV": true,
+        "hasEvCharger": true,
+        "hasSofa": false,
+        "hasDesk": false,
+        "hasKitchenStove": false
+      },
+      "bathroom_evidence": [],
+      "checked_at": "2026-11-22T11:18:55.054Z",
+      "identity": {
+        "id": "65462",
+        "name": "เอ็น.ดี.เพลส อพาร์ทเม้นท์",
+        "street": "36",
+        "houseNumber": "41"
+      },
+      "amenities": [
+        {
+          "id": "ac",
+          "source_fields": [
+            "hasAir"
+          ]
+        },
+        {
+          "id": "fridge",
+          "source_fields": [
+            "hasRefrigerator"
+          ]
+        },
+        {
+          "id": "laundry",
+          "source_fields": [
+            "hasLaundry"
+          ]
+        },
+        {
+          "id": "parking",
+          "source_fields": [
+            "hasParking"
+          ]
+        },
+        {
+          "id": "keycard",
+          "source_fields": [
+            "hasKeyCardAccess"
+          ]
+        },
+        {
+          "id": "cctv",
+          "source_fields": [
+            "hasCCTV"
+          ]
+        },
+        {
+          "id": "security",
+          "source_fields": [
+            "hasSecurity"
+          ]
+        },
+        {
+          "id": "elevator",
+          "source_fields": [
+            "hasLift"
+          ]
+        },
+        {
+          "id": "waterheater",
+          "source_fields": [
+            "hasWaterHeater"
+          ]
+        },
+        {
+          "id": "furnished",
+          "source_fields": [
+            "hasFurniture"
+          ]
+        },
+        {
+          "id": "tv",
+          "source_fields": [
+            "hasTV"
+          ]
+        },
+        {
+          "id": "bicycle-parking",
+          "source_fields": [
+            "hasBicycleParking"
+          ]
+        },
+        {
+          "id": "ev-charger",
+          "source_fields": [
+            "hasEvCharger"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "renthub-23953-ku",
+      "name": "Portico Residence",
+      "source_url": "https://www.renthub.in.th/portico-residence-หลัง-ม-จันทรเกษม-ไม่ติดรถไฟฟ้า-ห้ามเลี้ยงสัตว์",
+      "source_name": "RentHub",
+      "scope": "property_listing_options",
+      "flags": {
+        "__typename": "AmenitiesType",
+        "hasPhone": true,
+        "hasAir": true,
+        "hasFan": false,
+        "hasTV": false,
+        "hasRefrigerator": false,
+        "hasFurniture": true,
+        "hasWaterHeater": true,
+        "hasInternet": true,
+        "allowPet": false,
+        "allowSmoking": false,
+        "hasKeyCardAccess": true,
+        "hasFingerPrintAccess": false,
+        "hasSecurity": false,
+        "hasCCTV": true,
+        "hasBicycleParking": false,
+        "hasParking": true,
+        "hasPool": false,
+        "hasFitness": true,
+        "hasLaundry": true,
+        "hasSalon": false,
+        "hasLift": true,
+        "hasShop": false,
+        "hasRestaurant": false,
+        "hasCableTV": false,
+        "hasEvCharger": false,
+        "hasSofa": false,
+        "hasDesk": false,
+        "hasKitchenStove": false
+      },
+      "bathroom_evidence": [],
+      "checked_at": "2026-11-22T11:19:00.040Z",
+      "identity": {
+        "id": "23953",
+        "name": "PORTICO RESIDENCE ( หลัง ม.จันทรเกษม ไม่ติดรถไฟฟ้า / ห้ามเลี้ยงสัตว์ ) ",
+        "street": "รัชดาภิเษก 36 (เสือใหญ่อุทิศ) ซอย9-9",
+        "houseNumber": "598-599"
+      },
+      "amenities": [
+        {
+          "id": "ac",
+          "source_fields": [
+            "hasAir"
+          ]
+        },
+        {
+          "id": "wifi",
+          "source_fields": [
+            "hasInternet"
+          ]
+        },
+        {
+          "id": "laundry",
+          "source_fields": [
+            "hasLaundry"
+          ]
+        },
+        {
+          "id": "parking",
+          "source_fields": [
+            "hasParking"
+          ]
+        },
+        {
+          "id": "gym",
+          "source_fields": [
+            "hasFitness"
+          ]
+        },
+        {
+          "id": "keycard",
+          "source_fields": [
+            "hasKeyCardAccess"
+          ]
+        },
+        {
+          "id": "cctv",
+          "source_fields": [
+            "hasCCTV"
+          ]
+        },
+        {
+          "id": "elevator",
+          "source_fields": [
+            "hasLift"
+          ]
+        },
+        {
+          "id": "waterheater",
+          "source_fields": [
+            "hasWaterHeater"
+          ]
+        },
+        {
+          "id": "furnished",
+          "source_fields": [
+            "hasFurniture"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "renthub-48136-ku",
+      "name": "Playground Studio",
+      "source_url": "https://www.renthub.in.th/playground-studio-i-อพาร์ทเมนท์ใหม่-รัชดา-36",
+      "source_name": "RentHub",
+      "scope": "property_listing_options",
+      "flags": {
+        "__typename": "AmenitiesType",
+        "hasPhone": false,
+        "hasAir": true,
+        "hasFan": false,
+        "hasTV": false,
+        "hasRefrigerator": true,
+        "hasFurniture": true,
+        "hasWaterHeater": true,
+        "hasInternet": true,
+        "allowPet": false,
+        "allowSmoking": false,
+        "hasKeyCardAccess": true,
+        "hasFingerPrintAccess": false,
+        "hasSecurity": true,
+        "hasCCTV": true,
+        "hasBicycleParking": true,
+        "hasParking": true,
+        "hasPool": false,
+        "hasFitness": false,
+        "hasLaundry": true,
+        "hasSalon": false,
+        "hasLift": true,
+        "hasShop": true,
+        "hasRestaurant": false,
+        "hasCableTV": true,
+        "hasEvCharger": false,
+        "hasSofa": false,
+        "hasDesk": false,
+        "hasKitchenStove": false
+      },
+      "bathroom_evidence": [],
+      "checked_at": "2026-11-22T11:19:02.572Z",
+      "identity": {
+        "id": "48136",
+        "name": "Playground Studio I อพาร์ทเมนท์ใหม่ รัชดา 36",
+        "street": "รัชดา 36 แยก 9",
+        "houseNumber": "7"
+      },
+      "amenities": [
+        {
+          "id": "ac",
+          "source_fields": [
+            "hasAir"
+          ]
+        },
+        {
+          "id": "fridge",
+          "source_fields": [
+            "hasRefrigerator"
+          ]
+        },
+        {
+          "id": "wifi",
+          "source_fields": [
+            "hasInternet"
+          ]
+        },
+        {
+          "id": "laundry",
+          "source_fields": [
+            "hasLaundry"
+          ]
+        },
+        {
+          "id": "parking",
+          "source_fields": [
+            "hasParking"
+          ]
+        },
+        {
+          "id": "keycard",
+          "source_fields": [
+            "hasKeyCardAccess"
+          ]
+        },
+        {
+          "id": "cctv",
+          "source_fields": [
+            "hasCCTV"
+          ]
+        },
+        {
+          "id": "security",
+          "source_fields": [
+            "hasSecurity"
+          ]
+        },
+        {
+          "id": "elevator",
+          "source_fields": [
+            "hasLift"
+          ]
+        },
+        {
+          "id": "waterheater",
+          "source_fields": [
+            "hasWaterHeater"
+          ]
+        },
+        {
+          "id": "furnished",
+          "source_fields": [
+            "hasFurniture"
+          ]
+        },
+        {
+          "id": "bicycle-parking",
+          "source_fields": [
+            "hasBicycleParking"
+          ]
+        }
+      ]
+    }
+  ]
+}

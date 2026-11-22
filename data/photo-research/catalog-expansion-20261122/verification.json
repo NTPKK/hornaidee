@@ -1,0 +1,73 @@
+{
+  "date": "2026-11-22",
+  "dry_run": "Passed with rollback before real commit",
+  "new_photos": 52,
+  "new_amenity_links": 23,
+  "total_photos": 87,
+  "total_properties": 124,
+  "properties_without_storage_photos": 106,
+  "rental_listings_without_storage_photos": 61,
+  "existing_photo_amenity_and_definition_rows_preserved": true,
+  "listings": [
+    {
+      "id": "loft-17-residence-kmutt",
+      "name": "Loft 17 Residence",
+      "photos": 7,
+      "amenities": 14
+    },
+    {
+      "id": "propertyhub-the-cube-pracha-uthit-kmutt",
+      "name": "เดอะคิวบ์ ประชาอุทิศ (The Cube Pracha Uthit)",
+      "photos": 3,
+      "amenities": 9
+    },
+    {
+      "id": "renthub-33674-kmutt",
+      "name": "จี จี สุขสวัสดิ์58",
+      "photos": 2,
+      "amenities": 0
+    },
+    {
+      "id": "renthub-47746-kmutt",
+      "name": "LOFT39",
+      "photos": 6,
+      "amenities": 8
+    },
+    {
+      "id": "renthub-66678-kmutt",
+      "name": "กรีนไลฟ์เพลส (Greenlife Place)",
+      "photos": 6,
+      "amenities": 13
+    },
+    {
+      "id": "renthub-36658-ku",
+      "name": "พลอยจีน อพาร์ทเมนท์ ตึก 2–3",
+      "photos": 6,
+      "amenities": 9
+    },
+    {
+      "id": "renthub-45791-ku",
+      "name": "บ้านอักษรา ถนนงามวงศ์วาน หลักสี่",
+      "photos": 4,
+      "amenities": 9
+    },
+    {
+      "id": "renthub-65462-ku",
+      "name": "เอ็น.ดี.เพลส อพาร์ทเม้นท์",
+      "photos": 6,
+      "amenities": 13
+    },
+    {
+      "id": "renthub-23953-ku",
+      "name": "Portico Residence",
+      "photos": 6,
+      "amenities": 10
+    },
+    {
+      "id": "renthub-48136-ku",
+      "name": "Playground Studio",
+      "photos": 6,
+      "amenities": 13
+    }
+  ]
+}

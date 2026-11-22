@@ -402,7 +402,7 @@
     }
     function photoCredit(dorm, picture) {
       const photo = authorizedPhoto(dorm, picture)
-      if (!photo) return ''
+      if (!photo?.license_url) return ''
       const link = (url, label, showSourceLogo = false) => {
         if (!label) return ''
         try {
@@ -596,11 +596,9 @@
       const rating = '<div class="card-rating">' + ratingMarkup(dorm) + '</div>'
       const action = '<a class="button card-link' + (row ? ' primary' : '') + '" href="' + path + '">ดูรายละเอียด</a>'
       const { picture, preview } = galleryPhotos(dorm)[0] || {}
-      const credit = row ? photoCredit(dorm, picture) : ''
-      const attribution = credit ? '<p class="muted">เครดิตภาพ ' + credit + '</p>' : ''
       const content = row
         ? '<div class="result-card-info">' + title + '<div class="result-card-meta">' + type + rating + '</div>' + distance +
-          '<div class="card-amenities">' + dorm.amenities.slice(0, 3).map((id) => '<span class="tag">' + escape(amenityNames[id] || id) + '</span>').join('') + '</div>' + attribution + '</div>' +
+          '<div class="card-amenities">' + dorm.amenities.slice(0, 3).map((id) => '<span class="tag">' + escape(amenityNames[id] || id) + '</span>').join('') + '</div></div>' +
           '<div class="result-card-footer">' + pricing + action + '</div>'
         : type + title + distance + pricing + rating + action
       return '<article class="card' + (row ? ' row' : '') + '">' +

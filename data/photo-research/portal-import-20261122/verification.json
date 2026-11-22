@@ -1,0 +1,59 @@
+{
+  "date": "2026-11-22",
+  "database_before": 16,
+  "database_after": 35,
+  "added": 19,
+  "existing_rows_preserved": true,
+  "dry_run": "Passed after promoting matching legacy previews; rollback before commit",
+  "legacy_preview_history": "source_metadata.photo_import_previous_previews_20261122 retains previous previews where present",
+  "browser": "Production galleries verified: Best Place +3 and viewer 5 of 8; S60 +2; Elio 3 loaded images; Kave 1 gallery image",
+  "listings": [
+    {
+      "id": "renthub-30303-kmutt",
+      "name": "Best Place",
+      "photos": 8,
+      "ordered_paths": [
+        "renthub-30303-kmutt/7e3b1462c9a87891d095fe366f4f708fe16f777ce109bf8302e91378f0ac0d2a.jpg",
+        "renthub-30303-kmutt/5a6a1e1e568cdc60bb4dce759dbec869053aa90189efeb800826e40e8fb4b73e.jpg",
+        "renthub-30303-kmutt/be4fc108796bf256ccff93fea2426dc9ee1c2770e53f65588e1483dae4a7690d.jpg",
+        "renthub-30303-kmutt/b88f48e2b73c72443c366e837b640aa4e995966d5e69616c999a4ce1632b68d5.jpg",
+        "renthub-30303-kmutt/e260b0c71214880749138a616275248b941f1a6c685d827ee03db3a2691580c0.jpg",
+        "renthub-30303-kmutt/d43038be3a3c6e90319f9462437729696830b95d1c94591df8d884ab4d3a7d36.jpg",
+        "renthub-30303-kmutt/08b9acb3654ffcc0be9de960d6c8baf9ab0ebc7357e31745d4dca46ec2c47ead.jpg",
+        "renthub-30303-kmutt/9c89149abe2effaf391103397919d024a896bfec05a456efeac939f1cda22306.jpg"
+      ]
+    },
+    {
+      "id": "renthub-12133-kmutt",
+      "name": "S60 สุขสวัสดิ์ 60",
+      "photos": 7,
+      "ordered_paths": [
+        "renthub-12133-kmutt/80e9cb41e3080025a7f1b8ff3ee4822fe602b7993046b5a3bd3ee8381f558fe1.jpg",
+        "renthub-12133-kmutt/39efb7ed3df5a0a44f1aeaed4d17bf6c4b05f00629a80c731b7ccc3f54f6c4b5.jpg",
+        "renthub-12133-kmutt/fbc836394d95278735c22abd74cf10aabb149879f7c68b8ab0af0a54db9d961e.jpg",
+        "renthub-12133-kmutt/604d1d0e23fa4ea6d62e76a5e17c0c10ff269e1480c7c9fbef1b50663f3aa8d7.jpg",
+        "renthub-12133-kmutt/eb30cc298d35b63f26e4e7fda63bdeb78d0d0a6226dc85ba1bd72d879504c5d1.jpg",
+        "renthub-12133-kmutt/e8aa49830e45ad813cf58d997789ed4757e6a934ea0e8fb1b90a78090e12dc3c.jpg",
+        "renthub-12133-kmutt/947f0de6a6302f000ef7bce39f49446a9b022463fba21c447f55e2fcb27bc6ab.jpg"
+      ]
+    },
+    {
+      "id": "propertyhub-3250-ku",
+      "name": "เอลลิโอ เดล มอสส์ พหลโยธิน 34",
+      "photos": 3,
+      "ordered_paths": [
+        "propertyhub-3250-ku/2e53c72c707ce5a84c893b0b0979f1b38322d85637b2029efab56c6213636aa9.jpg",
+        "propertyhub-3250-ku/4d906f319e6d7a8e5dc6e6913ee55b04ebb56dc0a6c2a3e11e9de0ac4944492c.jpg",
+        "propertyhub-3250-ku/95d366328e42510a66473434bb77f90c5c78f6b3392d48bd59af8c4bfe98234b.jpg"
+      ]
+    },
+    {
+      "id": "propertyhub-11200-kmutt",
+      "name": "เคฟ ลูมินัส บางมด",
+      "photos": 1,
+      "ordered_paths": [
+        "propertyhub-11200-kmutt/aa22887234ef6bebe4de59990e00825484b1dd8ebcda64ed156f424b3ed692b4.jpg"
+      ]
+    }
+  ]
+}

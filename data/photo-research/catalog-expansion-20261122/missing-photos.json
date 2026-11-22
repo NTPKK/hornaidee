@@ -1,0 +1,638 @@
+[
+  {
+    "id": "baan-sritara-kmutt",
+    "name": "Baan Sritara Apartment",
+    "catalog_status": "rental_listing",
+    "source_url": "https://inter.kmutt.ac.th/wp-content/uploads/2026/10/KMUTT_PRE-DEPARTURE-HANDBOOK-2026.pdf"
+  },
+  {
+    "id": "navachon-apartment-ku",
+    "name": "Navachon Apartment",
+    "catalog_status": "rental_listing",
+    "source_url": "https://kuic.ku.ac.th/wp-content/uploads/2024/07/Accommodations-near-KU.pdf"
+  },
+  {
+    "id": "grand-nivadee-ku",
+    "name": "Grand Nivadee Apartment",
+    "catalog_status": "rental_listing",
+    "source_url": "https://kuic.ku.ac.th/wp-content/uploads/2024/07/Accommodations-near-KU.pdf"
+  },
+  {
+    "id": "bangmod-place-kmutt",
+    "name": "หอพักหญิง บางมดเพลส",
+    "catalog_status": "rental_listing",
+    "source_url": "https://www.thaiapartment.com/%E0%B8%AD%E0%B8%9E%E0%B8%B2%E0%B8%A3%E0%B9%8C%E0%B8%97%E0%B9%80%E0%B8%A1%E0%B9%89%E0%B8%99%E0%B8%97%E0%B9%8C/%E0%B8%AB%E0%B8%AD%E0%B8%9E%E0%B8%B1%E0%B8%81%E0%B8%AB%E0%B8%8D%E0%B8%B4%E0%B8%87-%E0%B8%9A%E0%B8%B2%E0%B8%87%E0%B8%A1%E0%B8%94%E0%B9%80%E0%B8%9E%E0%B8%A5%E0%B8%AA-thungkhru-11506"
+  },
+  {
+    "id": "pixel-at-kaset-ku",
+    "name": "The Pixel at Kaset",
+    "catalog_status": "rental_listing",
+    "source_url": "https://kuic.ku.ac.th/wp-content/uploads/2024/07/Accommodations-near-KU.pdf"
+  },
+  {
+    "id": "the-prize-ku",
+    "name": "The Prize",
+    "catalog_status": "rental_listing",
+    "source_url": "https://kuic.ku.ac.th/wp-content/uploads/2024/07/Accommodations-near-KU.pdf"
+  },
+  {
+    "id": "vt-house-ku",
+    "name": "V.T. House",
+    "catalog_status": "rental_listing",
+    "source_url": "https://kuic.ku.ac.th/wp-content/uploads/2024/07/Accommodations-near-KU.pdf"
+  },
+  {
+    "id": "renthub-62664-kmutt",
+    "name": "อะริ45",
+    "catalog_status": "rental_listing",
+    "source_url": "https://www.renthub.in.th/อะริ45"
+  },
+  {
+    "id": "propertyhub-4476-ku",
+    "name": "โซ ออริจิ้น เกษตร อินเตอร์เชนจ์",
+    "catalog_status": "rental_listing",
+    "source_url": "https://propertyhub.in.th/projects/so-origin-kaset-interchange"
+  },
+  {
+    "id": "propertyhub-3703-ku",
+    "name": "แมสซารีน รัชโยธิน",
+    "catalog_status": "rental_listing",
+    "source_url": "https://propertyhub.in.th/projects/mazarine-ratchayothin"
+  },
+  {
+    "id": "propertyhub-3805-ku",
+    "name": "ชีวาทัย เกษตร - นวมินทร์",
+    "catalog_status": "rental_listing",
+    "source_url": "https://propertyhub.in.th/projects/chewathai-kaset-nawamin"
+  },
+  {
+    "id": "propertyhub-4824-ku",
+    "name": "โมดิซ วอลท์ เกษตร - ศรีปทุม",
+    "catalog_status": "rental_listing",
+    "source_url": "https://propertyhub.in.th/projects/modiz-vault-kaset-sripatum"
+  },
+  {
+    "id": "propertyhub-4906-ku",
+    "name": "ชาโตว์ อินทาวน์ รัชโยธิน",
+    "catalog_status": "rental_listing",
+    "source_url": "https://propertyhub.in.th/projects/chateau-in-town-ratchayothin"
+  },
+  {
+    "id": "propertyhub-4971-ku",
+    "name": "โค้บบ์ เกษตร - ศรีปทุม",
+    "catalog_status": "rental_listing",
+    "source_url": "https://propertyhub.in.th/projects/cobe-kaset-sripatum"
+  },
+  {
+    "id": "propertyhub-3514-ku",
+    "name": "เซ็นทริค รัชโยธิน",
+    "catalog_status": "rental_listing",
+    "source_url": "https://propertyhub.in.th/projects/centric-ratchayothin"
+  },
+  {
+    "id": "propertyhub-3808-ku",
+    "name": "ไนท์บริดจ์ เกษตร โซไซตี้",
+    "catalog_status": "rental_listing",
+    "source_url": "https://propertyhub.in.th/projects/knightsbridge-kaset-society"
+  },
+  {
+    "id": "propertyhub-4563-ku",
+    "name": "แอสปาย รัชโยธิน",
+    "catalog_status": "rental_listing",
+    "source_url": "https://propertyhub.in.th/projects/aspire-ratchayothin"
+  },
+  {
+    "id": "place-osm-node-891268834",
+    "name": "บ้านชูวิเชียร",
+    "catalog_status": "mapped",
+    "source_url": "https://www.openstreetmap.org/node/891268834"
+  },
+  {
+    "id": "place-osm-node-1374621701",
+    "name": "ตึกพักชายที่ ๑๒ มหาวิทยาลัยเกษตรศาสตร์",
+    "catalog_status": "mapped",
+    "source_url": "https://www.openstreetmap.org/node/1374621701"
+  },
+  {
+    "id": "place-osm-node-1379003946",
+    "name": "หอพักหญิงมหาหงส์",
+    "catalog_status": "mapped",
+    "source_url": "https://www.openstreetmap.org/node/1379003946"
+  },
+  {
+    "id": "place-osm-node-1597519189",
+    "name": "พอพักหญิงพุทธรักษา",
+    "catalog_status": "mapped",
+    "source_url": "https://www.openstreetmap.org/node/1597519189"
+  },
+  {
+    "id": "propertyhub-215-ku",
+    "name": "ศุภาลัย ปาร์ค เกษตร",
+    "catalog_status": "rental_listing",
+    "source_url": "https://propertyhub.in.th/projects/supalai-park-kaset"
+  },
+  {
+    "id": "place-osm-node-1597521376",
+    "name": "หอพักหญิงราชาวดี",
+    "catalog_status": "mapped",
+    "source_url": "https://www.openstreetmap.org/node/1597521376"
+  },
+  {
+    "id": "place-osm-node-1597521875",
+    "name": "หอพักหญิงคัทลียา",
+    "catalog_status": "mapped",
+    "source_url": "https://www.openstreetmap.org/node/1597521875"
+  },
+  {
+    "id": "place-osm-node-1597522188",
+    "name": "หอพักหญิงขจรรัตน์",
+    "catalog_status": "mapped",
+    "source_url": "https://www.openstreetmap.org/node/1597522188"
+  },
+  {
+    "id": "place-osm-node-7085423845",
+    "name": "อาคารเสรีไตรรัตน์",
+    "catalog_status": "mapped",
+    "source_url": "https://www.openstreetmap.org/node/7085423845"
+  },
+  {
+    "id": "propertyhub-4618-ku",
+    "name": "ไฮ เกษตร - เสนานิคม สเตชั่น",
+    "catalog_status": "rental_listing",
+    "source_url": "https://propertyhub.in.th/projects/hi-kaset-senanikhom-station"
+  },
+  {
+    "id": "place-osm-node-7085423846",
+    "name": "อาคารอวบเหมะรัชตะ",
+    "catalog_status": "mapped",
+    "source_url": "https://www.openstreetmap.org/node/7085423846"
+  },
+  {
+    "id": "place-osm-node-7085928737",
+    "name": "หอพักนิสิตหญิง",
+    "catalog_status": "mapped",
+    "source_url": "https://www.openstreetmap.org/node/7085928737"
+  },
+  {
+    "id": "place-osm-way-75498135",
+    "name": "เกษตรวิลล่า",
+    "catalog_status": "mapped",
+    "source_url": "https://www.openstreetmap.org/way/75498135"
+  },
+  {
+    "id": "place-osm-way-123190664",
+    "name": "ตึกพักหญิงชวนชม",
+    "catalog_status": "mapped",
+    "source_url": "https://www.openstreetmap.org/way/123190664"
+  },
+  {
+    "id": "place-osm-way-123190665",
+    "name": "ตึกพักหญิงชงโค",
+    "catalog_status": "mapped",
+    "source_url": "https://www.openstreetmap.org/way/123190665"
+  },
+  {
+    "id": "place-osm-way-146461575",
+    "name": "44 Places Apartment",
+    "catalog_status": "mapped",
+    "source_url": "https://www.openstreetmap.org/way/146461575"
+  },
+  {
+    "id": "place-osm-way-589549286",
+    "name": "VA Ngamwongwan",
+    "catalog_status": "mapped",
+    "source_url": "https://www.openstreetmap.org/way/589549286"
+  },
+  {
+    "id": "place-osm-way-194327363",
+    "name": "North Park Place",
+    "catalog_status": "mapped",
+    "source_url": "https://www.openstreetmap.org/way/194327363"
+  },
+  {
+    "id": "place-osm-way-259378886",
+    "name": "ผึ้งหลวงอพาร์ทเม้นท์",
+    "catalog_status": "mapped",
+    "source_url": "https://www.openstreetmap.org/way/259378886"
+  },
+  {
+    "id": "place-osm-way-397531170",
+    "name": "Twintown Mansion 1",
+    "catalog_status": "mapped",
+    "source_url": "https://www.openstreetmap.org/way/397531170"
+  },
+  {
+    "id": "place-osm-way-397531171",
+    "name": "Twintown Mansion 2",
+    "catalog_status": "mapped",
+    "source_url": "https://www.openstreetmap.org/way/397531171"
+  },
+  {
+    "id": "place-osm-way-403104546",
+    "name": "VRS Apartment",
+    "catalog_status": "mapped",
+    "source_url": "https://www.openstreetmap.org/way/403104546"
+  },
+  {
+    "id": "place-osm-way-544281331",
+    "name": "หอพักนิสิตหญิง ลีลาวดี",
+    "catalog_status": "mapped",
+    "source_url": "https://www.openstreetmap.org/way/544281331"
+  },
+  {
+    "id": "place-osm-way-589551997",
+    "name": "สมบูรณ์สุข อพาร์ตเมนท์",
+    "catalog_status": "mapped",
+    "source_url": "https://www.openstreetmap.org/way/589551997"
+  },
+  {
+    "id": "place-osm-way-599175589",
+    "name": "ภูชาญเพลส",
+    "catalog_status": "mapped",
+    "source_url": "https://www.openstreetmap.org/way/599175589"
+  },
+  {
+    "id": "place-osm-way-605773015",
+    "name": "อาคาร สราญสุข สุพรีม",
+    "catalog_status": "mapped",
+    "source_url": "https://www.openstreetmap.org/way/605773015"
+  },
+  {
+    "id": "place-osm-way-605773422",
+    "name": "ศุภาลัย ซิตี้ รีสอร์ท รัชโยธิน - พหลโยธิน 32",
+    "catalog_status": "mapped",
+    "source_url": "https://www.openstreetmap.org/way/605773422"
+  },
+  {
+    "id": "place-osm-way-653516787",
+    "name": "ธนวินท์ เพลส",
+    "catalog_status": "mapped",
+    "source_url": "https://www.openstreetmap.org/way/653516787"
+  },
+  {
+    "id": "place-osm-way-727060497",
+    "name": "M&M Apartment",
+    "catalog_status": "mapped",
+    "source_url": "https://www.openstreetmap.org/way/727060497"
+  },
+  {
+    "id": "propertyhub-2753-ku",
+    "name": "ลุมพินี พาร์ค พหล 32",
+    "catalog_status": "rental_listing",
+    "source_url": "https://propertyhub.in.th/projects/lumpini-park-phahon-32"
+  },
+  {
+    "id": "place-osm-way-727060498",
+    "name": "N.S. Apartment",
+    "catalog_status": "mapped",
+    "source_url": "https://www.openstreetmap.org/way/727060498"
+  },
+  {
+    "id": "place-osm-way-817837879",
+    "name": "Regent Home 10",
+    "catalog_status": "mapped",
+    "source_url": "https://www.openstreetmap.org/way/817837879"
+  },
+  {
+    "id": "place-osm-way-825392337",
+    "name": "N.S. Apartment 2",
+    "catalog_status": "mapped",
+    "source_url": "https://www.openstreetmap.org/way/825392337"
+  },
+  {
+    "id": "place-osm-way-975655862",
+    "name": "หอพักไลค์แอดเกษตร",
+    "catalog_status": "mapped",
+    "source_url": "https://www.openstreetmap.org/way/975655862"
+  },
+  {
+    "id": "place-osm-way-975655863",
+    "name": "พลชนะเพลส2",
+    "catalog_status": "mapped",
+    "source_url": "https://www.openstreetmap.org/way/975655863"
+  },
+  {
+    "id": "place-osm-way-975754581",
+    "name": "หอพีพี",
+    "catalog_status": "mapped",
+    "source_url": "https://www.openstreetmap.org/way/975754581"
+  },
+  {
+    "id": "place-osm-way-975754582",
+    "name": "S.V",
+    "catalog_status": "mapped",
+    "source_url": "https://www.openstreetmap.org/way/975754582"
+  },
+  {
+    "id": "place-osm-way-975754584",
+    "name": "ทองปาน",
+    "catalog_status": "mapped",
+    "source_url": "https://www.openstreetmap.org/way/975754584"
+  },
+  {
+    "id": "place-osm-way-1011730535",
+    "name": "หอป้านุช",
+    "catalog_status": "mapped",
+    "source_url": "https://www.openstreetmap.org/way/1011730535"
+  },
+  {
+    "id": "place-osm-way-1011730536",
+    "name": "ถาวรเรซิเดนท์",
+    "catalog_status": "mapped",
+    "source_url": "https://www.openstreetmap.org/way/1011730536"
+  },
+  {
+    "id": "place-osm-way-1011730539",
+    "name": "บ้านเกษตร",
+    "catalog_status": "mapped",
+    "source_url": "https://www.openstreetmap.org/way/1011730539"
+  },
+  {
+    "id": "place-osm-way-1041422050",
+    "name": "Premio Vetro",
+    "catalog_status": "mapped",
+    "source_url": "https://www.openstreetmap.org/way/1041422050"
+  },
+  {
+    "id": "place-osm-way-1158612772",
+    "name": "พลัมคอนโดมิกซ์แจ้งวัฒนะ ตึก A",
+    "catalog_status": "mapped",
+    "source_url": "https://www.openstreetmap.org/way/1158612772"
+  },
+  {
+    "id": "place-osm-way-1158612776",
+    "name": "พลัมคอนโดมิกซ์ ตึก C",
+    "catalog_status": "mapped",
+    "source_url": "https://www.openstreetmap.org/way/1158612776"
+  },
+  {
+    "id": "place-osm-way-1158621974",
+    "name": "พลัมคอนโดแจ้งวัฒนะเฟส 1 ตึก A",
+    "catalog_status": "mapped",
+    "source_url": "https://www.openstreetmap.org/way/1158621974"
+  },
+  {
+    "id": "place-osm-way-1334181347",
+    "name": "Cosmo Place",
+    "catalog_status": "mapped",
+    "source_url": "https://www.openstreetmap.org/way/1334181347"
+  },
+  {
+    "id": "place-osm-way-1334181348",
+    "name": "เรือนทรัพย์ คอนโด",
+    "catalog_status": "mapped",
+    "source_url": "https://www.openstreetmap.org/way/1334181348"
+  },
+  {
+    "id": "place-osm-way-1447361849",
+    "name": "บ้านมะพร้าวอพาร์ทเม้น",
+    "catalog_status": "mapped",
+    "source_url": "https://www.openstreetmap.org/way/1447361849"
+  },
+  {
+    "id": "propertyhub-327-ku",
+    "name": "เซ็นทรัล รัชโยธิน ปาร์ค",
+    "catalog_status": "rental_listing",
+    "source_url": "https://propertyhub.in.th/projects/central-ratchayothin-park"
+  },
+  {
+    "id": "propertyhub-2899-ku",
+    "name": "ยู ทรี คอนโด @ แยกเกษตร",
+    "catalog_status": "rental_listing",
+    "source_url": "https://propertyhub.in.th/projects/you-3-condo-yak-kaset"
+  },
+  {
+    "id": "propertyhub-3302-ku",
+    "name": "เซียล่า ศรีปทุม",
+    "catalog_status": "rental_listing",
+    "source_url": "https://propertyhub.in.th/projects/ciela-sripatum"
+  },
+  {
+    "id": "propertyhub-388-ku",
+    "name": "เดอะ คีย์ พหลโยธิน",
+    "catalog_status": "rental_listing",
+    "source_url": "https://propertyhub.in.th/projects/the-key-phahonyothin"
+  },
+  {
+    "id": "propertyhub-4277-ku",
+    "name": "เคฟ ซี้ด เกษตร",
+    "catalog_status": "rental_listing",
+    "source_url": "https://propertyhub.in.th/projects/kave-seed-kaset"
+  },
+  {
+    "id": "renthub-11156-ku",
+    "name": "Tuscany Avenue Service Apartment",
+    "catalog_status": "rental_listing",
+    "source_url": "https://www.renthub.in.th/tuscany-avenue-service-apartment-free-wi-fi"
+  },
+  {
+    "id": "renthub-12458-ku",
+    "name": "Sena Residence เสนาเรสซิเด้นซ์",
+    "catalog_status": "rental_listing",
+    "source_url": "https://www.renthub.in.th/sena-residence-เสนาเรสซิเด้นซ์"
+  },
+  {
+    "id": "renthub-15419-ku",
+    "name": "ริณวรา อพาร์ทเม้นท์ (Rinwara Apartment)",
+    "catalog_status": "rental_listing",
+    "source_url": "https://www.renthub.in.th/ริณวรา-อพาร์ทเม้นท์-rinwara-apartment-ใกล้-ม-เกษตรศาสตร์-ซ-พหลโยธิน34"
+  },
+  {
+    "id": "renthub-1908-ku",
+    "name": "วรรธนสิน เพลส (Wanthanasin Place)",
+    "catalog_status": "rental_listing",
+    "source_url": "https://www.renthub.in.th/วรรธนสิน-เพลส-รัชดา-36-wanthanasin-place"
+  },
+  {
+    "id": "renthub-28190-ku",
+    "name": "พาโน รัชดา 36 อพาร์ทเมนท์",
+    "catalog_status": "rental_listing",
+    "source_url": "https://www.renthub.in.th/พาโน-รัชดา-36-อพาร์ทเมนท์"
+  },
+  {
+    "id": "renthub-37036-ku",
+    "name": "แองจี้ เรสซิเดนซ์ 2 (รัชดา36)",
+    "catalog_status": "rental_listing",
+    "source_url": "https://www.renthub.in.th/แองจี้-เรสซิเดนซ์-2-รัชดา36"
+  },
+  {
+    "id": "renthub-39292-kmutt",
+    "name": "กานรินทร์อพาร์ทเม้นท์",
+    "catalog_status": "rental_listing",
+    "source_url": "https://www.renthub.in.th/กานรินทร์อพาร์ทเม้นท์"
+  },
+  {
+    "id": "renthub-39390-kmutt",
+    "name": "สบาย 45 เรสซิเดนท์",
+    "catalog_status": "rental_listing",
+    "source_url": "https://www.renthub.in.th/สบาย-45-เรสซิเดนท์"
+  },
+  {
+    "id": "renthub-43296-ku",
+    "name": "โฮมแมนชั่น 2 ลาดพร้าววังหิน 82",
+    "catalog_status": "rental_listing",
+    "source_url": "https://www.renthub.in.th/โฮมแมนชั่น2​-ลาดพร้าววังหิน​-82​-ใกล้สี่แยกวังหิน"
+  },
+  {
+    "id": "renthub-49468-kmutt",
+    "name": "ยู อพาร์ทเมนท์ สุขสวัสดิ์",
+    "catalog_status": "rental_listing",
+    "source_url": "https://www.renthub.in.th/ยู-อพาร์ทเมนท์-สุขสวัสดิ์-ราษฎร์บูรณะ-โลตัส-บางปะกอก-โรงพยาบาล-บางปะกอก"
+  },
+  {
+    "id": "renthub-53335-kmutt",
+    "name": "บ้านชุ่มเย็น",
+    "catalog_status": "rental_listing",
+    "source_url": "https://www.renthub.in.th/บ้านชุ่มเย็น"
+  },
+  {
+    "id": "renthub-57717-kmutt",
+    "name": "เมตตาแมนชั่น",
+    "catalog_status": "rental_listing",
+    "source_url": "https://www.renthub.in.th/เมตตาแมนชั่น--2"
+  },
+  {
+    "id": "renthub-62930-ku",
+    "name": "กรรณิกา สวีท (รัชดาภิเษก 36 แยก 9-7)",
+    "catalog_status": "rental_listing",
+    "source_url": "https://www.renthub.in.th/กรรณิกา-สวีท-รัชดาภิเษก-36-แยก-9-7"
+  },
+  {
+    "id": "renthub-63019-kmutt",
+    "name": "R-living",
+    "catalog_status": "rental_listing",
+    "source_url": "https://www.renthub.in.th/r-living"
+  },
+  {
+    "id": "renthub-63756-kmutt",
+    "name": "หอพักหญิงพรนิษฐา",
+    "catalog_status": "rental_listing",
+    "source_url": "https://www.renthub.in.th/หอพักหญิงพรนิษฐา"
+  },
+  {
+    "id": "renthub-67314-ku",
+    "name": "โอลีฟ วิภา-พหล",
+    "catalog_status": "rental_listing",
+    "source_url": "https://www.renthub.in.th/โอลีฟ-วิภา-พหล"
+  },
+  {
+    "id": "renthub-67423-ku",
+    "name": "SpaceLab Studio",
+    "catalog_status": "rental_listing",
+    "source_url": "https://www.renthub.in.th/spacelab-studio-i-อพาร์ทเมนท์ใหม่-รัชดา-36"
+  },
+  {
+    "id": "renthub-68168-kmutt",
+    "name": "Zense Residence",
+    "catalog_status": "rental_listing",
+    "source_url": "https://www.renthub.in.th/zense-residence-ที่พักใกล้มหาวิทยาลัยพระจอมเกล้าธนบุรี-มจธ-ย่าน-ประชาอุทิศ-สุขสวัสดิ์"
+  },
+  {
+    "id": "renthub-69421-kmutt",
+    "name": "บ้านมด อพาร์ทเม้น",
+    "catalog_status": "rental_listing",
+    "source_url": "https://www.renthub.in.th/บ้านมด-อพาร์ทเม้น"
+  },
+  {
+    "id": "renthub-71369-kmutt",
+    "name": "ประชาอุทิศเพลส",
+    "catalog_status": "rental_listing",
+    "source_url": "https://www.renthub.in.th/ประชาอุทิศเพลส"
+  },
+  {
+    "id": "renthub-7871-kmutt",
+    "name": "THE R00M 61",
+    "catalog_status": "rental_listing",
+    "source_url": "https://www.renthub.in.th/the-r00m-61"
+  },
+  {
+    "id": "renthub-8069-kmutt",
+    "name": "สุทธิจารีแมนชั่น",
+    "catalog_status": "rental_listing",
+    "source_url": "https://www.renthub.in.th/สุทธิจารีแมนชั่น"
+  },
+  {
+    "id": "propertyhub-parque-phutthabucha-48-kmutt",
+    "name": "ปาร์ค พุทธบูชา 48 (Parque Phutthabucha 48)",
+    "catalog_status": "rental_listing",
+    "source_url": "https://propertyhub.in.th/%E0%B9%80%E0%B8%8A%E0%B9%88%E0%B8%B2%E0%B8%84%E0%B8%AD%E0%B8%99%E0%B9%82%E0%B8%94/%E0%B9%82%E0%B8%84%E0%B8%A3%E0%B8%87%E0%B8%81%E0%B8%B2%E0%B8%A3-parque-phutthabucha-48"
+  },
+  {
+    "id": "propertyhub-the-privacy-pracha-uthit-suksawat-kmutt",
+    "name": "เดอะ ไพรเวซี่ ประชาอุทิศ–สุขสวัสดิ์ (The Privacy Pracha Uthit–Suksawat)",
+    "catalog_status": "rental_listing",
+    "source_url": "https://eng.scancondo.com/rent/175249/TP29-0029/for-rent-the-privacy-pracha-uthit---suk-sawat-the-project-is-located-on-the-main-road-making-travel-convenient-just-bring-your-suitcase-and-move-i"
+  },
+  {
+    "id": "propertyhub-library-houze-pracha-uthit-suk-sawat-kmutt",
+    "name": "ไลบรารี่ เฮ้าซ์ ประชาอุทิศ–สุขสวัสดิ์ (Library Houze)",
+    "catalog_status": "rental_listing",
+    "source_url": "https://propertyhub.in.th/%E0%B9%80%E0%B8%8A%E0%B9%88%E0%B8%B2%E0%B8%84%E0%B8%AD%E0%B8%99%E0%B9%82%E0%B8%94/%E0%B9%82%E0%B8%84%E0%B8%A3%E0%B8%87%E0%B8%81%E0%B8%B2%E0%B8%A3-library-houze-pracha-uthit-suk-sawat"
+  },
+  {
+    "id": "renthub-71841-kmutt",
+    "name": "ศรีไทย คอนโด (Srithai Condo)",
+    "catalog_status": "rental_listing",
+    "source_url": "https://www.renthub.in.th/%E0%B8%A8%E0%B8%A3%E0%B8%B5%E0%B9%84%E0%B8%97%E0%B8%A2%E0%B8%84%E0%B8%AD%E0%B8%99%E0%B9%82%E0%B8%94--3d1e0514"
+  },
+  {
+    "id": "renthub-69196-kmutt",
+    "name": "เดอะ เรสซิเดนซ์ มจธ. (The Residence KMUTT)",
+    "catalog_status": "rental_listing",
+    "source_url": "https://www.renthub.in.th/en/the-residence-kmutt-dormitory"
+  },
+  {
+    "id": "renthub-60356-kmutt",
+    "name": "หอพักสินทวี (Sintawee Dorm)",
+    "catalog_status": "rental_listing",
+    "source_url": "https://www.renthub.in.th/en/sintaweedorm"
+  },
+  {
+    "id": "renthub-58111-kmutt",
+    "name": "ยู เรสซิเดนซ์ พุทธบูชา 38 (U Residence)",
+    "catalog_status": "rental_listing",
+    "source_url": "https://www.renthub.in.th/en/u-residence--2"
+  },
+  {
+    "id": "propertyhub-kensington-kaset-campus-ku",
+    "name": "เคนซิงตัน เกษตร แคมปัส (Kensington Kaset Campus)",
+    "catalog_status": "rental_listing",
+    "source_url": "https://propertyhub.in.th/projects/kensington-kaset-campus"
+  },
+  {
+    "id": "propertyhub-chapter-one-the-campus-ku",
+    "name": "แชปเตอร์ วัน เดอะ แคมปัส เกษตร (Chapter One The Campus Kaset)",
+    "catalog_status": "rental_listing",
+    "source_url": "https://propertyhub.in.th/%E0%B9%80%E0%B8%8A%E0%B9%88%E0%B8%B2%E0%B8%84%E0%B8%AD%E0%B8%99%E0%B9%82%E0%B8%94/%E0%B9%82%E0%B8%84%E0%B8%A3%E0%B8%87%E0%B8%81%E0%B8%B2%E0%B8%A3-chapter-one-the-campus"
+  },
+  {
+    "id": "renthub-37276-ku",
+    "name": "บ้านพุดชาด (Phuttachad House Dormitory)",
+    "catalog_status": "rental_listing",
+    "source_url": "https://www.renthub.in.th/en/phuttachad-house-dormitory"
+  },
+  {
+    "id": "renthub-67672-ku",
+    "name": "บ้านทรงกลด 2 (SongKlod House 2)",
+    "catalog_status": "rental_listing",
+    "source_url": "https://www.renthub.in.th/en/songklod-house-2"
+  },
+  {
+    "id": "renthub-10422-ku",
+    "name": "Argape เกษตรศาสตร์",
+    "catalog_status": "rental_listing",
+    "source_url": "https://www.renthub.in.th/en/argape-kasert-university"
+  },
+  {
+    "id": "renthub-7593-ku",
+    "name": "หอพักเสริมสุข (Sermsuke Dormitory)",
+    "catalog_status": "rental_listing",
+    "source_url": "https://www.renthub.in.th/en/sermsuke-dormitory"
+  },
+  {
+    "id": "supannika-dormitory-ku",
+    "name": "หอพักหญิงสุพรรณิการ์ มหาวิทยาลัยเกษตรศาสตร์",
+    "catalog_status": "rental_listing",
+    "source_url": "https://www.ku.ac.th/th/dormitory/"
+  }
+]
