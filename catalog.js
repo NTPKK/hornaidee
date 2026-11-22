@@ -445,7 +445,8 @@
         (multiple ? '<p role="status"></p>' : '') +
         '<div class="gallery-viewer-zoom" role="group" aria-label="ปุ่มซูมภาพ">' +
         '<button type="button" class="gallery-viewer-button" data-gallery-zoom="-1" aria-label="ซูมออก">−</button>' +
-        '<button type="button" class="gallery-viewer-button" data-gallery-zoom="1" aria-label="ซูมเข้า">+</button></div></div>' +
+        '<button type="button" class="gallery-viewer-button" data-gallery-zoom="1" aria-label="ซูมเข้า">+</button>' +
+        '<button type="button" class="gallery-viewer-button" data-gallery-close aria-label="ปิดรูปหอพัก">×</button></div></div>' +
         '<div class="gallery-viewer-stage">' + (multiple ? previous : '') +
         '<div class="gallery-viewer-photo" role="region" aria-label="พื้นที่ดูรูป"><div class="gallery-viewer-frame"></div></div>' +
         (multiple ? next : '') + '</div>')
@@ -461,6 +462,9 @@
       let pressedBackdrop = false
       let pan = null
       dialog.classList.add('catalog-gallery-dialog')
+      const closeButton = dialog.querySelector('[data-gallery-close]')
+      closeButton.addEventListener('click', () => dialog.close())
+      closeButton.focus({ preventScroll: true })
 
       function setZoom(level) {
         stopPan()
