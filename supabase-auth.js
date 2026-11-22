@@ -56,8 +56,8 @@ const thaiError = (error) => {
   if (/invalid login credentials/i.test(message)) return 'อีเมลหรือรหัสผ่านไม่ถูกต้อง'
   if (/email not confirmed/i.test(message)) return 'กรุณายืนยันอีเมลก่อนเข้าสู่ระบบ'
   if (/user already registered/i.test(message)) return 'อีเมลนี้สมัครสมาชิกแล้ว กรุณาเข้าสู่ระบบ'
-  if (/password should be at least/i.test(message)) return 'รหัสผ่านต้องมีอย่างน้อย 6 ตัวอักษร'
-  if (/duplicate key|unique constraint/i.test(message)) return 'ชื่อผู้ใช้นี้ถูกใช้แล้ว กรุณาเลือกชื่ออื่น'
+  if (/password should be at least/i.test(message)) return 'รหัสผ่านต้องมีตัวอักษรอย่างน้อย 6 ตัว และตัวเลขอย่างน้อย 2 ตัว'
+  if (/duplicate key|unique constraint/i.test(message)) return 'ชื่อผู้ใช้นี้มีคนใช้แล้ว กรุณาเลือกชื่ออื่น'
   return message
 }
 
@@ -97,12 +97,12 @@ export async function updateProfile(values) {
   if (!user) return null
   const payload = {
     display_name: String(values.display_name || '').trim(),
-    username: String(values.username || '').trim().toLowerCase(),
+    username: String(values.username || '').trim(),
     university_id: values.university || null,
     status: values.status || 'student'
   }
   if (!payload.display_name || payload.display_name.length > 80) throw new Error('ชื่อที่แสดงต้องมี 1–80 ตัวอักษร')
-  if (!/^[a-z0-9_]{3,30}$/.test(payload.username)) throw new Error('ชื่อผู้ใช้ต้องเป็น a-z, 0-9 หรือ _ จำนวน 3–30 ตัว')
+  if (!payload.username) throw new Error('กรุณากรอกชื่อผู้ใช้')
   if (!['student', 'general'].includes(payload.status)) throw new Error('กรุณาเลือกสถานะที่ถูกต้อง')
   const { data, error } = await supabase.from('profiles').update(payload).eq('id', user.id).select().single()
   if (error) throw error
@@ -182,17 +182,26 @@ async function handleLogin(form) {
 }
 async function handleRegister(form) {
   const values = Object.fromEntries(new FormData(form))
-  if (!/^[a-z0-9_]{3,30}$/.test(values.username || '')) throw new Error('ชื่อผู้ใช้ต้องเป็น a-z, 0-9 หรือ _ จำนวน 3–30 ตัว')
-  if ((values.password || '').length < 8) throw new Error('รหัสผ่านต้องมีอย่างน้อย 8 ตัวอักษร')
+  if (!String(values.username || '').trim()) throw new Error('กรุณากรอกชื่อผู้ใช้')
+  if ((String(values.password || '').match(/\p{L}/gu) || []).length < 6 || (String(values.password || '').match(/[0-9]/g) || []).length < 2) throw new Error('รหัสผ่านต้องมีตัวอักษรอย่างน้อย 6 ตัว และตัวเลขอย่างน้อย 2 ตัว')
   if (values.password !== values.confirm) throw new Error('รหัสผ่านและยืนยันรหัสผ่านไม่ตรงกัน')
+  const { data: available, error: availabilityError } = await supabase.rpc('username_available', { candidate: values.username.trim() })
+  if (availabilityError) throw availabilityError
+  if (!available) throw new Error('ชื่อผู้ใช้นี้มีคนใช้แล้ว กรุณาเลือกชื่ออื่น')
   const { data, error } = await supabase.auth.signUp({
     email: values.email.trim(), password: values.password,
     options: { emailRedirectTo: `${location.origin}/login.html?returnTo=${encodeURIComponent(getReturnTo())}`, data: {
-      username: values.username.trim().toLowerCase(), display_name: values.username.trim(),
+      username: values.username.trim(), display_name: values.username.trim().slice(0, 80),
       university_id: values.university || null, status: values.status || 'student'
     } }
   })
-  if (error) throw error
+  if (error) {
+    if (/database error|duplicate|unique/i.test(String(error.message))) {
+      const latest = await supabase.rpc('username_available', { candidate: values.username.trim() })
+      if (!latest.error && latest.data === false) throw new Error('ชื่อผู้ใช้นี้มีคนใช้แล้ว กรุณาเลือกชื่ออื่น')
+    }
+    throw error
+  }
   if (data.session) location.replace(getReturnTo())
   else showStatus(form, 'สมัครสมาชิกสำเร็จ! กรุณาตรวจสอบอีเมลเพื่อยืนยันบัญชี แล้วจึงเข้าสู่ระบบ', 'notice')
 }

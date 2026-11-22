@@ -52,7 +52,7 @@
         rows('dorm_images', 'id,dorm_id,storage_path,alt_text,sort_order', 'dorm_id,sort_order,id'),
       ])
       let reviews = [], reviewsAvailable = true
-      try { reviews = await rows('public_reviews', 'id,dorm_id,rating,title,body,created_at,author_name', 'id') }
+      try { reviews = await rows('public_reviews', 'id,dorm_id,rating,title,body,created_at,author_name,author_avatar_url,author_status', 'id') }
       catch (_) { reviewsAvailable = false }
       const validNumber = value => ['number', 'string'].includes(typeof value) && String(value).trim() !== '' && Number.isFinite(Number(value)) && Number(value) >= 0
       for (const dorm of dorms) {
@@ -80,7 +80,7 @@
           images: images.filter(i => i.dorm_id === d.id), reviewsAvailable,
           reviews: reviews.filter(r => r.dorm_id === d.id).map(r => ({
             id: r.id, rating: r.rating, title: r.title, text: r.body,
-            author: r.author_name, date: r.created_at.slice(0, 10), createdAt: r.created_at,
+            author: r.author_name, avatarUrl: r.author_avatar_url || '', authorStatus: r.author_status || '', date: r.created_at.slice(0, 10), createdAt: r.created_at,
           })),
         }))
       return {

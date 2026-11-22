@@ -134,6 +134,7 @@
       distanceMin: university ? (params.get('distanceMin') || '').trim() : '',
       distance: university ? (params.get('distance') || '').trim() : '',
       sort: allowedSorts.includes(requestedSort) && (requestedSort !== 'distance' || university) ? requestedSort : 'recommended',
+      page: /^[1-9]\d*$/.test(params.get('page') || '') && Number.isSafeInteger(Number(params.get('page'))) ? Number(params.get('page')) : 1,
     }
   }
 
@@ -143,6 +144,7 @@
       if (filters[name]) params.set(name, filters[name])
     }
     if (filters.sort !== 'recommended') params.set('sort', filters.sort)
+    if (filters.page > 1) params.set('page', String(filters.page))
     filters.types.forEach((type) => params.append('type', type))
     filters.amenities.forEach((id) => params.append('amenity', id))
     return params
@@ -208,6 +210,24 @@
     return min <= max ? [min, max] : null
   }
 
+  function paginateDorms(items, requestedPage = 1) {
+    const pages = Math.max(1, Math.ceil(items.length / 25))
+    const page = Math.max(1, Math.min(pages, Number.isSafeInteger(requestedPage) ? requestedPage : 1))
+    const offset = (page - 1) * 25
+    return { items: items.slice(offset, offset + 25), page, pages, total: items.length, offset }
+  }
+
+  function dormContacts(dorm) {
+    if (dorm.type !== 'dorm' || dorm.isMappedPlace) return []
+    const channels = dorm.sourceMetadata?.contact?.channels
+    if (!Array.isArray(channels)) return []
+    return channels.flatMap(item => {
+      if (item?.kind === 'phone' && /^0\d{8,9}$/.test(item.value)) return [{ label: 'โทร ' + item.value, href: 'tel:' + item.value }]
+      if (item?.kind === 'line' && /^@[A-Za-z0-9_.-]+$/.test(item.value)) return [{ label: 'LINE ' + item.value, href: 'https://line.me/R/ti/p/' + encodeURIComponent(item.value) }]
+      return []
+    })
+  }
+
   function alignRangeBounds([min, max], step) {
     // Work in whole steps. Divide for fractional steps to avoid values like 1.7500000000000002.
     const valueAt = step < 1 ? index => index / (1 / step) : index => index * step
@@ -224,6 +244,7 @@
     const thumbs = Array.from(slider.querySelectorAll('input'))
     const step = Number(thumbs[0].step)
     const labels = Array.from(fieldset.querySelectorAll('.range-values strong'))
+    const inputs = Array.from(fieldset.querySelectorAll('[data-range-value]'))
     let bounds = null
     let selection = ['', '']
     let pointerId = null
@@ -235,10 +256,52 @@
       current().forEach((value, i) => {
         const text = bounds ? format(value) : '—'
         labels[i].textContent = text
+        if (inputs[i]) {
+          inputs[i].value = text
+          inputs[i].setAttribute('aria-invalid', 'false')
+        }
         thumbs[i].setAttribute('aria-valuetext', text)
         track.style.setProperty(i === 0 ? '--range-start' : '--range-end', (max > min ? (value - min) / (max - min) * 100 : 0) + '%')
       })
     }
+
+    function commitInput(index) {
+      const input = inputs[index]
+      if (!input || !bounds) return ''
+      const raw = input.value.trim().replace(/[฿,\s]|กม\./g, '')
+      if (raw && !/^\d+(?:\.\d+)?$/.test(raw)) {
+        input.setAttribute('aria-invalid', 'true')
+        return 'กรุณากรอกช่วงตัวเลขตั้งแต่ 0 ขึ้นไป'
+      }
+      const value = raw ? Number(raw) : bounds[index]
+      if (!Number.isFinite(value) || value < 0) {
+        input.setAttribute('aria-invalid', 'true')
+        return 'กรุณากรอกช่วงตัวเลขตั้งแต่ 0 ขึ้นไป'
+      }
+      const otherRaw = inputs[1-index]?.value.trim().replace(/[฿,\s]|กม\./g, '')
+      const other = otherRaw && /^\d+(?:\.\d+)?$/.test(otherRaw) ? Number(otherRaw) : current()[1-index]
+      if (index === 0 ? value > other : value < other) {
+        input.setAttribute('aria-invalid', 'true')
+        return 'ค่าต่ำสุดต้องไม่มากกว่าค่าสูงสุด'
+      }
+      thumbs[index].value = Math.max(bounds[0], Math.min(bounds[1], Math.round(value / step) * step))
+      selection[index] = thumbs[index].valueAsNumber === bounds[index] ? '' : thumbs[index].value
+      input.value = format(thumbs[index].valueAsNumber)
+      input.setAttribute('aria-invalid', 'false')
+      return ''
+    }
+    function commitInputs() {
+      for (let index = 0; index < inputs.length; index++) {
+        const error = commitInput(index)
+        if (error) return error
+      }
+      paint()
+      return ''
+    }
+    inputs.forEach((input, index) => {
+      input.addEventListener('focus', () => input.select())
+      input.addEventListener('change', commitInputs)
+    })
 
     function moveThumb(index, value) {
       const before = current()
@@ -302,10 +365,11 @@
         return selection
       },
       values: () => selection,
+      commit: commitInputs,
     }
   }
 
-  Object.assign(app, { ratingSummary, readFilters, serializeFilters, validateFilters, filterDorms, hasPrice, priceBounds, alignRangeBounds, priceRangeText, cardPriceSummary, distanceLabel, sourcePhotoPreview, mergeLocalPhotoPreviews, amenityIcon })
+  Object.assign(app, { ratingSummary, readFilters, serializeFilters, validateFilters, filterDorms, hasPrice, priceBounds, alignRangeBounds, paginateDorms, dormContacts, priceRangeText, cardPriceSummary, distanceLabel, sourcePhotoPreview, mergeLocalPhotoPreviews, amenityIcon })
   if (typeof document === 'undefined' || !['home', 'search', 'dorm'].includes(document.body.dataset.page)) return
   async function start() {
     const { escape, placeholder } = app.ui
@@ -783,6 +847,8 @@
       form.elements.sort.addEventListener('change', () => form.requestSubmit())
       form.addEventListener('submit', (event) => {
         event.preventDefault()
+        const rangeError = priceRange.commit() || distanceRange.commit()
+        if (rangeError) { showError(rangeError, true); return }
         const params = new URLSearchParams(new FormData(form))
         const [min, max] = priceRange.values()
         const [distanceMin, distance] = distanceRange.values()
@@ -800,13 +866,31 @@
       })
       function renderResults(values) {
         const results = filterDorms(dorms, values)
+        const pagination = paginateDorms(results, values.page)
+        values = { ...values, page: pagination.page }
+        if (pagination.page !== readFilters(new URLSearchParams(root.location.search)).page) root.history.replaceState(null, '', searchPath(values))
         document.getElementById('result-count').textContent = 'พบ ' + results.length + ' รายการที่พัก'
-        document.getElementById('result-context').textContent = (live ? 'ข้อมูลจากฐานข้อมูล · ' : 'ข้อมูลตัวอย่าง · ') + (getUniversity(values.university)?.shortName || 'ทุกมหาวิทยาลัย')
+        document.getElementById('result-context').textContent = (live ? 'ข้อมูลจากฐานข้อมูล · ' : 'ข้อมูลตัวอย่าง · ') + (getUniversity(values.university)?.shortName || 'ทุกมหาวิทยาลัย') + (results.length ? ' · แสดง ' + (pagination.offset + 1) + '–' + (pagination.offset + pagination.items.length) + ' จาก ' + results.length + ' รายการ' : '')
         document.getElementById('results').innerHTML = results.length
-          ? results.map((dorm) => card(dorm, values, true)).join('')
+          ? pagination.items.map((dorm) => card(dorm, values, true)).join('')
           : '<div class="empty"><span class="empty-symbol" aria-hidden="true">⌕</span><h2>ไม่พบหอพักที่ตรงกับเงื่อนไข</h2><p class="muted">ลองเปลี่ยนคำค้น ลดตัวกรอง หรือเลือกทุกมหาวิทยาลัย</p><button type="button" class="button" data-reset-filters>ล้างตัวกรองทั้งหมด</button></div>'
+        const nav = document.getElementById('result-pagination')
+        nav.hidden = pagination.pages <= 1
+        const pageLink = (number, label = number) => '<a class="button' + (number === pagination.page ? ' primary' : '') + '" href="' + escape(searchPath({ ...values, page: number })) + '" data-result-page="' + number + '"' + (number === pagination.page ? ' aria-current="page"' : '') + '>' + label + '</a>'
+        const first = Math.max(1, Math.min(pagination.page - 2, pagination.pages - 4))
+        nav.innerHTML = (pagination.page > 1 ? pageLink(pagination.page - 1, 'ก่อนหน้า') : '') + Array.from({length: Math.min(5, pagination.pages)}, (_, index) => pageLink(first + index)).join('') + (pagination.page < pagination.pages ? pageLink(pagination.page + 1, 'ถัดไป') : '')
         hydrateImages()
       }
+      document.getElementById('result-pagination').addEventListener('click', event => {
+        const link = event.target.closest('[data-result-page]')
+        if (!link || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return
+        event.preventDefault()
+        const values = { ...readFilters(new URLSearchParams(root.location.search)), page: Number(link.dataset.resultPage) }
+        root.history.pushState(null, '', searchPath(values))
+        renderResults(values)
+        document.querySelector('.results-section').scrollTop = 0
+        document.getElementById('result-count').focus({ preventScroll: true })
+      })
       function restoreControls(values) {
         for (const key of ['q', 'university', 'sort']) form.elements.namedItem(key).value = values[key]
         for (const input of form.querySelectorAll('[name="type"]')) input.checked = values.types.includes(input.value)
@@ -857,6 +941,7 @@
         return '<li>ภาพที่ ' + (index + 1) + (caption ? ' · ' + escape(caption) : '') + ' · ' + credit + '</li>'
       }).join('')
       const extra = photos.length - visiblePhotos.length
+      const contacts = dormContacts(dorm)
       const gallery = visiblePhotos.length ? visiblePhotos.map(({ picture, preview }, index) => {
         const number = index + 1
         const more = extra > 0 && number === visiblePhotos.length
@@ -884,10 +969,11 @@
         '<p>' + ratingMarkup(dorm) + '</p>' +
         (!live ? '<p class="muted field-hint review-disclaimer">ข้อความสาธิต ไม่ใช่รีวิวจากผู้เข้าพักจริง</p>' : '') +
         (summary.count ? reviewPreviews.map((review) =>
-          '<article class="review"><span class="avatar" aria-hidden="true">ตย</span><div><div class="review-meta"><strong>' + escape(review.author) + '</strong><span>· ' +
+          '<article class="review">' + app.ui.reviewAvatar(review.author, review.avatarUrl) + '<div><div class="review-meta"><strong>' + escape(review.author) + '</strong><span>' + app.ui.memberStatus(review.authorStatus) + ' · ' +
           new Intl.DateTimeFormat('th-TH-u-ca-gregory', { day: 'numeric', month: 'short', year: 'numeric' }).format(new Date(review.date + 'T12:00:00')) +
           ' · ★ ' + review.rating + '</span></div><p class="muted">' + escape(review.text) + '</p></div></article>').join('')
           : '') + '</section>' +
+        (dorm.type === 'dorm' && !dorm.isMappedPlace ? '<section class="detail-section"><h2>ติดต่อหอพัก</h2>' + (contacts.length ? '<div class="detail-actions">' + contacts.map(contact => '<a class="button" href="' + escape(contact.href) + '"' + (contact.href.startsWith('https:') ? ' target="_blank" rel="noopener noreferrer"' : '') + '>' + escape(contact.label) + '</a>').join('') + '</div><p class="muted field-hint">ช่องทางที่หอพักเผยแพร่ในประกาศ กรุณาสอบถามราคาและห้องว่างกับหอพักโดยตรง</p>' : '<p class="muted">ยังไม่มีข้อมูลช่องทางติดต่อที่ตรวจสอบแล้ว</p>') + '</section>' : '') +
         '<section class="detail-section"><h2>ตำแหน่งโดยประมาณ</h2><p class="muted address">' + escape(dorm.address?.trim() || 'ยังไม่มีข้อมูลที่อยู่') + '</p>' +
         (map ? '<iframe class="detail-map" title="แผนที่ตำแหน่งของ ' + escape(dorm.name) + '" src="' + escape(map.embed) + '" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>' +
           '<a class="text-link detail-map-link" href="' + escape(map.external) + '" target="_blank" rel="noopener noreferrer">เปิดใน Google Maps</a>' :

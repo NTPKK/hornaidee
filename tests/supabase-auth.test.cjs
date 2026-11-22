@@ -5,7 +5,7 @@ const path = require('node:path')
 const vm = require('node:vm')
 
 function load({
-  forms = [], userResult = { data: { user: null }, error: null }, signIn, oauth, session = null,
+  forms = [], userResult = { data: { user: null }, error: null }, signIn, signUp, oauth, session = null,
   href = 'https://example.org/login.html', social = null, fetchSettings, database = {}, elements = {}, selects = [],
   resetPasswordForEmail, updateUser, sessionError = null, configureClient, cropAvatar
 } = {}) {
@@ -14,6 +14,7 @@ function load({
     getSession: async () => ({ data: { session }, error: sessionError }),
     onAuthStateChange() {},
     signInWithPassword: signIn || (async () => ({ error: null })),
+    signUp,
     signInWithOAuth: oauth,
     resetPasswordForEmail, updateUser,
   } }
@@ -77,6 +78,25 @@ test('missing auth session is treated as signed out and redirects safely', async
   assert.equal(await ctx.HornaideeAuth.getCurrentUser(), null)
   await ctx.HornaideeAuth.requireAuth({ returnTo: '//outside.example/path' })
   assert.equal(ctx.location.redirect, 'login.html?returnTo=index.html')
+})
+
+test('registration checks uniqueness and preserves arbitrary usernames with no university', async () => {
+  for (const available of [false, true]) {
+    const { form, status } = recoveryForm('register')
+    form.values = { username: 'ตั๋ม คนเดิม!', email: 'test@example.org', password: 'abcdef12', confirm: 'abcdef12', status: 'general', university: '' }
+    const writes = []
+    load({ forms: [form], database: { rpc: async (name, args) => {
+      assert.equal(name, 'username_available')
+      assert.equal(args.candidate, 'ตั๋ม คนเดิม!')
+      return { data: available, error: null }
+    } }, signUp: async payload => { writes.push(payload); return { data: { session: null }, error: null } } })
+    await form.submit()
+    assert.equal(writes.length, available ? 1 : 0)
+    if (available) {
+      assert.equal(writes[0].options.data.username, 'ตั๋ม คนเดิม!')
+      assert.equal(writes[0].options.data.university_id, null)
+    } else assert.match(status.textContent, /มีคนใช้แล้ว/)
+  }
 })
 
 test('auth form rejects invalid input and blocks a second submission while busy', async () => {
@@ -153,7 +173,7 @@ test('a verified recovery link enables password confirmation and saves the new p
   assert.equal(fields.hidden, false)
   assert.equal(submit.disabled, false)
 
-  form.values = { password: 'new-password', confirm: 'mis-typed' }
+  form.values = { password: 'new-password12', confirm: 'mis-typed' }
   await form.submit()
   assert.equal(status.dataset.state, 'error')
   assert.deepEqual(calls, [])
@@ -161,7 +181,7 @@ test('a verified recovery link enables password confirmation and saves the new p
   form.values.confirm = form.values.password
   await form.submit()
   await form.submit()
-  assert.deepEqual(calls, ['new-password'])
+  assert.deepEqual(calls, ['new-password12'])
   assert.deepEqual(form.values, {})
   assert.equal(status.dataset.state, 'success')
   assert.equal(fields.hidden, true)
@@ -184,7 +204,7 @@ test('direct, expired, and unrelated callbacks cannot update a password, even wi
       updateUser: async () => assert.fail('Unverified recovery requested a password update'),
     })
     await new Promise(resolve => setImmediate(resolve))
-    form.values = { password: 'new-password', confirm: 'new-password' }
+    form.values = { password: 'new-password12', confirm: 'new-password12' }
     await form.submit()
     assert.equal(fields.hidden, true)
     assert.equal(retry.hidden, false)

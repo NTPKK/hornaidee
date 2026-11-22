@@ -77,10 +77,10 @@ function getReviews(reviews, sort) {
       <article class="review">
         <header class="review-head">
           <div class="author-wrap">
-            <span class="avatar" aria-hidden="true">${esc(r.author_name.slice(0, 2))}</span>
+            ${globalThis.Hornaidee.ui.reviewAvatar(r.author_name, r.avatarUrl)}
             <address class="author">
               <strong>${esc(r.author_name)}</strong>
-              <small>สมาชิก · ${esc(mockDorm.name)}</small>
+              <small>${globalThis.Hornaidee.ui.memberStatus(r.authorStatus)} · ${esc(mockDorm.name)}</small>
             </address>
           </div>
           <time class="review-date" datetime="${esc(r.created_at)}">${formatDate(r.created_at)}</time>
@@ -109,7 +109,8 @@ async function init() {
     const data = live ? await app.catalogApi.createReader(app.catalogConfig).load({ includePlaces: true }) : app;
     const dorm = data.dorms.find(d => d.id === id);
     if (!dorm) throw new Error('ไม่พบหอพักนี้');
-    mockDorm = { ...dorm, price: dorm.min ?? dorm.max, image_url: '' };
+    const image_url = live && dorm.images?.length ? await app.catalogApi.createReader(app.catalogConfig).imageUrl(dorm.images[0].storage_path).catch(() => '') : '';
+    mockDorm = { ...dorm, price: dorm.min ?? dorm.max, image_url };
     getDormInfo(mockDorm);
     if (live && dorm.reviewsAvailable !== true) {
       $('review-description').textContent = 'โหลดรีวิวไม่สำเร็จ กรุณาโหลดหน้าอีกครั้ง';
@@ -117,7 +118,7 @@ async function init() {
       $('review-results').hidden = true;
       return;
     }
-    const reviews = dorm.reviews.map(r => ({ rating: r.rating, title: r.title || '', body: r.text, author_name: r.author, created_at: r.createdAt || r.date + 'T12:00:00' }));
+    const reviews = dorm.reviews.map(r => ({ rating: r.rating, title: r.title || '', body: r.text, author_name: r.author, avatarUrl: r.avatarUrl, authorStatus: r.authorStatus, created_at: r.createdAt || r.date + 'T12:00:00' }));
     getSummary(reviews);
     getReviews(reviews, "newest");
     if (!live) $('page-title').textContent += ' · ตัวอย่าง';

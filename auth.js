@@ -10,7 +10,7 @@
     const email = String(values.email || '').trim()
     const password = String(values.password || '')
     if (mode === 'register' || mode === 'profile') {
-      if (!/^[a-z0-9_]{3,30}$/.test(username)) errors.username = 'ชื่อผู้ใช้ต้องเป็น a-z, 0-9 หรือ _ จำนวน 3–30 ตัว'
+      if (!username) errors.username = 'กรุณากรอกชื่อผู้ใช้'
       if (!['student', 'general'].includes(values.status)) errors.status = 'กรุณาเลือกสถานะที่ถูกต้อง'
       if (values.university && !(app.universities || []).some((item) => item.id === values.university)) {
         errors.university = 'กรุณาเลือกมหาวิทยาลัยจากรายการ หรือเลือกไม่ระบุ'
@@ -21,7 +21,7 @@
     }
     if (mode === 'login' && !password) errors.password = 'กรุณากรอกรหัสผ่าน'
     if (mode === 'register' || mode === 'reset') {
-      if (password.length < 8) errors.password = 'รหัสผ่านต้องยาวอย่างน้อย 8 ตัวอักษร'
+      if ((password.match(/\p{L}/gu) || []).length < 6 || (password.match(/[0-9]/g) || []).length < 2) errors.password = 'รหัสผ่านต้องมีตัวอักษรอย่างน้อย 6 ตัว และตัวเลขอย่างน้อย 2 ตัว'
       if (password !== String(values.confirm || '')) errors.confirm = 'รหัสผ่านและยืนยันรหัสผ่านไม่ตรงกัน'
     }
     if (mode === 'profile') {

@@ -591,3 +591,10 @@ fieldset:disabled .choice { color: #8695A8; cursor: default; }
   #results > .row .card-body { padding: 20px 24px; }
   .row .result-card-info h3 { font-size: 24px; }
 }
+.range-values label{display:block;min-width:0;flex:1}
+.range-values label:last-child{text-align:right}
+.range-values input{display:block;width:100%;min-width:0;padding:6px 8px;border:1px solid var(--line,#dce3ef);border-radius:6px;background:#fff;color:#182f59;font:inherit;font-weight:700}
+.range-values label:last-child input{text-align:right}
+.range-values input[aria-invalid="true"]{border-color:#b53939}
+.result-pagination{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;padding:24px 0}
+.result-pagination[hidden]{display:none}

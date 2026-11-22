@@ -39,8 +39,22 @@
       '<div class="site-footer"><div class="container footer-inner"><span>© ' + new Date().getFullYear() + ' หอไหนดี · ค้นหาและแบ่งปันประสบการณ์หอพัก</span><span>ข้อมูลตัวอย่างสำหรับทดลองใช้งาน</span></div></div>'
   }
 
-  app.ui = Object.freeze({ escape, placeholder, showInfo, renderLayout })
+  function reviewAvatar(name, url) {
+    let safe = ''
+    try {
+      const parsed = new URL(url)
+      if (parsed.protocol === 'https:' && !parsed.username && !parsed.password) safe = parsed.href
+    } catch {}
+    return '<span class="avatar review-avatar" aria-hidden="true"><span>' + escape(Array.from(String(name || 'สมาชิก')).slice(0, 2).join('')) + '</span>' +
+      (safe ? '<img src="' + escape(safe) + '" alt="" loading="lazy" referrerpolicy="no-referrer">' : '') + '</span>'
+  }
+  const memberStatus = status => status === 'student' ? 'นักศึกษา' : status === 'general' ? 'บุคคลทั่วไป' : 'สมาชิก'
+  app.ui = Object.freeze({ escape, placeholder, showInfo, renderLayout, reviewAvatar, memberStatus })
   if (typeof document === 'undefined') return
+
+  document.addEventListener('error', event => {
+    if (event.target.matches?.('.review-avatar img')) event.target.remove()
+  }, true)
 
   renderLayout()
   const reducedMotion = root.matchMedia?.('(prefers-reduced-motion: reduce)')

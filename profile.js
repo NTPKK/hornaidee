@@ -53,7 +53,7 @@
     const [profile, activity] = await Promise.all([auth.getProfile(user.id), app.integrations.getMyActivity()])
     if (!profile) throw new Error('ไม่พบข้อมูลสมาชิก กรุณาลองเข้าสู่ระบบอีกครั้ง')
     const username = '@' + profile.username
-    const memberStatus = profile.status === 'student' ? 'นักศึกษา' : 'ผู้ใช้งานทั่วไป'
+    const memberStatus = profile.status === 'student' ? 'นักศึกษา' : 'บุคคลทั่วไป'
     $('.user-text h1').textContent = profile.display_name
     $('.user-meta').textContent = username + ' · ' + memberStatus
     $('#profile-detail-name').textContent = profile.display_name

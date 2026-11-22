@@ -17,11 +17,12 @@ test('all nine pages load existing assets and new review scripts wait for DOM', 
 async function reviewPage(id, liveDorms) {
   const nodes = {}
   const element = () => ({ textContent: '', innerHTML: '', events: {}, addEventListener(k, f) { this.events[k] = f } })
-  const sandbox = { URLSearchParams, location: { search: id === null ? '' : '?' + new URLSearchParams({ id }) },
+  const sandbox = { URL, URLSearchParams, location: { search: id === null ? '' : '?' + new URLSearchParams({ id }) },
     document: { getElementById: key => nodes[key] ||= element() }, console: { error() {} },
     fetch: async () => { throw new Error('Unexpected legacy API call') } }
   vm.createContext(sandbox)
   vm.runInContext(fs.readFileSync(path.join(root, 'catalog-data.js'), 'utf8'), sandbox)
+  vm.runInContext(fs.readFileSync(path.join(root, 'script.js'), 'utf8').replace("if (typeof document === 'undefined') return", 'return'), sandbox)
   sandbox.Hornaidee.catalogConfig = { mode: liveDorms ? 'supabase' : 'mock' }
   if (liveDorms) {
     vm.runInContext(fs.readFileSync(path.join(root, 'catalog-api.js'), 'utf8'), sandbox)

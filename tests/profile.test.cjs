@@ -96,6 +96,6 @@ test('personal information uses the authenticated profile and selected universit
   const { nodes } = await render({ universityId: 'test-university' })
   assert.equal(nodes.get('#profile-detail-name').textContent, '<Real member>')
   assert.equal(nodes.get('#profile-detail-username').textContent, '@real_user')
-  assert.equal(nodes.get('#profile-detail-status').textContent, 'ผู้ใช้งานทั่วไป')
+  assert.equal(nodes.get('#profile-detail-status').textContent, 'บุคคลทั่วไป')
   assert.equal(nodes.get('.university-name').textContent, 'มหาวิทยาลัยตัวอย่าง')
 })

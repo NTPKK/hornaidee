@@ -1,0 +1,134 @@
+[
+  {
+    "id": "loft-17-residence-kmutt",
+    "source_url": "https://www.renthub.in.th/en/loft-17-residence-apartment-near-kmutt-university",
+    "checked_on": "2026-11-22",
+    "source_sha256": "dd09a6cb9c548a6d484e31114f4e07f20ffde4db80afccaa85c9f2ec5e2e020e",
+    "channels": [
+      {
+        "kind": "phone",
+        "value": "0649544404"
+      },
+      {
+        "kind": "line",
+        "value": "@loft17bkk"
+      }
+    ]
+  },
+  {
+    "id": "renthub-47746-kmutt",
+    "source_url": "https://www.renthub.in.th/loft39",
+    "checked_on": "2026-11-22",
+    "source_sha256": "0708b6e8ad40e66119164ecf11397463784aad50d6a71b57435db4243db5f86b",
+    "channels": [
+      {
+        "kind": "phone",
+        "value": "0858327719"
+      },
+      {
+        "kind": "phone",
+        "value": "0890186020"
+      },
+      {
+        "kind": "line",
+        "value": "@loft39"
+      }
+    ]
+  },
+  {
+    "id": "renthub-66678-kmutt",
+    "source_url": "https://www.renthub.in.th/หอพัก-กรีนไลฟ์เพลส-greenlifeplace-บางมด-ใกล้-มจธ-เดินไปเรียนได้",
+    "checked_on": "2026-11-22",
+    "source_sha256": "44222ed058c2f64b3058c35b3965f3817843dbf7f58db63df4f6e02be7a053c6",
+    "channels": [
+      {
+        "kind": "phone",
+        "value": "0959828932"
+      }
+    ]
+  },
+  {
+    "id": "renthub-36658-ku",
+    "source_url": "https://www.renthub.in.th/พลอยจีน-อพาร์ทเมนท์-ตึก-2-3-หอสห-และ-หอสตรี",
+    "checked_on": "2026-11-22",
+    "source_sha256": "22a101a5df5778084d0c8b4802ce0af58ce3dae43b48d88230e9407b71a5210d",
+    "channels": [
+      {
+        "kind": "phone",
+        "value": "025791914"
+      },
+      {
+        "kind": "phone",
+        "value": "0875314104"
+      },
+      {
+        "kind": "phone",
+        "value": "025790000"
+      }
+    ]
+  },
+  {
+    "id": "renthub-45791-ku",
+    "source_url": "https://www.renthub.in.th/บ้านอักษรา-ถนนงามวงศ์วาน-หลักสี่",
+    "checked_on": "2026-11-22",
+    "source_sha256": "9f13140cda76ffd47947b61dacf813ad3c531c5ad6dc192dccc5cbd8a052b27d",
+    "channels": [
+      {
+        "kind": "phone",
+        "value": "0866320783"
+      },
+      {
+        "kind": "phone",
+        "value": "0866311212"
+      },
+      {
+        "kind": "line",
+        "value": "@085diclk"
+      }
+    ]
+  },
+  {
+    "id": "renthub-65462-ku",
+    "source_url": "https://www.renthub.in.th/เอ็น-ดี-เพลส-อพาร์ทเม้นท์",
+    "checked_on": "2026-11-22",
+    "source_sha256": "6258f06994ac82ef362fd9742946e1c6d2a9dfbefccd59fbbe0997533e2f6cb3",
+    "channels": [
+      {
+        "kind": "phone",
+        "value": "0869716020"
+      }
+    ]
+  },
+  {
+    "id": "renthub-23953-ku",
+    "source_url": "https://www.renthub.in.th/portico-residence-หลัง-ม-จันทรเกษม-ไม่ติดรถไฟฟ้า-ห้ามเลี้ยงสัตว์",
+    "checked_on": "2026-11-22",
+    "source_sha256": "231c4911c6e33199fb3a4e347e9d68c7138fa908490fc442b626d6805a517cd3",
+    "channels": [
+      {
+        "kind": "phone",
+        "value": "0920484823"
+      },
+      {
+        "kind": "line",
+        "value": "@portico"
+      }
+    ]
+  },
+  {
+    "id": "renthub-48136-ku",
+    "source_url": "https://www.renthub.in.th/playground-studio-i-อพาร์ทเมนท์ใหม่-รัชดา-36",
+    "checked_on": "2026-11-22",
+    "source_sha256": "0b9f4461ffe678e78f42e939cb0e9c0b848f644a6abb62c33c2b1c29ea766064",
+    "channels": [
+      {
+        "kind": "phone",
+        "value": "0818797614"
+      },
+      {
+        "kind": "line",
+        "value": "@studiolife"
+      }
+    ]
+  }
+]

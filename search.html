@@ -6,16 +6,16 @@
   <meta name="description" content="ค้นหาหอพัก กรองตามมหาวิทยาลัย งบประมาณ ประเภท ระยะทาง และสิ่งอำนวยความสะดวก">
   <meta name="theme-color" content="#2367D1">
   <title>ค้นหาหอพัก — หอไหนดี</title>
-  <link rel="stylesheet" href="style.css?v=20261119-calm-loading">
-  <link rel="stylesheet" href="catalog.css?v=20261119-calm-loading">
+  <link rel="stylesheet" href="style.css?v=20261122-members-search">
+  <link rel="stylesheet" href="catalog.css?v=20261122-members-search">
   <script src="supabase-config.js" defer></script>
   <script src="catalog-data.js" defer></script>
-  <script src="script.js?v=20261119-calm-loading" defer></script>
+  <script src="script.js?v=20261122-members-search" defer></script>
   <script src="catalog-config.js" defer></script>
-  <script src="catalog-api.js" defer></script>
+  <script src="catalog-api.js?v=20261122-members-search" defer></script>
   <script src="catalog-actions.js" defer></script>
-  <script src="catalog.js?v=20261122-gallery-no-credit" defer></script>
-  <script type="module" src="supabase-auth.js"></script>
+  <script src="catalog.js?v=20261122-members-search" defer></script>
+  <script type="module" src="supabase-auth.js?v=20261122-members-search"></script>
 </head>
 <body data-page="search">
   <a class="skip-link" href="#main-content">ข้ามไปยังเนื้อหา</a>
@@ -42,7 +42,7 @@
         </div>
         <fieldset class="filter-group" id="price-options" disabled>
           <legend>ช่วงราคา / เดือน</legend>
-          <div class="range-values"><span>ต่ำสุด <strong>—</strong></span><span>สูงสุด <strong>—</strong></span></div>
+          <div class="range-values"><label>ต่ำสุด <input type="text" inputmode="numeric" data-range-value aria-label="กรอกราคาต่ำสุด" autocomplete="off"><strong class="sr-only">—</strong></label><label>สูงสุด <input type="text" inputmode="numeric" data-range-value aria-label="กรอกราคาสูงสุด" autocomplete="off"><strong class="sr-only">—</strong></label></div>
           <div class="range-slider">
             <div class="range-track" aria-hidden="true"></div>
             <input type="range" step="10" aria-label="ราคาต่ำสุด" aria-describedby="price-hint filter-error">
@@ -57,7 +57,7 @@
         </fieldset>
         <fieldset class="filter-group" id="distance-options" disabled>
           <legend>ระยะทางจากมหาวิทยาลัย</legend>
-          <div class="range-values"><span>ใกล้สุด <strong>—</strong></span><span>ไกลสุด <strong>—</strong></span></div>
+          <div class="range-values"><label>ใกล้สุด <input type="text" inputmode="decimal" data-range-value aria-label="กรอกระยะทางต่ำสุด" autocomplete="off"><strong class="sr-only">—</strong></label><label>ไกลสุด <input type="text" inputmode="decimal" data-range-value aria-label="กรอกระยะทางสูงสุด" autocomplete="off"><strong class="sr-only">—</strong></label></div>
           <div class="range-slider">
             <div class="range-track" aria-hidden="true"></div>
             <input type="range" step="0.01" aria-label="ระยะทางต่ำสุด" aria-describedby="distance-hint filter-error">
@@ -93,7 +93,7 @@
           </div>
         </section>
         <div class="results-toolbar">
-          <div><h2 id="result-count" aria-live="polite">กำลังเตรียมรายการ</h2><p class="muted field-hint" id="result-context">ข้อมูลตัวอย่าง</p></div>
+          <div><h2 id="result-count" tabindex="-1" aria-live="polite">กำลังเตรียมรายการ</h2><p class="muted field-hint" id="result-context">ข้อมูลตัวอย่าง</p></div>
           <div class="results-controls">
             <label class="sr-only" for="search-query">ค้นหาชื่อหอพัก</label>
             <input id="search-query" name="q" placeholder="ค้นหาชื่อหอพัก" maxlength="120">
@@ -109,6 +109,7 @@
           </div>
         </div>
         <div id="results" class="result-list" data-catalog-loading></div>
+        <nav id="result-pagination" class="result-pagination" aria-label="หน้าผลค้นหา" hidden></nav>
       </section>
     </form>
     </div>

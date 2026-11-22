@@ -151,7 +151,7 @@ do $$ begin
     alter table public.profiles add constraint profiles_university_id_fkey foreign key (university_id) references public.universities(id);
   end if;
   if not exists(select 1 from pg_constraint where conrelid='public.profiles'::regclass and conname='profiles_username_format') then
-    alter table public.profiles add constraint profiles_username_format check (username ~ '^[a-z0-9_]{3,30}$');
+    alter table public.profiles add constraint profiles_username_format check (char_length(btrim(username)) > 0);
     alter table public.profiles add constraint profiles_display_name_length check (char_length(btrim(display_name)) between 1 and 80);
   end if;
 end $$;
@@ -214,10 +214,10 @@ begin
 
   insert into public.profiles (id, username, display_name, university_id, status, avatar_url)
   values (new.id,
-    coalesce(nullif(lower(btrim(meta->>'username')), ''), 'user_' || substr(replace(new.id::text, '-', ''), 1, 20)),
-    coalesce(nullif(btrim(meta->>'display_name'), ''), left(provider_name, 80), 'สมาชิกใหม่'),
-    nullif(meta->>'university_id', ''),
-    coalesce(nullif(meta->>'status', ''), 'student'),
+    coalesce(nullif(btrim(meta->>'username'), ''), 'user_' || replace(new.id::text, '-', '')),
+    left(coalesce(nullif(btrim(meta->>'display_name'), ''), provider_name, 'สมาชิกใหม่'), 80),
+    coalesce(nullif(meta->>'university_id', ''), nullif(meta->>'university', '')),
+    case when meta->>'status' = 'general' then 'general' else 'student' end,
     provider_avatar);
   return new;
 end $$;
@@ -263,10 +263,21 @@ create policy favorites_delete_own on public.favorites for delete to authenticat
 create policy favorites_rental_listing_insert on public.favorites as restrictive for insert to authenticated
  with check(exists(select 1 from public.dorms d where d.id=favorites.dorm_id and d.catalog_status='rental_listing'));
 
+create unique index if not exists profiles_username_normalized_key on public.profiles (lower(btrim(username)));
+
+create or replace function public.username_available(candidate text) returns boolean
+language sql stable security definer set search_path = '' as $$
+  select nullif(btrim(candidate), '') is not null and not exists (
+    select 1 from public.profiles where lower(btrim(username)) = lower(btrim(candidate))
+  );
+$$;
+revoke all on function public.username_available(text) from public;
+grant execute on function public.username_available(text) to anon, authenticated;
+
 -- Intentional owner-executed projection: only public review/author fields, no private profile columns.
 create or replace view public.public_reviews with (security_barrier = true) as
 select r.id, r.dorm_id, r.rating, r.title, r.body, r.created_at, r.updated_at,
-  p.display_name as author_name, p.avatar_url as author_avatar_url
+  p.display_name as author_name, p.avatar_url as author_avatar_url, p.status as author_status
 from public.reviews r join public.profiles p on p.id = r.user_id;
 revoke all on public.public_reviews from public, anon, authenticated;
 grant select on public.public_reviews to anon, authenticated;

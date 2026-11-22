@@ -1,5 +1,13 @@
 # วิธีทำงานร่วมกันหลังรวม branch
 
+## เพิ่มเติม: งานตั๋มวันที่ 14 ธ.ค.
+
+หน้าของตั๋มโหลด JS แบบ defer ตามลำดับ `catalog-data.js` → `script.js` → `catalog-config.js` → `catalog-api.js` → `catalog-actions.js` → ไฟล์ adapter ของเพื่อน (ถ้ามี) → `catalog.js` ส่วนสมาชิกยังโหลดชุดเดิม การเชื่อม API ใช้ fetch ไม่เพิ่ม dependencies
+
+ไฟล์ใหม่ `catalog-config.js`, `catalog-api.js`, `catalog-actions.js` และ `supabase/` ส่วน catalog เป็นของตั๋ม จุดเชื่อมรีวิว/favorites/Auth อยู่บน `Hornaidee.integrations` ตาม [คู่มือ](catalog-database.md) ชื่อเหล่านี้เป็นสัญญาที่เสนอให้เพื่อนนำไป implement ยังไม่ได้ยืนยันว่า branch เพื่อนมีฟังก์ชันชื่อนี้อยู่แล้ว
+
+`script.js` ส่ง action ให้ `catalogActions` เมื่อมีโมดูลนี้ และเคารพ `event.defaultPrevented` เพื่อให้ gallery ที่แสดงรูปจริงไม่ถูก dialog ต้นแบบดักซ้ำ
+
 ## ก่อนเริ่มแก้ไฟล์
 
 บันทึกไฟล์ใน editor แล้วดู `git status` หากมีงานค้างให้ commit งานของตัวเองก่อน อย่าสลับ branch หรือ pull ทับงานที่ยังไม่ได้เก็บ

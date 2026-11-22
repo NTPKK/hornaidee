@@ -26,13 +26,54 @@ test('สมัครสมาชิกตรวจข้อมูลจำเ�
   for (const university of app.universities) {
     assert.equal(Object.keys(validate('register', { ...account, university: university.id })).length, 0)
   }
-  const errors = validate('register', { ...account, username: 'a!', email: 'bad', password: '123', confirm: '456', status: 'admin', university: 'unknown' })
+  const errors = validate('register', { ...account, username: ' ', email: 'bad', password: '123', confirm: '456', status: 'admin', university: 'unknown' })
   assert.deepEqual(Object.keys(errors).sort(), ['confirm', 'email', 'password', 'status', 'university', 'username'])
 })
 
 test('Login ไม่บังคับกติกาความยาวของรหัสผ่านใหม่ และต้องกรอก email/password', () => {
   assert.equal(Object.keys(validate('login', { email: ' demo@example.com ', password: 'old' })).length, 0)
   assert.deepEqual(Object.keys(validate('login', {})).sort(), ['email', 'password'])
+})
+
+test('username accepts Thai, punctuation and short names while requiring a nonblank value', () => {
+  for (const username of ['ก', 'ตั๋ม! นักศึกษา', 'a!', 'Name With Spaces', 'ก'.repeat(40)]) {
+    assert.equal(validate('register', { ...account, username }).username, undefined)
+  }
+  assert.ok(validate('register', { ...account, username: '  ' }).username)
+})
+
+test('signup and reset require at least six letters and two digits', () => {
+  for (const mode of ['register', 'reset']) {
+    for (const password of ['abcdef12', 'abcdefgh123!', 'กขคงจฉ12']) {
+      assert.equal(validate(mode, { ...account, password, confirm: password }).password, undefined)
+    }
+    for (const password of ['abcde123', 'abcdef1', '12345678', 'abcdefgh', 'abcde!!12']) {
+      assert.ok(validate(mode, { ...account, password, confirm: password }).password)
+    }
+  }
+})
+
+test('pagination includes exactly 25 records and preserves the page through URL round trips', () => {
+  const items = Array.from({ length: 51 }, (_, id) => ({ id }))
+  const second = app.paginateDorms(items, 2)
+  assert.equal(second.items.length, 25)
+  assert.equal(second.items[0].id, 25)
+  assert.equal(second.items[24].id, 49)
+  assert.equal(app.paginateDorms(items, 99).items.length, 1)
+  assert.equal(app.paginateDorms([], 3).page, 1)
+  const filters = app.readFilters(new URLSearchParams('q=หอ&page=2&min=1500'))
+  assert.equal(app.readFilters(app.serializeFilters(filters)).page, 2)
+  assert.equal(app.readFilters(new URLSearchParams('page=-2')).page, 1)
+})
+
+test('contact buttons include only validated dorm business channels', () => {
+  const dorm = { type: 'dorm', sourceMetadata: { contact: { channels: [{kind:'phone',value:'0649544404'}, {kind:'line',value:'@loft17bkk'}, {kind:'phone',value:'javascript:alert(1)'}] } } }
+  assert.equal(app.dormContacts(dorm).length, 2)
+  assert.equal(app.dormContacts({ ...dorm, type:'condo' }).length, 0)
+  assert.equal(app.dormContacts({ ...dorm, isMappedPlace:true }).length, 0)
+  assert.equal(app.ui.memberStatus('student'), 'นักศึกษา')
+  assert.equal(app.ui.memberStatus('general'), 'บุคคลทั่วไป')
+  assert.doesNotMatch(app.ui.reviewAvatar('ก', 'javascript:alert(1)'), /<img/)
 })
 
 test('แก้โปรไฟล์ตรวจชื่อและสถานะ โดยไม่มีฟิลด์รหัสผ่าน', () => {

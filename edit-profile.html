@@ -5,14 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#182f59">
   <title>แก้ไขโปรไฟล์ — หอไหนดี</title>
-  <link rel="stylesheet" href="style.css?v=20261119-calm-loading">
+  <link rel="stylesheet" href="style.css?v=20261122-members-search">
   <link rel="stylesheet" href="auth.css?v=20261121-avatar-crop">
   <script src="supabase-config.js" defer></script>
   <script src="catalog-data.js" defer></script>
-  <script src="script.js?v=20261119-calm-loading" defer></script>
-  <script src="auth.js" defer></script>
+  <script src="script.js?v=20261122-members-search" defer></script>
+  <script src="auth.js?v=20261122-members-search" defer></script>
   <script src="avatar-crop.js" defer></script>
-  <script type="module" src="supabase-auth.js?v=20261121-avatar-crop"></script>
+  <script type="module" src="supabase-auth.js?v=20261122-members-search"></script>
 </head>
 <body data-page="edit-profile">
   <a class="skip-link" href="#main-content">ข้ามไปยังเนื้อหา</a>
@@ -43,9 +43,8 @@
               </label>
               <div>
                 <label for="username">ชื่อผู้ใช้
-                  <input id="username" name="username" pattern="[a-z0-9_]{3,30}" autocapitalize="none" spellcheck="false" required aria-describedby="edit-profile-username-hint">
+                  <input id="username" name="username" autocapitalize="none" spellcheck="false" required>
                 </label>
-                <p class="field-hint" id="edit-profile-username-hint">ใช้ a–z, 0–9 หรือ _ รวม 3–30 ตัวอักษร</p>
               </div>
             </div>
           </section>
@@ -62,7 +61,7 @@
               <label for="status">สถานะ
                 <select id="status" name="status">
                   <option value="student" selected>นักศึกษา</option>
-                  <option value="general">ผู้ใช้งานทั่วไป</option>
+                  <option value="general">บุคคลทั่วไป</option>
                 </select>
               </label>
               <label class="edit-profile-email" for="email">อีเมล <span class="edit-profile-field-note">(อ่านอย่างเดียว)</span>
