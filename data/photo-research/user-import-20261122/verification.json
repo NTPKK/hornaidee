@@ -1,0 +1,31 @@
+{
+  "date": "2026-11-22",
+  "project_ref": "dlcjxzoogubtjjseynsr",
+  "bucket": "dorm-images",
+  "dry_run": "Passed with constraints immediate and rollback for each listing before commit",
+  "committed": [
+    {
+      "id": "cosmo-residence-kmutt",
+      "photos": 9,
+      "sort_order": [
+        0,
+        8
+      ]
+    },
+    {
+      "id": "renthub-1437-kmutt",
+      "photos": 4,
+      "sort_order": [
+        0,
+        3
+      ]
+    }
+  ],
+  "originals": "Byte-for-byte uploads, no edits or crops",
+  "duplicate": "Supplied Cosmo security image duplicated exactly; one copy retained",
+  "live_browser_checks": {
+    "cosmo": "Five gallery slots and +4; viewer shows image 5 of 9",
+    "mansion179": "Four gallery images, each complete with naturalWidth > 0"
+  },
+  "schema_and_policies_changed": false
+}
