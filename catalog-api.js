@@ -92,7 +92,7 @@
     async function getReviewDorm(id, { includeSummary = false } = {}) {
       if (typeof id !== 'string' || !id.trim()) return null
       const columns = includeSummary
-        ? 'id,name,type,catalog_status,price_min,price_max,dorm_universities!dorm_universities_dorm_id_fkey(distance_km,university:universities(short_name))'
+        ? 'id,name,type,catalog_status,price_min,price_max'
         : 'id,name'
       const query = new URLSearchParams({ select: columns, id: 'eq.' + id, limit: '2' })
       const matches = await json('/rest/v1/dorms?' + query)
@@ -100,7 +100,19 @@
       if (!matches.length) return null
       const dorm = matches[0]
       if (dorm?.id !== id || typeof dorm.name !== 'string' || !dorm.name.trim()) throw new Error('ข้อมูลหอพักไม่ถูกต้อง')
-      return { id: dorm.id, name: dorm.name }
+      if (!includeSummary) return { id: dorm.id, name: dorm.name }
+
+      // Distances are optional. An unavailable relation must not block writing a review.
+      let dormUniversities = []
+      try {
+        const links = new URLSearchParams({
+          select: 'distance_km,university:universities(short_name)',
+          dorm_id: 'eq.' + id,
+        })
+        const data = await json('/rest/v1/dorm_universities?' + links)
+        if (Array.isArray(data)) dormUniversities = data
+      } catch (_) { /* The form can still show the dorm name and available price. */ }
+      return { ...dorm, dorm_universities: dormUniversities }
     }
     async function imageUrl(path) {
       if (typeof path !== 'string' || path.split('/').some(part => !part || part === '.' || part === '..') || path.includes('\\')) {

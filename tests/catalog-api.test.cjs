@@ -346,6 +346,28 @@ test('write eligibility needs only an existing property ID and name', async () =
   assert.equal(await reader.getReviewDorm('missing'), null)
   assert.deepEqual(requested, Array(3).fill('/rest/v1/dorms'))
 })
+test('write page gets the dorm without embedding a named foreign key', async () => {
+  let distanceUnavailable = false
+  const reader = app().catalogApi.createReader(config, async url => {
+    const request = new URL(url)
+    if (request.pathname === '/rest/v1/dorms') {
+      assert.equal(request.searchParams.get('select'), 'id,name,type,catalog_status,price_min,price_max')
+      return { ok: true, json: async () => [{ id: 'mapped', name: 'Mapped', catalog_status: 'mapped', price_min: null }] }
+    }
+    assert.equal(request.pathname, '/rest/v1/dorm_universities')
+    assert.equal(request.searchParams.get('dorm_id'), 'eq.mapped')
+    if (distanceUnavailable) return { ok: false, status: 400 }
+    return { ok: true, json: async () => [{ distance_km: 1.8, university: { short_name: 'U' } }] }
+  })
+  const dorm = await reader.getReviewDorm('mapped', { includeSummary: true })
+  assert.equal(dorm.catalog_status, 'mapped')
+  assert.equal(dorm.price_min, null)
+  assert.equal(dorm.dorm_universities[0].distance_km, 1.8)
+  distanceUnavailable = true
+  const withoutDistance = await reader.getReviewDorm('mapped', { includeSummary: true })
+  assert.equal(withoutDistance.id, 'mapped')
+  assert.equal(withoutDistance.dorm_universities.length, 0)
+})
 test('one accommodation table preserves null rents and returns real reviews for mapped records',async()=>{
   const api=app()
   const tables={universities:[{id:'u',name:'U',short_name:'U'}],amenities:[],dorm_universities:[{dorm_id:'place-osm-way-2',university_id:'u',distance_km:0.4}],dorm_amenities:[],dorm_images:[],
