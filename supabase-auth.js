@@ -99,7 +99,7 @@ export async function updateProfile(values) {
     display_name: String(values.display_name || '').trim(),
     username: String(values.username || '').trim(),
     university_id: values.university || null,
-    status: values.status || 'student'
+    status: values.status || 'general'
   }
   if (!payload.display_name || payload.display_name.length > 80) throw new Error('ชื่อที่แสดงต้องมี 1–80 ตัวอักษร')
   if (!payload.username) throw new Error('กรุณากรอกชื่อผู้ใช้')
@@ -192,7 +192,7 @@ async function handleRegister(form) {
     email: values.email.trim(), password: values.password,
     options: { emailRedirectTo: `${location.origin}/login.html?returnTo=${encodeURIComponent(getReturnTo())}`, data: {
       username: values.username.trim(), display_name: values.username.trim().slice(0, 80),
-      university_id: values.university || null, status: values.status || 'student'
+      university_id: values.university || null, status: values.status || 'general'
     } }
   })
   if (error) {
@@ -392,17 +392,56 @@ function bindAuthForms() {
   })
 }
 
+function bindAccountDeletion(form) {
+  const trigger = $('[data-delete-account]', form)
+  const dialog = $('#delete-account-dialog')
+  if (!trigger || !dialog) return
+  const confirm = $('[data-confirm-delete]', dialog)
+  const cancel = $('button[value="cancel"]', dialog)
+  const status = $('.form-status', dialog)
+
+  trigger.disabled = false
+  trigger.addEventListener('click', () => {
+    status.hidden = true
+    dialog.showModal()
+  })
+  dialog.addEventListener('cancel', event => {
+    if (confirm.disabled) event.preventDefault()
+  })
+  confirm.addEventListener('click', async () => {
+    confirm.disabled = true
+    cancel.disabled = true
+    showStatus(dialog, 'กำลังลบบัญชี…')
+    try {
+      const { data, error } = await supabase.functions.invoke('delete-account')
+      if (error || data?.deleted !== true) throw error || new Error('Account deletion was not confirmed')
+    } catch {
+      showStatus(dialog, 'ลบบัญชีไม่สำเร็จ กรุณาลองใหม่', 'error')
+      confirm.disabled = false
+      cancel.disabled = false
+      confirm.focus()
+      return
+    }
+    try {
+      await supabase.auth.signOut({ scope: 'local' })
+    } finally {
+      location.replace('index.html')
+    }
+  })
+}
+
 async function initProfilePage() {
   if (document.body.dataset.page !== 'edit-profile') return
   const user = await requireAuth()
   if (!user) return
   const form = $('form[data-auth="profile"]')
+  bindAccountDeletion(form)
   const avatar = $('#profile-avatar')
   try {
     const profile = await getProfile(user.id)
     if (!profile) throw new Error('ไม่พบข้อมูลสมาชิก กรุณาลองเข้าสู่ระบบอีกครั้ง')
     if (profile) {
-      for (const [name, value] of Object.entries({ display: profile.display_name, username: profile.username, university: profile.university_id || '', status: profile.status || 'student' })) {
+      for (const [name, value] of Object.entries({ display: profile.display_name, username: profile.username, university: profile.university_id || '', status: profile.status || 'general' })) {
         const field = $(`[name="${name}"]`, form)
         if (field && value != null) field.value = value
       }

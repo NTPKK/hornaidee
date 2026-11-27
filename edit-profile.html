@@ -6,13 +6,14 @@
   <meta name="theme-color" content="#182f59">
   <title>แก้ไขโปรไฟล์ — หอไหนดี</title>
   <link rel="stylesheet" href="style.css?v=20261122-members-search">
-  <link rel="stylesheet" href="auth.css?v=20261121-avatar-crop">
+  <link rel="stylesheet" href="auth.css?v=20261127-compact-delete">
+  <link rel="stylesheet" href="dorm-review-delete.css?v=20261127-compact-delete">
   <script src="supabase-config.js" defer></script>
   <script src="catalog-data.js" defer></script>
   <script src="script.js?v=20261122-members-search" defer></script>
   <script src="auth.js?v=20261122-members-search" defer></script>
   <script src="avatar-crop.js" defer></script>
-  <script type="module" src="supabase-auth.js?v=20261122-members-search"></script>
+  <script type="module" src="supabase-auth.js?v=20261127-compact-delete"></script>
 </head>
 <body data-page="edit-profile">
   <a class="skip-link" href="#main-content">ข้ามไปยังเนื้อหา</a>
@@ -60,8 +61,8 @@
               </label>
               <label for="status">สถานะ
                 <select id="status" name="status">
-                  <option value="student" selected>นักศึกษา</option>
-                  <option value="general">บุคคลทั่วไป</option>
+                  <option value="student">นักศึกษา</option>
+                  <option value="general" selected>บุคคลทั่วไป</option>
                 </select>
               </label>
               <label class="edit-profile-email" for="email">อีเมล <span class="edit-profile-field-note">(อ่านอย่างเดียว)</span>
@@ -70,6 +71,7 @@
             </div>
           </section>
           <div class="edit-profile-actions">
+            <button class="button account-delete" type="button" data-delete-account disabled>ลบบัญชี</button>
             <p class="form-status" role="status" hidden></p>
             <button class="button primary" type="submit" disabled>บันทึกการเปลี่ยนแปลง</button>
           </div>
@@ -77,6 +79,15 @@
       </div>
     </div>
   </main>
+  <dialog class="delete-confirmation" id="delete-account-dialog" aria-labelledby="delete-account-title" aria-describedby="delete-account-description">
+    <h2 id="delete-account-title">ยืนยันการลบบัญชี</h2>
+    <p id="delete-account-description">บัญชี รูปโปรไฟล์ รีวิว และหอพักที่บันทึกไว้จะถูกลบถาวร</p>
+    <p class="form-status" role="status" hidden></p>
+    <form method="dialog" class="delete-confirmation-actions">
+      <button class="button" type="submit" value="cancel" autofocus>ยกเลิก</button>
+      <button class="button delete-confirmation-submit" type="button" data-confirm-delete>ยืนยันลบบัญชี</button>
+    </form>
+  </dialog>
   <dialog id="avatar-crop" class="avatar-crop" aria-labelledby="avatar-crop-title" aria-describedby="avatar-crop-hint">
     <h2 id="avatar-crop-title">ครอปรูปโปรไฟล์</h2>
     <p id="avatar-crop-hint">ลากรูปหรือใช้ปุ่มลูกศรเพื่อจัดตำแหน่งในวงกลม</p>

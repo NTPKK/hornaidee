@@ -12,15 +12,16 @@
     if (!ids.size) return
 
     const dialog = document.createElement('dialog')
+    dialog.className = 'delete-confirmation'
     dialog.setAttribute('aria-labelledby', 'dorm-review-delete-title')
     dialog.setAttribute('aria-describedby', 'dorm-review-delete-description')
     dialog.innerHTML = `
       <h2 id="dorm-review-delete-title">ลบรีวิวนี้หรือไม่?</h2>
-      <p id="dorm-review-delete-description">รีวิวนี้จะถูกลบถาวร</p>
+      <p id="dorm-review-delete-description">เมื่อลบแล้ว รีวิวนี้จะหายจากหน้าหอพักและโปรไฟล์ของคุณ</p>
       <p class="form-status" role="status" hidden></p>
-      <form method="dialog" class="dorm-review-delete-actions">
+      <form method="dialog" class="delete-confirmation-actions">
         <button class="button" type="submit" autofocus>ยกเลิก</button>
-        <button class="button dorm-review-delete-button" type="button">ยืนยันลบรีวิว</button>
+        <button class="button delete-confirmation-submit" type="button">ยืนยันลบรีวิว</button>
       </form>`
     document.body.append(dialog)
 
@@ -35,7 +36,7 @@
         if (!ids.has(id) || card.querySelector('[data-dorm-delete-review]')) continue
         const button = document.createElement('button')
         button.type = 'button'
-        button.className = 'button dorm-review-delete-button'
+        button.className = 'button review-delete-trigger'
         button.dataset.dormDeleteReview = id
         button.textContent = 'ลบรีวิว'
         const content = card.querySelector('[data-review-content]') || card

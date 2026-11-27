@@ -5,12 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>โปรไฟล์ | หอไหนดี</title>
   <link rel="stylesheet" href="style.css?v=20261122-members-search">
-  <link rel="stylesheet" href="profile.css?v=20261127-delete-review">
+  <link rel="stylesheet" href="profile.css?v=20261127-compact-delete">
 
+  <link rel="stylesheet" href="dorm-review-delete.css?v=20261127-compact-delete">
   <script src="supabase-config.js" defer></script>
   <script src="script.js?v=20261122-members-search" defer></script>
-  <script src="profile.js?v=20261127-delete-review" defer></script>
-  <script type="module" src="supabase-auth.js?v=20261127-delete-review"></script>
+  <script src="profile.js?v=20261127-compact-delete" defer></script>
+  <script type="module" src="supabase-auth.js?v=20261127-compact-delete"></script>
 </head>
 <body data-page="profile">
   <a class="skip-link" href="#main-content">ข้ามไปยังเนื้อหา</a>
@@ -90,13 +91,13 @@
 
     <footer id="footer"></footer>
   </div>
-  <dialog id="review-delete-dialog" aria-labelledby="review-delete-title" aria-describedby="review-delete-description">
+  <dialog class="delete-confirmation" id="review-delete-dialog" aria-labelledby="review-delete-title" aria-describedby="review-delete-description">
     <h2 id="review-delete-title">ลบรีวิวนี้หรือไม่?</h2>
-    <p id="review-delete-description">รีวิวนี้จะถูกลบถาวร</p>
+    <p id="review-delete-description">เมื่อลบแล้ว รีวิวนี้จะหายจากหน้าหอพักและโปรไฟล์ของคุณ</p>
     <p id="review-delete-error" class="form-status" role="status" hidden></p>
-    <form method="dialog" class="review-delete-actions">
+    <form method="dialog" class="delete-confirmation-actions">
       <button class="button" type="submit" value="cancel" autofocus>ยกเลิก</button>
-      <button class="button review-delete-button" type="button" id="confirm-review-delete">ยืนยันลบรีวิว</button>
+      <button class="button delete-confirmation-submit" type="button" id="confirm-review-delete">ยืนยันลบรีวิว</button>
     </form>
   </dialog>
 </body>

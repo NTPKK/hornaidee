@@ -316,6 +316,19 @@
   background: white;
 }
 
+.edit-profile-actions > .account-delete { margin-inline-end: auto; }
+
+.button.account-delete {
+  background: #b42318;
+  border-color: #b42318;
+  color: white;
+}
+
+.button.account-delete:not(:disabled):hover {
+  background: #912018;
+  border-color: #912018;
+}
+
 .edit-profile-actions .form-status {
   flex: 1 1 240px;
   margin: 0;
@@ -329,5 +342,7 @@
   .edit-profile-avatar { grid-row: span 2; width: 64px; height: 64px; }
   .edit-profile-photo .button { grid-column: 2; justify-self: start; }
   .edit-profile-fields { grid-template-columns: minmax(0, 1fr); }
-  .edit-profile-actions { display: grid; grid-template-columns: minmax(0, 1fr); }
+  .edit-profile-actions { gap: 8px 12px; }
+  .edit-profile-actions > .button { padding-inline: 12px; }
+  .edit-profile-actions .form-status { order: -1; flex-basis: 100%; }
 }

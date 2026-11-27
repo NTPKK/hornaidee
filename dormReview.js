@@ -83,7 +83,7 @@ function getReviews(reviews, sort) {
               <small>${globalThis.Hornaidee.ui.memberStatus(r.authorStatus)} · ${esc(mockDorm.name)}</small>
             </address>
           </div>
-          <time class="review-date" datetime="${esc(r.created_at)}">${formatDate(r.created_at)}</time>
+          <div class="review-side-actions" data-review-content><time class="review-date" datetime="${esc(r.created_at)}">${formatDate(r.created_at)}</time></div>
         </header>
         ${Stars(r.rating)}
         <h3 class="review-title">${esc(r.title)}</h3>

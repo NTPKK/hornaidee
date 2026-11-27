@@ -129,7 +129,7 @@ create table if not exists public.profiles (
   username text unique not null,
   display_name text not null,
   university_id text references public.universities(id),
-  status text not null default 'student' check (status in ('student', 'general')),
+  status text not null default 'general' check (status in ('student', 'general')),
   avatar_url text,
   created_at timestamptz not null default now(),
   updated_at timestamptz not null default now()
@@ -217,7 +217,7 @@ begin
     coalesce(nullif(btrim(meta->>'username'), ''), 'user_' || replace(new.id::text, '-', '')),
     left(coalesce(nullif(btrim(meta->>'display_name'), ''), provider_name, 'สมาชิกใหม่'), 80),
     coalesce(nullif(meta->>'university_id', ''), nullif(meta->>'university', '')),
-    case when meta->>'status' = 'general' then 'general' else 'student' end,
+    case when meta->>'status' = 'student' then 'student' else 'general' end,
     provider_avatar);
   return new;
 end $$;

@@ -969,9 +969,9 @@
         '<p>' + ratingMarkup(dorm) + '</p>' +
         (!live ? '<p class="muted field-hint review-disclaimer">ข้อความสาธิต ไม่ใช่รีวิวจากผู้เข้าพักจริง</p>' : '') +
         (summary.count ? reviewPreviews.map((review) =>
-          '<article class="review" data-dorm-review-id="' + escape(review.id ?? '') + '">' + app.ui.reviewAvatar(review.author, review.avatarUrl) + '<div data-review-content><div class="review-meta"><strong>' + escape(review.author) + '</strong><span>' + app.ui.memberStatus(review.authorStatus) + ' · ' +
+          '<article class="review" data-dorm-review-id="' + escape(review.id ?? '') + '">' + app.ui.reviewAvatar(review.author, review.avatarUrl) + '<div class="detail-review-content"><div class="review-meta"><strong>' + escape(review.author) + '</strong><span>' + app.ui.memberStatus(review.authorStatus) + ' · ' +
           new Intl.DateTimeFormat('th-TH-u-ca-gregory', { day: 'numeric', month: 'short', year: 'numeric' }).format(new Date(review.date + 'T12:00:00')) +
-          ' · ★ ' + review.rating + '</span></div><p class="muted">' + escape(review.text) + '</p></div></article>').join('')
+          ' · ★ ' + review.rating + '</span></div><p class="muted">' + escape(review.text) + '</p></div><div class="review-side-actions" data-review-content></div></article>').join('')
           : '') + '</section>' +
         (dorm.type === 'dorm' && !dorm.isMappedPlace ? '<section class="detail-section"><h2>ติดต่อหอพัก</h2>' + (contacts.length ? '<div class="detail-actions">' + contacts.map(contact => '<a class="button" href="' + escape(contact.href) + '"' + (contact.href.startsWith('https:') ? ' target="_blank" rel="noopener noreferrer"' : '') + '>' + escape(contact.label) + '</a>').join('') + '</div><p class="muted field-hint">ช่องทางที่หอพักเผยแพร่ในประกาศ กรุณาสอบถามราคาและห้องว่างกับหอพักโดยตรง</p>' : '<p class="muted">ยังไม่มีข้อมูลช่องทางติดต่อที่ตรวจสอบแล้ว</p>') + '</section>' : '') +
         '<section class="detail-section"><h2>ตำแหน่งโดยประมาณ</h2><p class="muted address">' + escape(dorm.address?.trim() || 'ยังไม่มีข้อมูลที่อยู่') + '</p>' +

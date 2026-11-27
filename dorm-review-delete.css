@@ -1,26 +1,74 @@
-.review .dorm-review-delete-button {
-  margin-top: 8px;
+.review-side-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 4px 8px;
+  margin-inline-start: auto;
 }
 
-.button.dorm-review-delete-button { color: #b42318; }
-.button.dorm-review-delete-button:not(:disabled):hover { background: #fff1ef; border-color: #b42318; }
+.detail-review-content { flex: 1 1 auto; }
 
-.dorm-review-delete-actions {
+.button.review-delete-trigger {
+  min-height: 32px;
+  padding: 4px 8px;
+  border-color: transparent;
+  background: transparent;
+  color: #b42318;
+  font-size: 13px;
+  line-height: 20px;
+  white-space: nowrap;
+}
+
+.button.review-delete-trigger:hover { background: #fff1ef; }
+
+dialog.delete-confirmation {
+  width: min(380px, calc(100% - 32px));
+  padding: 24px;
+  text-align: start;
+  box-shadow: 0 16px 48px #182f5929;
+}
+
+.delete-confirmation h2 {
+  margin-bottom: 8px;
+  font-size: 20px;
+  line-height: 28px;
+}
+
+.delete-confirmation p {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 22px;
+}
+
+.delete-confirmation .form-status { margin-top: 12px; }
+
+.delete-confirmation .delete-confirmation-actions {
   display: flex;
   flex-wrap: wrap;
   justify-content: flex-end;
   gap: 8px;
+  margin-top: 20px;
 }
 
-.dorm-review-delete-actions .button.dorm-review-delete-button {
+.delete-confirmation-actions .button {
+  min-height: 40px;
+  padding: 8px 12px;
+  font-size: 14px;
+}
+
+.delete-confirmation-actions .button:focus-visible {
+  outline-width: 2px;
+  outline-offset: 2px;
+}
+
+.button.delete-confirmation-submit {
   background: #b42318;
   border-color: #b42318;
   color: white;
 }
 
-.dorm-review-delete-actions .button.dorm-review-delete-button:not(:disabled):hover {
+.button.delete-confirmation-submit:not(:disabled):hover {
   background: #912018;
   border-color: #912018;
 }
-
-#dorm-review-delete-description + .form-status { margin-top: 12px; }
