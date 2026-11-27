@@ -965,11 +965,11 @@
           ['อุปกรณ์ห้องพักที่มีให้เลือก', dorm.amenities.filter(id => roomAmenities.has(id))],
           ['ภายในอาคาร / โครงการ', dorm.amenities.filter(id => !roomAmenities.has(id))],
         ].filter(([, ids]) => ids.length).map(([heading, ids]) => '<h3 class="amenities-heading">' + heading + '</h3><div class="amenities">' + ids.map(id => '<div class="amenity">' + amenityIcon(id) + '<span class="amenity-label">' + escape(amenityNames[id] || id) + '</span></div>').join('') + '</div>').join('') : '<p class="muted">ยังไม่มีข้อมูลที่ยืนยันแล้ว</p>') + '</section>' +
-        '<section class="detail-section"><div class="section-heading"><h2>รีวิวจากผู้พัก</h2>' + action('reviews', 'ดูรีวิวทั้งหมด →', 'text-button') + '</div>' +
+        '<section class="detail-section" data-dorm-review-previews><div class="section-heading"><h2>รีวิวจากผู้พัก</h2>' + action('reviews', 'ดูรีวิวทั้งหมด →', 'text-button') + '</div>' +
         '<p>' + ratingMarkup(dorm) + '</p>' +
         (!live ? '<p class="muted field-hint review-disclaimer">ข้อความสาธิต ไม่ใช่รีวิวจากผู้เข้าพักจริง</p>' : '') +
         (summary.count ? reviewPreviews.map((review) =>
-          '<article class="review">' + app.ui.reviewAvatar(review.author, review.avatarUrl) + '<div><div class="review-meta"><strong>' + escape(review.author) + '</strong><span>' + app.ui.memberStatus(review.authorStatus) + ' · ' +
+          '<article class="review" data-dorm-review-id="' + escape(review.id ?? '') + '">' + app.ui.reviewAvatar(review.author, review.avatarUrl) + '<div data-review-content><div class="review-meta"><strong>' + escape(review.author) + '</strong><span>' + app.ui.memberStatus(review.authorStatus) + ' · ' +
           new Intl.DateTimeFormat('th-TH-u-ca-gregory', { day: 'numeric', month: 'short', year: 'numeric' }).format(new Date(review.date + 'T12:00:00')) +
           ' · ★ ' + review.rating + '</span></div><p class="muted">' + escape(review.text) + '</p></div></article>').join('')
           : '') + '</section>' +
@@ -986,6 +986,9 @@
         ratingMarkup(dorm) + '<p class="muted sidebar-distance">' +
         escape(distanceLabel(dorm, filters.university)) + '</p>' + action('reviews', 'อ่านรีวิวทั้งหมด', 'primary full') + action('write-review', 'เขียนรีวิวหอนี้', 'full') +
         '</aside></div>'
+      if (live && summary.count) {
+        void app.dormReviewDeletion?.attach(main.querySelector('[data-dorm-review-previews]'), dorm.id)
+      }
       document.addEventListener('click', event => {
         const button = event.target.closest('.gallery-image[data-gallery]')
         if (!button) return

@@ -89,10 +89,10 @@ test('ทั้ง 6 หน้าอ้างไฟล์ที่มีอย�
     const styles = Array.from(html.matchAll(/<link\b[^>]*href="([^"]+\.css(?:\?[^"]*)?)"/g), match => match[1].split("?")[0])
     const catalogPage = ['index', 'search', 'dorm'].includes(page)
     const mapScripts = { index: ['catalog-map.js', 'catalog-map-markers.js'], dorm: ['catalog-map.js'] }
-    const pageScripts = catalogPage ? ['catalog-data.js', 'script.js', 'catalog-config.js', 'catalog-api.js', 'catalog-actions.js', ...(mapScripts[page] || []), 'catalog.js'] : ['catalog-data.js', 'script.js', 'auth.js']
+    const pageScripts = catalogPage ? ['catalog-data.js', 'script.js', 'catalog-config.js', 'catalog-api.js', 'catalog-actions.js', ...(mapScripts[page] || []), ...(page === 'dorm' ? ['dorm-review-delete.js'] : []), 'catalog.js'] : ['catalog-data.js', 'script.js', 'auth.js']
     const editProfileScripts = page === 'edit-profile' ? ['avatar-crop.js'] : []
     assert.deepEqual(scripts, ['supabase-config.js', ...pageScripts, ...editProfileScripts, 'supabase-auth.js'], page)
-    assert.deepEqual(styles, ['style.css', catalogPage ? 'catalog.css' : 'auth.css'], page)
+    assert.deepEqual(styles, ['style.css', catalogPage ? 'catalog.css' : 'auth.css', ...(page === 'dorm' ? ['dorm-review-delete.css'] : [])], page)
     for (const file of [...scripts, ...styles]) assert.ok(fs.existsSync(path.join(root, file)), file)
     for (const match of html.matchAll(/href="([^"?#]+\.html)(?:[?#][^"]*)?"/g)) {
       assert.ok(fs.existsSync(path.join(root, match[1])), page + ': ' + match[1])

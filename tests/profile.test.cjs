@@ -4,9 +4,18 @@ const fs = require('node:fs')
 const vm = require('node:vm')
 const path = require('node:path')
 
-async function render({ signedIn = true, error, hash = '', universityId = null } = {}) {
+async function render({ signedIn = true, error, hash = '', universityId = null, deleteReview = async () => {} } = {}) {
   const nodes = new Map()
-  const element = () => ({ textContent: '', innerHTML: '', replaceChildren(...children) { this.children = children } })
+  const element = () => ({
+    textContent: '', innerHTML: '', dataset: {}, events: {},
+    addEventListener(name, listener) { this.events[name] = listener },
+    focus() { this.focused = true },
+    replaceChildren(...children) { this.children = children },
+  })
+  const dialog = Object.assign(element(), {
+    showModal() { this.open = true },
+    close() { this.open = false },
+  })
   const tabEvents = {}
   const hashes = ['#my-reviews', '#saved-dorms', '#personal-info']
   const tabs = hashes.map(hash => ({
@@ -43,16 +52,16 @@ async function render({ signedIn = true, error, hash = '', universityId = null }
     document: {
       querySelector(selector) { if (!nodes.has(selector)) nodes.set(selector, element()); return nodes.get(selector) },
       querySelectorAll: selector => selector === '.stat-number' ? stats : tabs,
-      getElementById: id => panels.get(id),
+      getElementById: id => id === 'review-delete-dialog' ? dialog : panels.get(id),
       createElement: element,
     },
     Hornaidee: { ui: { escape: s => String(s).replaceAll('<', '&lt;').replaceAll('>', '&gt;') }, waitForAuth: async () => auth,
-      integrations: { async getMyActivity() { activityReads++; return { reviews: [{ dorm_id: 'room', rating: 4, body: '<img onerror=x>', created_at: '2026-11-17T00:00:00Z', dorm: { name: '<Room>' } }], favorites: [] } } },
+      integrations: { deleteReview, async getMyActivity() { activityReads++; return { reviews: [{ id: 7, dorm_id: 'room', rating: 4, body: '<img onerror=x>', created_at: '2026-11-17T00:00:00Z', dorm: { name: '<Room>' } }], favorites: [] } } },
     },
   }
   vm.createContext(ctx)
   await vm.runInContext(fs.readFileSync(path.join(__dirname, '..', 'profile.js'), 'utf8'), ctx)
-  return { nodes, stats, activityReads, tabs, panels, location, tabEvents }
+  return { nodes, stats, activityReads, tabs, panels, location, tabEvents, dialog }
 }
 
 test('profile displays the signed-in member and actual activity, escaping stored review HTML', async () => {
@@ -78,7 +87,7 @@ test('profile read failures show an error instead of a sample identity', async (
 })
 
 test('profile fragment links and keyboard navigation expose only the selected tab panel', async () => {
-  const { tabs, panels, location, tabEvents } = await render({ hash: '#saved-dorms' })
+  const { tabs, panels, location, tabEvents, dialog } = await render({ hash: '#saved-dorms' })
   const shown = () => [...panels].filter(([, panel]) => !panel.hidden).map(([id]) => id)
   assert.deepEqual(shown(), ['saved-dorms'])
   assert.deepEqual(tabs.map(tab => tab.tabIndex), [-1, 0, -1])
@@ -98,4 +107,26 @@ test('personal information uses the authenticated profile and selected universit
   assert.equal(nodes.get('#profile-detail-username').textContent, '@real_user')
   assert.equal(nodes.get('#profile-detail-status').textContent, 'บุคคลทั่วไป')
   assert.equal(nodes.get('.university-name').textContent, 'มหาวิทยาลัยตัวอย่าง')
+})
+
+test('own review deletion waits for confirmation, keeps the card on failure and updates the count on success', async () => {
+  const attempts = []
+  const { nodes, stats, dialog } = await render({ async deleteReview(id) {
+    attempts.push(id)
+    if (attempts.length === 1) throw new Error('offline')
+  } })
+  const list = nodes.get('.review-cards-container')
+  assert.match(list.innerHTML, /data-delete-review="7"/)
+  list.events.click({ target: { closest: () => ({ dataset: { deleteReview: '7' } }) } })
+  assert.equal(dialog.open, true)
+  assert.deepEqual(attempts, [])
+  await nodes.get('#confirm-review-delete').events.click()
+  assert.equal(dialog.open, true)
+  assert.equal(nodes.get('#review-delete-error').hidden, false)
+  assert.equal(stats[0].textContent, '1')
+  await nodes.get('#confirm-review-delete').events.click()
+  assert.deepEqual(attempts, ['7', '7'])
+  assert.equal(dialog.open, false)
+  assert.match(list.innerHTML, /ยังไม่ได้เขียนรีวิว/)
+  assert.equal(stats[0].textContent, '0')
 })

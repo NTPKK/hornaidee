@@ -5,12 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>โปรไฟล์ | หอไหนดี</title>
   <link rel="stylesheet" href="style.css?v=20261122-members-search">
-  <link rel="stylesheet" href="profile.css?v=20261119-profile-tabs">
+  <link rel="stylesheet" href="profile.css?v=20261127-delete-review">
 
   <script src="supabase-config.js" defer></script>
   <script src="script.js?v=20261122-members-search" defer></script>
-  <script src="profile.js?v=20261122-members-search" defer></script>
-  <script type="module" src="supabase-auth.js?v=20261122-members-search"></script>
+  <script src="profile.js?v=20261127-delete-review" defer></script>
+  <script type="module" src="supabase-auth.js?v=20261127-delete-review"></script>
 </head>
 <body data-page="profile">
   <a class="skip-link" href="#main-content">ข้ามไปยังเนื้อหา</a>
@@ -58,6 +58,7 @@
           <div class="profile-panel-heading">
             <h2>รีวิวของฉัน</h2>
           </div>
+          <p id="review-delete-status" class="form-status" role="status" hidden></p>
           <div class="review-cards-container">
             <p class="profile-loading">กำลังโหลดรีวิว…</p>
           </div>
@@ -89,5 +90,14 @@
 
     <footer id="footer"></footer>
   </div>
+  <dialog id="review-delete-dialog" aria-labelledby="review-delete-title" aria-describedby="review-delete-description">
+    <h2 id="review-delete-title">ลบรีวิวนี้หรือไม่?</h2>
+    <p id="review-delete-description">รีวิวนี้จะถูกลบถาวร</p>
+    <p id="review-delete-error" class="form-status" role="status" hidden></p>
+    <form method="dialog" class="review-delete-actions">
+      <button class="button" type="submit" value="cancel" autofocus>ยกเลิก</button>
+      <button class="button review-delete-button" type="button" id="confirm-review-delete">ยืนยันลบรีวิว</button>
+    </form>
+  </dialog>
 </body>
 </html>

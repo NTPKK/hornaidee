@@ -1,5 +1,5 @@
 import { createClient } from 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm'
-import './member-data.js'
+import './member-data.js?v=20261127-dorm-review-delete'
 
 const config = window.SUPABASE_CONFIG
 if (!config?.url || !config?.publishableKey) throw new Error('ไม่พบการตั้งค่า Supabase ใน supabase-config.js')

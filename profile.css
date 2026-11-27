@@ -292,6 +292,22 @@
   font-size: 13px;
 }
 
+.review-card-footer,
+.review-delete-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+}
+
+.review-card-footer { justify-content: space-between; }
+.review-delete-actions { justify-content: flex-end; }
+.button.review-delete-button { color: #b42318; }
+.button.review-delete-button:not(:disabled):hover { background: #fff1ef; border-color: #b42318; }
+#confirm-review-delete { background: #b42318; border-color: #b42318; color: white; }
+#confirm-review-delete:not(:disabled):hover { background: #912018; border-color: #912018; }
+#review-delete-error { margin-top: 12px; }
+
 .saved-dorm-item {
   display: flex;
   align-items: center;

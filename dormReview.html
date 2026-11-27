@@ -6,13 +6,15 @@
   <title>รีวิวหอพัก | หอไหนดี</title>
   <link rel="stylesheet" href="style.css?v=20261122-members-search">
   <link rel="stylesheet" href="dormReview.css?v=20261119-calm-loading">
+  <link rel="stylesheet" href="dorm-review-delete.css">
   <script src="supabase-config.js" defer></script>
   <script src="catalog-data.js" defer></script>
   <script src="script.js?v=20261122-members-search" defer></script>
   <script src="catalog-config.js" defer></script>
   <script src="catalog-api.js?v=20261122-members-search" defer></script>
-  <script src="dormReview.js?v=20261122-members-search" defer></script>
-  <script type="module" src="supabase-auth.js?v=20261122-members-search"></script>
+  <script src="dorm-review-delete.js" defer></script>
+  <script src="dormReview.js?v=20261127-dorm-review-delete" defer></script>
+  <script type="module" src="supabase-auth.js?v=20261127-dorm-review-delete"></script>
 </head>
 <body data-page="reviews">
 
@@ -42,7 +44,7 @@
 
       <section id="review-results" aria-labelledby="list-title">
         <header class="list-header">
-          <h2 id="list-title" class="list-title"></h2>
+          <h2 id="list-title" tabindex="-1" class="list-title"></h2>
           <div>
             <label for="sort" class="sort-label">เรียงตาม</label>
             <select id="sort" class="sort-select">

@@ -49,6 +49,35 @@ test('signed-out and invalid reviews never create a database request', async () 
   assert.equal(ctx.calls.length, 0)
 })
 
+test('own review IDs are scoped to the signed-in member and selected dorm', async () => {
+  const guest = setup({ user: null })
+  assert.equal((await guest.api.getOwnReviewIds('room')).length, 0)
+  assert.equal(guest.calls.length, 0)
+  const { api, calls } = setup({ respond: call => ({ data: call.range[0] === 0 ? [{ id: 7 }] : [], error: null }) })
+  assert.deepEqual(Array.from(await api.getOwnReviewIds('room')), ['7'])
+  for (const call of calls) {
+    assert.equal(call.columns, 'id')
+    assert.deepEqual(call.filters, [['user_id', 'session-uuid'], ['dorm_id', 'room']])
+  }
+})
+
+test('review deletion requires a member and confirms absence using the same ID and owner filters', async () => {
+  const out = setup({ user: null })
+  await assert.rejects(out.api.deleteReview('7'), /เข้าสู่ระบบ/)
+  assert.equal(out.calls.length, 0)
+  const { api, calls } = setup()
+  await assert.rejects(api.deleteReview('invalid'), /รหัสรีวิว/)
+  await api.deleteReview('7')
+  assert.equal(calls[0].action, 'delete')
+  assert.equal(calls[1].columns, 'id')
+  for (const call of calls) {
+    assert.equal(call.table, 'reviews')
+    assert.deepEqual(call.filters, [['user_id', 'session-uuid'], ['id', '7']])
+  }
+  const unchanged = setup({ respond: () => ({ data: { id: 7 }, error: null }) })
+  await assert.rejects(unchanged.api.deleteReview('7'), /ยืนยัน/)
+})
+
 test('favorites are idempotent and confirmed after persistence, scoped to the session UUID', async () => {
   let saved = false
   const { api, calls } = setup({ respond: call => {

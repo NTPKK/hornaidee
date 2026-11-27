@@ -74,7 +74,7 @@ function getReviews(reviews, sort) {
 
   $("review-list").innerHTML = sorted.map((r) => `
     <li>
-      <article class="review">
+      <article class="review" data-dorm-review-id="${esc(r.id ?? '')}">
         <header class="review-head">
           <div class="author-wrap">
             ${globalThis.Hornaidee.ui.reviewAvatar(r.author_name, r.avatarUrl)}
@@ -118,13 +118,28 @@ async function init() {
       $('review-results').hidden = true;
       return;
     }
-    const reviews = dorm.reviews.map(r => ({ rating: r.rating, title: r.title || '', body: r.text, author_name: r.author, avatarUrl: r.avatarUrl, authorStatus: r.authorStatus, created_at: r.createdAt || r.date + 'T12:00:00' }));
+    const reviews = dorm.reviews.map(r => ({ id: r.id, rating: r.rating, title: r.title || '', body: r.text, author_name: r.author, avatarUrl: r.avatarUrl, authorStatus: r.authorStatus, created_at: r.createdAt || r.date + 'T12:00:00' }));
     getSummary(reviews);
     getReviews(reviews, "newest");
     if (!live) $('page-title').textContent += ' · ตัวอย่าง';
     $('review-description').textContent = live ? 'คะแนนและประสบการณ์ที่สมาชิกเผยแพร่เกี่ยวกับหอนี้' : 'รีวิวสาธิตจากข้อมูลตัวอย่าง ไม่ใช่ข้อมูลผู้พักจริง';
     $("sort").disabled = !reviews.length;
-    $("sort").addEventListener("change", (e) => getReviews(reviews, e.target.value));
+    let addDeleteButtons;
+    $("sort").addEventListener("change", (e) => {
+      getReviews(reviews, e.target.value);
+      addDeleteButtons?.();
+    });
+    if (live && reviews.length && app.dormReviewDeletion) {
+      addDeleteButtons = await app.dormReviewDeletion.attach($("review-list"), dorm.id, (id) => {
+        const index = reviews.findIndex(review => String(review.id) === id);
+        if (index !== -1) reviews.splice(index, 1);
+        getSummary(reviews);
+        getReviews(reviews, $("sort").value);
+        $("sort").disabled = !reviews.length;
+        addDeleteButtons?.();
+        $("list-title").focus();
+      });
+    }
   } catch (err) {
     console.error(err);
     $("page-title").textContent = "โหลดข้อมูลไม่สำเร็จ หรือไม่พบหอพัก";

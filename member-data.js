@@ -59,6 +59,23 @@
       if (!data?.id) throw new Error('ยังยืนยันผลการเผยแพร่รีวิวไม่ได้')
       return data
     }
+    async function getOwnReviewIds(id) {
+      const user = await getCurrentUser()
+      if (!user) return []
+      const rows = await allRows('reviews', 'id', query => query.eq('user_id', user.id).eq('dorm_id', dormId(id)))
+      return rows.map(row => String(row.id))
+    }
+    async function deleteReview(reviewId) {
+      const user = await member()
+      const id = String(reviewId)
+      if (!/^[1-9][0-9]*$/.test(id)) throw new Error('ไม่พบรหัสรีวิว')
+      const owned = query => query.eq('user_id', user.id).eq('id', id)
+      const { error } = await owned(client.from('reviews').delete())
+      if (error) throw error
+      const { data, error: readError } = await owned(client.from('reviews').select('id')).maybeSingle()
+      if (readError) throw readError
+      if (data !== null) throw new Error('ยังยืนยันผลการลบรีวิวไม่ได้')
+    }
     async function getMyActivity() {
       const user = await member()
       const [reviews, favorites] = await Promise.all([
@@ -67,6 +84,6 @@
       ])
       return { reviews, favorites }
     }
-    return { checkLogin: async () => (await getCurrentUser()) !== null, getFavorite, setFavorite, submitReview, getMyActivity }
+    return { checkLogin: async () => (await getCurrentUser()) !== null, getFavorite, setFavorite, submitReview, getOwnReviewIds, deleteReview, getMyActivity }
   }
 })(globalThis)
